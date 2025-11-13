@@ -1,0 +1,69 @@
+# Llama Entity Matching with Transitivity Verification - Docker Image
+FROM python:3.9-slim
+
+# 作業ディレクトリを設定
+WORKDIR /app
+
+# システムパッケージの更新とcurlのインストール
+RUN apt-get update && apt-get install -y \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Ollamaのインストール
+RUN curl -fsSL https://ollama.com/install.sh | sh
+
+# Pythonの依存関係をコピーしてインストール
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# アプリケーションファイルをコピー
+COPY evaluate_selecting_with_transitivity.py .
+COPY analyze_transitivity_results.py .
+COPY benchmark/ ./benchmark/
+COPY results_bibkyoto/ ./results_bibkyoto/
+COPY results_music/ ./results_music/
+COPY results_person/ ./results_person/
+COPY results_walmart-amazon/ ./results_walmart-amazon/
+COPY results_wdc/ ./results_wdc/
+
+# Ollamaサーバー用のポートを公開
+EXPOSE 11434
+
+# 実行用スクリプトを作成
+COPY docker_run_transitivity.sh .
+RUN chmod +x docker_run_transitivity.sh
+
+# デフォルトコマンド
+CMD ["./docker_run_transitivity.sh"]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

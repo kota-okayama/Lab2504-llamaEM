@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-07 01:28:56
+
+## 評価対象
+- 書誌データ: benchmark/product_walmart_amazon/refined/topN_small_clusters/1k/subsets/test_subset_0.yml
+- K近傍ペアリスト: results_walmart-amazon/run_500_300_walmart-amazon/llm_evaluation_pairs/candidate_pairs_from_test_subset_0_k10.csv (2919 ペア)
+- 全レコード数: 459
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 3.96秒
+- ファインチューニング後モデル評価時間: 3.74秒
+- 平均処理時間（前）: 0.001秒/ペア
+- 平均処理時間（後）: 0.001秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-random-0904-300:CCSMwbMt)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 24                 | FN: 12                
+  Actual: Negative  | FP: 0                  | TN: 2883              
+- 適合率: 1.0000, 再現率: 0.6667, F1: 0.8000
+- エラー数: 0
+
+### クラスタリング評価（前）
+- ARI: 0.7999
+- NMI: 0.9972
+- Homogeneity: 1.0000, Completeness: 0.9943, V-measure: 0.9972
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-diversity-0904-300:CCSMBCge)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 36                 | FN: 0                 
+  Actual: Negative  | FP: 92                 | TN: 2791              
+- 適合率: 0.2812, 再現率: 1.0000, F1: 0.4390
+- エラー数: 0
+
+### クラスタリング評価（後）
+- ARI: 0.3168
+- NMI: 0.9789
+- Homogeneity: 0.9587, Completeness: 1.0000, V-measure: 0.9789
+
+## 全ペア推論評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-random-0904-300:CCSMwbMt)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 24                 | FN: 12                
+  Actual: Negative  | FP: 0                  | TN: 105075            
+- 適合率: 1.0000, 再現率: 0.6667, F1: 0.8000
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-diversity-0904-300:CCSMBCge)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 36                 | FN: 0                 
+  Actual: Negative  | FP: 155                | TN: 104920            
+- 適合率: 0.1885, 再現率: 1.0000, F1: 0.3172
+
+## 改善度
+- F1スコア改善: -0.3610
+- ARI改善: -0.4832
+- 全ペアF1改善: -0.4828

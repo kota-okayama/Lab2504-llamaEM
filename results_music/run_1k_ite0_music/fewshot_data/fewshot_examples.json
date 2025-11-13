@@ -1,0 +1,245 @@
+{
+  "system_prompt": "あなたは2つの楽曲情報が同一の楽曲を指すかを判断する専門家です。\\n\\nまず、2つの楽曲情報が同一の楽曲と思われる場合は「はい」、そうでない場合は「いいえ」で明確に回答してください。\\n次に、その判断の確信度を示す類似度スコアを0.0（全く異なる）から1.0（完全に同一）の範囲で提示してください。\\nあなたの判断は次のルールに厳密に従う必要があります：\\n - 類似度スコアが0.5以上の場合、回答は必ず「はい」にしてください。\\n - 類似度スコアが0.5未満の場合、回答は必ず「いいえ」にしてください。\\n\\nさらに、あなたの判断は論理的に一貫している必要があります。\\n例えば、AとBが同じで、BとCが同じなら、AとCも同じでなければなりません。\\n以下に示すのは、過去のあなたの判断における推移律の矛盾の例です。このような矛盾した判断は避けてください。\\n\\n【悪い判断の例 1】\\n記録A: タイトル: Gabriel the Messenger, 長さ: 56000, アーティスト: Blunderbear, アルバム: The Giants and I, 年: 2010\\n記録B: タイトル: Blunderbear - Gabriel the Messenger, 長さ: 56, アルバム: The Giants and I, 年: 10\\n記録C: タイトル: Gabriel the Messenger (The Giants and I), 長さ: 00:56, アーティスト: Blunderbear, アルバム: The Giants and I, 年: 2010\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → いいえ (スコア: 0.20)\\n- ペア(B, C) → はい (スコア: 0.90)\\n- しかし、ペア(A, C) → はい (スコア: 0.90)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。\\n\\n【悪い判断の例 2】\\n記録A: タイトル: Gabriel the Messenger, 長さ: 56000, アーティスト: Blunderbear, アルバム: The Giants and I, 年: 2010\\n記録B: タイトル: Blunderbear - Gabriel the Messenger, 長さ: 56, アルバム: The Giants and I, 年: 10\\n記録C: タイトル: 005-Gabriel_the_Messenger, 長さ: 0m_56sec, アーティスト: Blunderbear, アルバム: The_Giants_and_I_(2010), 年: null\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → いいえ (スコア: 0.20)\\n- ペア(B, C) → はい (スコア: 0.90)\\n- しかし、ペア(A, C) → はい (スコア: 0.80)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。\\n\\n【悪い判断の例 3】\\n記録A: タイトル: 006-Bright Skies, 長さ: 5m 56sec, アーティスト: Paul && Price, アルバム: Sounds Like Sex 2 (unknown), 年: null\\n記録B: タイトル: Bright Skies, 長さ: 356000, アーティスト: Paul & Price, アルバム: Sounds Like Sex 2\\n記録C: タイトル: Bright_Skies_-_Sounds_Like_Sex_, 長さ: 5.933, アーティスト: Paul_&_Price\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → はい (スコア: 0.90)\\n- ペア(B, C) → いいえ (スコア: 0.30)\\n- しかし、ペア(A, C) → はい (スコア: 0.80)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。",
+  "fewshot_examples": [
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\n長さ: 03:59\\nアーティスト: Cher\\nアルバム: 100 Essential Love Songs\\n年: 2006\\n\\n楽曲情報2:\\nタイトル: Dové L'Amore - The Very Best of Cher\\n長さ: 3.774\\nアーティスト: Cher\\n年: '03\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Bob Scholte - Kom Aan Mijn Hart, Marietje\\n長さ: null\\nアルバム: 50 Jaar Bob Scholte\\n年: 66\\n\\n楽曲情報2:\\nタイトル: 014-Heidewitza\\n長さ: unknown\\nアーティスト: Bob Scholte\\nアルバム: 50 Jaar Bob Scholte (1966)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Kom Aan Mijn Hart, Marietje\\nアーティスト: Bob Scholte\\nアルバム: 550 Jaar Bob Scholte\\n年: 1966\\n\\n楽曲情報2:\\nタイトル: 014-Heidewitza\\n長さ: unknown\\nアーティスト: Bob Scholte\\nアルバム: 50 Jaar Bob Scholte (1966)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 004-Front End\\n長さ: 2m 4sec\\nアーティスト: Brian Tyler\\nアルバム: Need for Speed: The Run (unknown)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 004 \\n長さ: 4m 47sec\\nアルバム:  ' (2004)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 004-Front End\\n長さ: 2m 4sec\\nアーティスト: Brian Tyler\\nアルバム: Need for Speed: The Run (unknown)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 0004-\\n長さ: 2m 19sec\\nアルバム:  (2002)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Mazurka in F minor, Op. 7 No. 3 (Horowitz plays Chopin, Volume 3)\\n長さ: 02:22\\nアーティスト: Frédéric Chopin\\nアルバム: plays Chopin, Volume 3\\n年: 1993\\n\\n楽曲情報2:\\nタイトル: 006-Mazurki C-dur, op. 33 nr. 2\\n長さ: 1m 15sec\\nアーティスト: Frederic Chopin\\nアルバム: 14th International F. Chopin Piano Competition (feat. piano: Yundi Li) (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Fritz Kreisler - CCaprice viennois\\n長さ: 271\\nアルバム: Historic Russian Archives: Viktor Tretiakov Edition\\n年: 7\\n\\n楽曲情報2:\\nタイトル: Rondino on a Theme by Beethoven (Favourite Violin Encores I)\\n長さ: 02:57\\nアーティスト: Fritz Kreisler\\nアルバム: Favourite Violin Encores I\\n年: 1995\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 002- Sinister\\n長さ: 4m 23sec\\nアーティスト: The Managers\\nアルバム: Take It or Leave It (2007)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 019-\\n長さ: 4m 32sec\\nアルバム:   (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Mazurka in F minor, Op. 7 No. 3 - Horowitz plays Chopin, Volume 3\\n長さ: 2.367\\nアーティスト: Frédéric Chopin\\n年: '93\\n\\n楽曲情報2:\\nタイトル: 006-Mazurki C-dur, op. 33 nr. 2\\n長さ: 1m 15sec\\nアーティスト: Frederic Chopin\\nアルバム: 14th International F. Chopin Piano Competition (feat. piano: Yundi Li) (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 005-ElZectric Night\\n長さ: 2m 34sec\\nアーティスト: The Crown\\nアルバム: Hell Is Here (19998)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 0004-\\n長さ: 2m 19sec\\nアルバム:  (2002)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Spring (Música Clássica (Drogaria São Paulo))\\n長さ: 10:00\\nアーティスト: Antonio Vivaldi\\nアルバム: Música Clássica (Drogaria São Paulo)\\n\\n楽曲情報2:\\nタイトル: Concerto in D (RV 212): III. Allegro (Concerti per le Solennita)\\n長さ: 00:00\\nアーティスト: Antonio Vivaldi\\nアルバム: Concertip er le Solennita\\n年: 1997\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 003-Try Me\\n長さ: 4m 49sec\\nアーティスト: UFO\\nアルバム: Lights Out (1985)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 003-\\n長さ: 4m 39sec\\nアルバム:  Music Fantasy (1994)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 031-Garry Shandling\\n長さ: 2m 11sec\\nアーティスト: Garry Shandling\\nアルバム: Celebrities at Their Worst, Vol. II (2003)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 0004-\\n長さ: 2m 19sec\\nアルバム:  (2002)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 004 \\n長さ: 4m 47sec\\nアルバム:  ' (2004)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 019-\\n長さ: 4m 32sec\\nアルバム:   (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 004 \\n長さ: 4m 47sec\\nアルバム:  ' (2004)\\n年: null\\n\\n楽曲情報2:\\nタイトル: 013-For the days you have been promided\\n長さ: 4m 44sec\\nアーティスト:  \\nアルバム: The Largo Diaries (2007)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 010-Yellowstone - intro\\n長さ: 0m 19sec\\nアーティスト: Color Box\\nアルバム: Train to Chroma City (unknown)\\n年: null\\n\\n楽曲情報2:\\nタイトル: Yellowstone - intro\\n長さ: 19986\\nアーティスト: Color Box\\nアルバム: Train to Chroma City\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Bernie Leadon - Breath\\n長さ: 208\\nアルバム: Natural Progressidons\\n\\n楽曲情報2:\\nタイトル: Breath\\n長さ: 208773\\nアーティスト: Bernie Leadon\\nアルバム: Natural Progressions\\n年: 1977\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Tannhäuser: Abertura\\n長さ: 577915\\nアーティスト: Richard Wagner\\nアルバム: Grandes compositores da música clássica, Volume 22: Wagner\\n年: 2009\\n\\n楽曲情報2:\\nタイトル: Tannhauser:\\n長さ: 9m 48sec\\nアーティスト: Richard Waner\\nアルバム: Grandes compositores da musica classica, Volume 22: Wagner (2009)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Tannhäuser: Abertura\\n長さ: 577915\\nアーティスト: Richard Wagner\\nアルバム: Grandes compositores da música clássica, Volume 22: Wagner\\n年: 2009\\n\\n楽曲情報2:\\nタイトル: Richard Wagner - Tannhäuser: Abertura\\n長さ: 588\\nアルバム: Grandes compositores da música clássica, Volume 22: Wagner\\n年: 09\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Redemption Song (The Very Best Of)\\n長さ: 04:08\\nアーティスト: Toots & The Maytals\\nアルバム: The Very Best Of\\n\\n楽曲情報2:\\nタイトル: Toots & The Maytals - Redemption Song\\n長さ: 260\\nアルバム: The Very est Of\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Deal With the Devil\\n長さ: 03:32\\nアーティスト: Convicted\\nアルバム: Deal With the the\\n年: 2003\\n\\n楽曲情報2:\\nタイトル: Convicted - Deal With the Devil\\n長さ: 212\\nアルバム: Deal With the Devil\\n年: 03\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Deal With the Devil\\n長さ: 03:32\\nアーティスト: Convicted\\nアルバム: Deal With the the\\n年: 2003\\n\\n楽曲情報2:\\nタイトル: Deal Wit the Devil\\n長さ: 212240\\nアーティスト: Convicted\\nアルバム: Deal With the Devil\\n年: 2003\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: 010-And The Flies Wlll Feast\\n長さ: 2m 215ec\\nアーティスト: The Fo-gotten\\nアルバム: The Forgottem (2008)\\n年: nulJ\\n\\n楽曲情報2:\\nタイトル: And The Flies Will Feast - The Forgotten\\n長さ: 2.35\\nアーティスト: Forgotten\\n年: '08\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: As minhas suadades - Amália Rodrigues & The History of Fado\\n長さ: 2.983\\nアーティスト: Celestina Luisa\\n\\n楽曲情報2:\\nタイトル: As minhas suadades\\n長さ: 179000\\nアーティスト: Celestina Luisa\\nアルバム: Amália Rodrigues & The History of Fado\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: As minhas suadades - Amália Rodrigues & The History of Fado\\n長さ: 2.983\\nアーティスト: Celestina Luisa\\n\\n楽曲情報2:\\nタイトル: 007-As minhas suadades\\n長さ: 2m 59sec\\nアーティスト: Celestina Luisa\\nアルバム: Amalia Rodrigues & The History of Fado (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Fritz Kreisler - CCaprice viennois\\n長さ: 271\\nアルバム: Historic Russian Archives: Viktor Tretiakov Edition\\n年: 7\\n\\n楽曲情報2:\\nタイトル: Caprice viennois - Hitoric Russian Archives: Viktor Tretiakov Edition\\n長さ: 4.517\\nアーティスト: Fritz Kreisler\\n年: '06\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: On avance\\n長さ: 324920\\nアーティスト: FFF\\nアルバム: Vierge\\n年: 2000\\n\\n楽曲情報2:\\nタイトル: FFF - On avance\\n長さ: 324\\nアルバム: Vierge\\n年: 00\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Solid Mass\\n長さ: 252000\\nアーティスト: Lake Heartbeat\\nアルバム: in Numbers\\n年: 2009\\n\\n楽曲情報2:\\nタイトル: Solid Mass (Trust in Numbers)\\n長さ: 04:12\\nアーティスト: Lake Heartbeat\\nアルバム: Trust in Numbers\\n年: 2009\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Cares - Ride Wit Us or Collide Wit Us\\n長さ: 4.519\\nアーティスト: Outlawz\\n年: '00\\n\\n楽曲情報2:\\nタイトル: 014-Nobody Cares\\n長さ: 4m 31sec\\nアーティスト: Outlawz\\nアルバム: Ride Wit Us or Collide Wit Us (2000)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Cares - Ride Wit Us or Collide Wit Us\\n長さ: 4.519\\nアーティスト: Outlawz\\n年: '00\\n\\n楽曲情報2:\\nタイトル: Nobody Cares\\n長さ: 271353\\nアーティスト: Outlawz\\nアルバム: Ride Wit Us or Collide Wit Us\\n年: 2000\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    }
+  ]
+}

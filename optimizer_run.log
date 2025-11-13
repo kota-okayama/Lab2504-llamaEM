@@ -1,0 +1,417 @@
+time="2025-11-08T21:08:39+09:00" level=warning msg="/home/okayama/server_transfer_package/docker-compose-optimizer.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#1 [internal] load local bake definitions
+#1 reading from stdin 605B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.optimizer
+#2 transferring dockerfile: 1.14kB done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/python:3.9-slim
+#3 DONE 1.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.2s
+
+#5 [ 1/15] FROM docker.io/library/python:3.9-slim@sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 232.86kB 0.1s done
+#6 DONE 0.3s
+
+#7 [ 5/15] COPY requirements.txt .
+#7 CACHED
+
+#8 [ 7/15] COPY query_optimizer.py .
+#8 CACHED
+
+#9 [12/15] COPY results_walmart-amazon/ ./results_walmart-amazon/
+#9 CACHED
+
+#10 [ 6/15] RUN pip install --no-cache-dir -r requirements.txt
+#10 CACHED
+
+#11 [ 8/15] COPY benchmark/ ./benchmark/
+#11 CACHED
+
+#12 [ 9/15] COPY results_bibkyoto/ ./results_bibkyoto/
+#12 CACHED
+
+#13 [11/15] COPY results_person/ ./results_person/
+#13 CACHED
+
+#14 [14/15] COPY docker_run_optimizer.sh .
+#14 CACHED
+
+#15 [ 2/15] WORKDIR /app
+#15 CACHED
+
+#16 [10/15] COPY results_music/ ./results_music/
+#16 CACHED
+
+#17 [ 3/15] RUN apt-get update && apt-get install -y     curl     && rm -rf /var/lib/apt/lists/*
+#17 CACHED
+
+#18 [ 4/15] RUN curl -fsSL https://ollama.com/install.sh | sh
+#18 CACHED
+
+#19 [13/15] COPY results_wdc/ ./results_wdc/
+#19 CACHED
+
+#20 [15/15] RUN chmod +x docker_run_optimizer.sh
+#20 CACHED
+
+#21 exporting to image
+#21 exporting layers done
+#21 writing image sha256:5594b17127d9dd52dc84a0eccb5c9c860eb320f3a318c4d1911bdccea7b63263 0.0s done
+#21 naming to docker.io/library/server_transfer_package-query-optimizer 0.1s done
+#21 DONE 0.3s
+
+#22 resolving provenance for metadata file
+#22 DONE 0.0s
+ server_transfer_package-query-optimizer  Built
+time="2025-11-08T21:08:43+09:00" level=warning msg="Found orphan containers ([llama-entity-matching-optimized llama-selecting-strategy llama-transitivity-verification]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container query-optimizer  Creating
+ query-optimizer Published ports are discarded when using host network mode 
+ Container query-optimizer  Created
+Attaching to query-optimizer
+query-optimizer  | ===== Query Optimizer for Entity Matching =====
+query-optimizer  | Model: llama3.1:8b
+query-optimizer  | Data Type: music
+query-optimizer  | Max Concurrent: 5
+query-optimizer  | 
+query-optimizer  | Starting Ollama server...
+query-optimizer  | time=2025-11-08T21:08:45.280+09:00 level=INFO source=routes.go:1525 msg="server config" env="map[CUDA_VISIBLE_DEVICES:0,1 GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:4096 OLLAMA_DEBUG:INFO OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://0.0.0.0:11434 OLLAMA_INTEL_GPU:false OLLAMA_KEEP_ALIVE:30m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:2 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:/root/.ollama/models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NUM_PARALLEL:4 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+query-optimizer  | time=2025-11-08T21:08:45.330+09:00 level=INFO source=images.go:522 msg="total blobs: 7"
+query-optimizer  | time=2025-11-08T21:08:45.330+09:00 level=INFO source=images.go:529 msg="total unused blobs removed: 0"
+query-optimizer  | time=2025-11-08T21:08:45.331+09:00 level=INFO source=routes.go:1578 msg="Listening on [::]:11434 (version 0.12.10)"
+query-optimizer  | time=2025-11-08T21:08:45.331+09:00 level=INFO source=runner.go:67 msg="discovering available GPUs..."
+query-optimizer  | time=2025-11-08T21:08:45.332+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 36325"
+query-optimizer  | time=2025-11-08T21:08:45.869+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 35417"
+query-optimizer  | time=2025-11-08T21:08:45.948+09:00 level=INFO source=types.go:42 msg="inference compute" id=GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 filter_id="" library=CUDA compute=8.6 name=CUDA0 description="NVIDIA GeForce RTX 3090" libdirs=ollama,cuda_v12 driver=12.7 pci_id=0000:04:00.0 type=discrete total="24.0 GiB" available="23.6 GiB"
+query-optimizer  | time=2025-11-08T21:08:45.948+09:00 level=INFO source=types.go:42 msg="inference compute" id=GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e filter_id="" library=CUDA compute=8.6 name=CUDA1 description="NVIDIA GeForce RTX 3090" libdirs=ollama,cuda_v12 driver=12.7 pci_id=0000:0f:00.0 type=discrete total="24.0 GiB" available="23.1 GiB"
+query-optimizer  | Loading model: llama3.1:8b...
+query-optimizer  | [GIN] 2025/11/08 - 21:08:50 |[97;42m 200 [0m|       53.26µs |       127.0.0.1 |[97;45m HEAD    [0m "/"
+query-optimizer  | [?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[GIN] 2025/11/08 - 21:08:51 |[97;42m 200 [0m|  1.126345448s |       127.0.0.1 |[97;46m POST    [0m "/api/pull"
+query-optimizer  | [?2026h[?25l[1G[?25h[?2026l
+query-optimizer  | [GIN] 2025/11/08 - 21:08:51 |[97;42m 200 [0m|      28.414µs |       127.0.0.1 |[97;45m HEAD    [0m "/"
+query-optimizer  | [GIN] 2025/11/08 - 21:08:51 |[97;42m 200 [0m|   43.900162ms |       127.0.0.1 |[97;44m GET     [0m "/api/tags"
+query-optimizer  | NAME            ID              SIZE      MODIFIED               
+query-optimizer  | llama3.1:8b     46e0c10c039e    4.9 GB    Less than a second ago    
+query-optimizer  | llama3.1:70b    711a9e8463af    42 GB     2 weeks ago               
+query-optimizer  | 
+query-optimizer  | ===== Starting Query Optimizer =====
+query-optimizer  | 
+query-optimizer  | ===== クエリオプティマイザー =====
+query-optimizer  | モデル: llama3.1:8b
+query-optimizer  | Ollama URL: http://localhost:11434
+query-optimizer  | 最大同時リクエスト数: 5
+query-optimizer  | 新しいキャッシュファイルを作成します。
+query-optimizer  | データを読み込みました: 1002 レコード
+query-optimizer  | 正解クラスタ情報を読み込みました: 1002 レコード
+query-optimizer  | Selecting結果を読み込みました: 1002 アンカー
+query-optimizer  | KNNグラフを読み込みました: 1002 アンカー
+query-optimizer  | 
+query-optimizer  | === 推移律矛盾の検出 ===
+query-optimizer  | ノード数: 696, エッジ数: 480
+query-optimizer  | 三角形の列挙と矛盾検出を開始...
+query-optimizer  | 矛盾検出中:   0% 0/696 [00:00<?, ?ノード/s]矛盾検出中: 100% 696/696 [00:00<00:00, 790906.42ノード/s]
+query-optimizer  | 三角形チェック数: 333
+query-optimizer  | 検出された矛盾: 300 箇所
+query-optimizer  | ユニークな矛盾: 300 箇所
+query-optimizer  | 
+query-optimizer  | === 適応的修正の実行 ===
+query-optimizer  | 修正対象: 50 箇所（制限あり）
+query-optimizer  | 矛盾修正中:   0% 0/50 [00:00<?, ?矛盾/s]time=2025-11-08T21:08:56.385+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 46105"
+query-optimizer  | llama_model_loader: loaded meta data with 29 key-value pairs and 292 tensors from /root/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 (version GGUF V3 (latest))
+query-optimizer  | llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+query-optimizer  | llama_model_loader: - kv   0:                       general.architecture str              = llama
+query-optimizer  | llama_model_loader: - kv   1:                               general.type str              = model
+query-optimizer  | llama_model_loader: - kv   2:                               general.name str              = Meta Llama 3.1 8B Instruct
+query-optimizer  | llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+query-optimizer  | llama_model_loader: - kv   4:                           general.basename str              = Meta-Llama-3.1
+query-optimizer  | llama_model_loader: - kv   5:                         general.size_label str              = 8B
+query-optimizer  | llama_model_loader: - kv   6:                            general.license str              = llama3.1
+query-optimizer  | llama_model_loader: - kv   7:                               general.tags arr[str,6]       = ["facebook", "meta", "pytorch", "llam...
+query-optimizer  | llama_model_loader: - kv   8:                          general.languages arr[str,8]       = ["en", "de", "fr", "it", "pt", "hi", ...
+query-optimizer  | llama_model_loader: - kv   9:                          llama.block_count u32              = 32
+query-optimizer  | llama_model_loader: - kv  10:                       llama.context_length u32              = 131072
+query-optimizer  | llama_model_loader: - kv  11:                     llama.embedding_length u32              = 4096
+query-optimizer  | llama_model_loader: - kv  12:                  llama.feed_forward_length u32              = 14336
+query-optimizer  | llama_model_loader: - kv  13:                 llama.attention.head_count u32              = 32
+query-optimizer  | llama_model_loader: - kv  14:              llama.attention.head_count_kv u32              = 8
+query-optimizer  | llama_model_loader: - kv  15:                       llama.rope.freq_base f32              = 500000.000000
+query-optimizer  | llama_model_loader: - kv  16:     llama.attention.layer_norm_rms_epsilon f32              = 0.000010
+query-optimizer  | llama_model_loader: - kv  17:                          general.file_type u32              = 15
+query-optimizer  | llama_model_loader: - kv  18:                           llama.vocab_size u32              = 128256
+query-optimizer  | llama_model_loader: - kv  19:                 llama.rope.dimension_count u32              = 128
+query-optimizer  | llama_model_loader: - kv  20:                       tokenizer.ggml.model str              = gpt2
+query-optimizer  | llama_model_loader: - kv  21:                         tokenizer.ggml.pre str              = llama-bpe
+query-optimizer  | llama_model_loader: - kv  22:                      tokenizer.ggml.tokens arr[str,128256]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+query-optimizer  | llama_model_loader: - kv  23:                  tokenizer.ggml.token_type arr[i32,128256]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+query-optimizer  | llama_model_loader: - kv  24:                      tokenizer.ggml.merges arr[str,280147]  = ["Ġ Ġ", "Ġ ĠĠĠ", "ĠĠ ĠĠ", "...
+query-optimizer  | llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 128000
+query-optimizer  | llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 128009
+query-optimizer  | llama_model_loader: - kv  27:                    tokenizer.chat_template str              = {{- bos_token }}\n{%- if custom_tools ...
+query-optimizer  | llama_model_loader: - kv  28:               general.quantization_version u32              = 2
+query-optimizer  | llama_model_loader: - type  f32:   66 tensors
+query-optimizer  | llama_model_loader: - type q4_K:  193 tensors
+query-optimizer  | llama_model_loader: - type q6_K:   33 tensors
+query-optimizer  | print_info: file format = GGUF V3 (latest)
+query-optimizer  | print_info: file type   = Q4_K - Medium
+query-optimizer  | print_info: file size   = 4.58 GiB (4.89 BPW) 
+query-optimizer  | load: printing all EOG tokens:
+query-optimizer  | load:   - 128001 ('<|end_of_text|>')
+query-optimizer  | load:   - 128008 ('<|eom_id|>')
+query-optimizer  | load:   - 128009 ('<|eot_id|>')
+query-optimizer  | load: special tokens cache size = 256
+query-optimizer  | load: token to piece cache size = 0.7999 MB
+query-optimizer  | print_info: arch             = llama
+query-optimizer  | print_info: vocab_only       = 1
+query-optimizer  | print_info: model type       = ?B
+query-optimizer  | print_info: model params     = 8.03 B
+query-optimizer  | print_info: general.name     = Meta Llama 3.1 8B Instruct
+query-optimizer  | print_info: vocab type       = BPE
+query-optimizer  | print_info: n_vocab          = 128256
+query-optimizer  | print_info: n_merges         = 280147
+query-optimizer  | print_info: BOS token        = 128000 '<|begin_of_text|>'
+query-optimizer  | print_info: EOS token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOT token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOM token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: LF token         = 198 'Ċ'
+query-optimizer  | print_info: EOG token        = 128001 '<|end_of_text|>'
+query-optimizer  | print_info: EOG token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: EOG token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: max token length = 256
+query-optimizer  | llama_model_load: vocab only - skipping tensors
+query-optimizer  | time=2025-11-08T21:08:57.166+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --model /root/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 --port 45423"
+query-optimizer  | time=2025-11-08T21:08:57.166+09:00 level=INFO source=server.go:470 msg="system memory" total="62.7 GiB" free="58.5 GiB" free_swap="1.7 GiB"
+query-optimizer  | time=2025-11-08T21:08:57.166+09:00 level=INFO source=memory.go:37 msg="new model will fit in available VRAM across minimum required GPUs, loading" model=/root/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 library=CUDA parallel=4 required="8.0 GiB" gpus=1
+query-optimizer  | time=2025-11-08T21:08:57.166+09:00 level=INFO source=server.go:522 msg=offload library=CUDA layers.requested=-1 layers.model=33 layers.offload=33 layers.split=[33] memory.available="[23.6 GiB]" memory.gpu_overhead="0 B" memory.required.full="8.0 GiB" memory.required.partial="8.0 GiB" memory.required.kv="2.0 GiB" memory.required.allocations="[8.0 GiB]" memory.weights.total="4.3 GiB" memory.weights.repeating="3.9 GiB" memory.weights.nonrepeating="411.0 MiB" memory.graph.full="1.1 GiB" memory.graph.partial="1.1 GiB"
+query-optimizer  | time=2025-11-08T21:08:57.179+09:00 level=INFO source=runner.go:910 msg="starting go runner"
+query-optimizer  | load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-haswell.so
+query-optimizer  | ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+query-optimizer  | ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+query-optimizer  | ggml_cuda_init: found 2 CUDA devices:
+query-optimizer  |   Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, ID: GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648
+query-optimizer  |   Device 1: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, ID: GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e
+query-optimizer  | load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v12/libggml-cuda.so
+query-optimizer  | time=2025-11-08T21:08:57.382+09:00 level=INFO source=ggml.go:104 msg=system CPU.0.SSE3=1 CPU.0.SSSE3=1 CPU.0.AVX=1 CPU.0.AVX2=1 CPU.0.F16C=1 CPU.0.FMA=1 CPU.0.BMI2=1 CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 CUDA.0.ARCHS=500,520,600,610,700,750,800,860,890,900,1200 CUDA.0.USE_GRAPHS=1 CUDA.0.PEER_MAX_BATCH_SIZE=128 CUDA.1.ARCHS=500,520,600,610,700,750,800,860,890,900,1200 CUDA.1.USE_GRAPHS=1 CUDA.1.PEER_MAX_BATCH_SIZE=128 compiler=cgo(gcc)
+query-optimizer  | time=2025-11-08T21:08:57.383+09:00 level=INFO source=runner.go:946 msg="Server listening on 127.0.0.1:45423"
+query-optimizer  | time=2025-11-08T21:08:57.394+09:00 level=INFO source=runner.go:845 msg=load request="{Operation:commit LoraPath:[] Parallel:4 BatchSize:512 FlashAttention:false KvSize:16384 KvCacheType: NumThreads:12 GPULayers:33[ID:GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 Layers:33(0..32)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:true}"
+query-optimizer  | time=2025-11-08T21:08:57.394+09:00 level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+query-optimizer  | time=2025-11-08T21:08:57.394+09:00 level=INFO source=server.go:1285 msg="waiting for server to become available" status="llm server loading model"
+query-optimizer  | ggml_backend_cuda_device_get_memory device GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 utilizing NVML memory reporting free: 25305022464 total: 25769803776
+query-optimizer  | llama_model_load_from_file_impl: using device CUDA0 (NVIDIA GeForce RTX 3090) (0000:04:00.0) - 24132 MiB free
+query-optimizer  | ggml_backend_cuda_device_get_memory device GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e utilizing NVML memory reporting free: 24805310464 total: 25769803776
+query-optimizer  | llama_model_load_from_file_impl: using device CUDA1 (NVIDIA GeForce RTX 3090) (0000:0f:00.0) - 23656 MiB free
+query-optimizer  | llama_model_loader: loaded meta data with 29 key-value pairs and 292 tensors from /root/.ollama/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29 (version GGUF V3 (latest))
+query-optimizer  | llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+query-optimizer  | llama_model_loader: - kv   0:                       general.architecture str              = llama
+query-optimizer  | llama_model_loader: - kv   1:                               general.type str              = model
+query-optimizer  | llama_model_loader: - kv   2:                               general.name str              = Meta Llama 3.1 8B Instruct
+query-optimizer  | llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+query-optimizer  | llama_model_loader: - kv   4:                           general.basename str              = Meta-Llama-3.1
+query-optimizer  | llama_model_loader: - kv   5:                         general.size_label str              = 8B
+query-optimizer  | llama_model_loader: - kv   6:                            general.license str              = llama3.1
+query-optimizer  | llama_model_loader: - kv   7:                               general.tags arr[str,6]       = ["facebook", "meta", "pytorch", "llam...
+query-optimizer  | llama_model_loader: - kv   8:                          general.languages arr[str,8]       = ["en", "de", "fr", "it", "pt", "hi", ...
+query-optimizer  | llama_model_loader: - kv   9:                          llama.block_count u32              = 32
+query-optimizer  | llama_model_loader: - kv  10:                       llama.context_length u32              = 131072
+query-optimizer  | llama_model_loader: - kv  11:                     llama.embedding_length u32              = 4096
+query-optimizer  | llama_model_loader: - kv  12:                  llama.feed_forward_length u32              = 14336
+query-optimizer  | llama_model_loader: - kv  13:                 llama.attention.head_count u32              = 32
+query-optimizer  | llama_model_loader: - kv  14:              llama.attention.head_count_kv u32              = 8
+query-optimizer  | llama_model_loader: - kv  15:                       llama.rope.freq_base f32              = 500000.000000
+query-optimizer  | llama_model_loader: - kv  16:     llama.attention.layer_norm_rms_epsilon f32              = 0.000010
+query-optimizer  | llama_model_loader: - kv  17:                          general.file_type u32              = 15
+query-optimizer  | llama_model_loader: - kv  18:                           llama.vocab_size u32              = 128256
+query-optimizer  | llama_model_loader: - kv  19:                 llama.rope.dimension_count u32              = 128
+query-optimizer  | llama_model_loader: - kv  20:                       tokenizer.ggml.model str              = gpt2
+query-optimizer  | llama_model_loader: - kv  21:                         tokenizer.ggml.pre str              = llama-bpe
+query-optimizer  | llama_model_loader: - kv  22:                      tokenizer.ggml.tokens arr[str,128256]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+query-optimizer  | llama_model_loader: - kv  23:                  tokenizer.ggml.token_type arr[i32,128256]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+query-optimizer  | llama_model_loader: - kv  24:                      tokenizer.ggml.merges arr[str,280147]  = ["Ġ Ġ", "Ġ ĠĠĠ", "ĠĠ ĠĠ", "...
+query-optimizer  | llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 128000
+query-optimizer  | llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 128009
+query-optimizer  | llama_model_loader: - kv  27:                    tokenizer.chat_template str              = {{- bos_token }}\n{%- if custom_tools ...
+query-optimizer  | llama_model_loader: - kv  28:               general.quantization_version u32              = 2
+query-optimizer  | llama_model_loader: - type  f32:   66 tensors
+query-optimizer  | llama_model_loader: - type q4_K:  193 tensors
+query-optimizer  | llama_model_loader: - type q6_K:   33 tensors
+query-optimizer  | print_info: file format = GGUF V3 (latest)
+query-optimizer  | print_info: file type   = Q4_K - Medium
+query-optimizer  | print_info: file size   = 4.58 GiB (4.89 BPW) 
+query-optimizer  | load: printing all EOG tokens:
+query-optimizer  | load:   - 128001 ('<|end_of_text|>')
+query-optimizer  | load:   - 128008 ('<|eom_id|>')
+query-optimizer  | load:   - 128009 ('<|eot_id|>')
+query-optimizer  | load: special tokens cache size = 256
+query-optimizer  | load: token to piece cache size = 0.7999 MB
+query-optimizer  | print_info: arch             = llama
+query-optimizer  | print_info: vocab_only       = 0
+query-optimizer  | print_info: n_ctx_train      = 131072
+query-optimizer  | print_info: n_embd           = 4096
+query-optimizer  | print_info: n_layer          = 32
+query-optimizer  | print_info: n_head           = 32
+query-optimizer  | print_info: n_head_kv        = 8
+query-optimizer  | print_info: n_rot            = 128
+query-optimizer  | print_info: n_swa            = 0
+query-optimizer  | print_info: is_swa_any       = 0
+query-optimizer  | print_info: n_embd_head_k    = 128
+query-optimizer  | print_info: n_embd_head_v    = 128
+query-optimizer  | print_info: n_gqa            = 4
+query-optimizer  | print_info: n_embd_k_gqa     = 1024
+query-optimizer  | print_info: n_embd_v_gqa     = 1024
+query-optimizer  | print_info: f_norm_eps       = 0.0e+00
+query-optimizer  | print_info: f_norm_rms_eps   = 1.0e-05
+query-optimizer  | print_info: f_clamp_kqv      = 0.0e+00
+query-optimizer  | print_info: f_max_alibi_bias = 0.0e+00
+query-optimizer  | print_info: f_logit_scale    = 0.0e+00
+query-optimizer  | print_info: f_attn_scale     = 0.0e+00
+query-optimizer  | print_info: n_ff             = 14336
+query-optimizer  | print_info: n_expert         = 0
+query-optimizer  | print_info: n_expert_used    = 0
+query-optimizer  | print_info: causal attn      = 1
+query-optimizer  | print_info: pooling type     = 0
+query-optimizer  | print_info: rope type        = 0
+query-optimizer  | print_info: rope scaling     = linear
+query-optimizer  | print_info: freq_base_train  = 500000.0
+query-optimizer  | print_info: freq_scale_train = 1
+query-optimizer  | print_info: n_ctx_orig_yarn  = 131072
+query-optimizer  | print_info: rope_finetuned   = unknown
+query-optimizer  | print_info: model type       = 8B
+query-optimizer  | print_info: model params     = 8.03 B
+query-optimizer  | print_info: general.name     = Meta Llama 3.1 8B Instruct
+query-optimizer  | print_info: vocab type       = BPE
+query-optimizer  | print_info: n_vocab          = 128256
+query-optimizer  | print_info: n_merges         = 280147
+query-optimizer  | print_info: BOS token        = 128000 '<|begin_of_text|>'
+query-optimizer  | print_info: EOS token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOT token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOM token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: LF token         = 198 'Ċ'
+query-optimizer  | print_info: EOG token        = 128001 '<|end_of_text|>'
+query-optimizer  | print_info: EOG token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: EOG token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: max token length = 256
+query-optimizer  | load_tensors: loading model tensors, this can take a while... (mmap = true)
+query-optimizer  | load_tensors: offloading 32 repeating layers to GPU
+query-optimizer  | load_tensors: offloading output layer to GPU
+query-optimizer  | load_tensors: offloaded 33/33 layers to GPU
+query-optimizer  | load_tensors:        CUDA0 model buffer size =  4403.49 MiB
+query-optimizer  | load_tensors:   CPU_Mapped model buffer size =   281.81 MiB
+query-optimizer  | llama_init_from_model: model default pooling_type is [0], but [-1] was specified
+query-optimizer  | llama_context: constructing llama_context
+query-optimizer  | llama_context: n_seq_max     = 4
+query-optimizer  | llama_context: n_ctx         = 16384
+query-optimizer  | llama_context: n_ctx_per_seq = 4096
+query-optimizer  | llama_context: n_batch       = 2048
+query-optimizer  | llama_context: n_ubatch      = 512
+query-optimizer  | llama_context: causal_attn   = 1
+query-optimizer  | llama_context: flash_attn    = disabled
+query-optimizer  | llama_context: kv_unified    = false
+query-optimizer  | llama_context: freq_base     = 500000.0
+query-optimizer  | llama_context: freq_scale    = 1
+query-optimizer  | llama_context: n_ctx_per_seq (4096) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+query-optimizer  | llama_context:  CUDA_Host  output buffer size =     2.02 MiB
+query-optimizer  | llama_kv_cache:      CUDA0 KV buffer size =  2048.00 MiB
+query-optimizer  | llama_kv_cache: size = 2048.00 MiB (  4096 cells,  32 layers,  4/4 seqs), K (f16): 1024.00 MiB, V (f16): 1024.00 MiB
+query-optimizer  | llama_context: pipeline parallelism enabled (n_copies=4)
+query-optimizer  | llama_context:      CUDA0 compute buffer size =   368.03 MiB
+query-optimizer  | llama_context:  CUDA_Host compute buffer size =    56.04 MiB
+query-optimizer  | llama_context: graph nodes  = 1190
+query-optimizer  | llama_context: graph splits = 2
+query-optimizer  | time=2025-11-08T21:09:26.760+09:00 level=INFO source=server.go:1289 msg="llama runner started in 29.59 seconds"
+query-optimizer  | time=2025-11-08T21:09:26.760+09:00 level=INFO source=sched.go:500 msg="loaded runners" count=1
+query-optimizer  | time=2025-11-08T21:09:26.760+09:00 level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+query-optimizer  | time=2025-11-08T21:09:26.760+09:00 level=INFO source=server.go:1289 msg="llama runner started in 29.59 seconds"
+query-optimizer  | [GIN] 2025/11/08 - 21:09:28 |[97;42m 200 [0m| 32.017454044s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 1/50 [00:32<26:10, 32.05s/矛盾][GIN] 2025/11/08 - 21:09:28 |[97;42m 200 [0m| 32.186088146s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 2/50 [00:32<10:37, 13.29s/矛盾][GIN] 2025/11/08 - 21:09:28 |[97;42m 200 [0m| 32.543868339s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   6% 3/50 [00:32<05:47,  7.38s/矛盾][GIN] 2025/11/08 - 21:09:29 |[97;42m 200 [0m| 32.770385364s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   8% 4/50 [00:32<03:29,  4.56s/矛盾][GIN] 2025/11/08 - 21:09:29 |[97;42m 200 [0m|  1.574216156s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  10% 5/50 [00:33<02:24,  3.21s/矛盾][GIN] 2025/11/08 - 21:09:29 |[97;42m 200 [0m| 33.607868409s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/08 - 21:09:30 |[97;42m 200 [0m|  1.715057086s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  14% 7/50 [00:33<01:11,  1.66s/矛盾][GIN] 2025/11/08 - 21:09:30 |[97;42m 200 [0m|  1.872554976s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  16% 8/50 [00:34<00:56,  1.36s/矛盾][GIN] 2025/11/08 - 21:09:31 |[97;42m 200 [0m|  2.154947362s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  18% 9/50 [00:34<00:46,  1.12s/矛盾][GIN] 2025/11/08 - 21:09:31 |[97;42m 200 [0m|  1.506816105s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 10 件
+query-optimizer  | 矛盾修正中:  20% 10/50 [00:35<00:34,  1.17矛盾/s][GIN] 2025/11/08 - 21:09:31 |[97;42m 200 [0m|  1.802331721s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  22% 11/50 [00:35<00:27,  1.43矛盾/s][GIN] 2025/11/08 - 21:09:32 |[97;42m 200 [0m|  1.981193926s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  24% 12/50 [00:35<00:24,  1.58矛盾/s][GIN] 2025/11/08 - 21:09:32 |[97;42m 200 [0m|  1.851331203s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  26% 13/50 [00:36<00:20,  1.79矛盾/s][GIN] 2025/11/08 - 21:09:32 |[97;42m 200 [0m|  1.553832442s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  28% 14/50 [00:36<00:16,  2.19矛盾/s][GIN] 2025/11/08 - 21:09:33 |[97;42m 200 [0m|  1.810941924s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  30% 15/50 [00:36<00:15,  2.22矛盾/s][GIN] 2025/11/08 - 21:09:33 |[97;42m 200 [0m|  2.067434633s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  32% 16/50 [00:37<00:16,  2.06矛盾/s][GIN] 2025/11/08 - 21:09:33 |[97;42m 200 [0m|  1.432918926s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  34% 17/50 [00:37<00:13,  2.46矛盾/s][GIN] 2025/11/08 - 21:09:34 |[97;42m 200 [0m|  1.993034637s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  36% 18/50 [00:37<00:10,  2.96矛盾/s][GIN] 2025/11/08 - 21:09:34 |[97;42m 200 [0m|  2.103688114s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  38% 19/50 [00:38<00:13,  2.23矛盾/s][GIN] 2025/11/08 - 21:09:35 |[97;42m 200 [0m|  1.992164622s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 20 件
+query-optimizer  | 矛盾修正中:  40% 20/50 [00:38<00:12,  2.44矛盾/s][GIN] 2025/11/08 - 21:09:35 |[97;42m 200 [0m|  1.540520894s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  42% 21/50 [00:39<00:11,  2.57矛盾/s][GIN] 2025/11/08 - 21:09:35 |[97;42m 200 [0m|  2.036433519s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  44% 22/50 [00:39<00:09,  2.83矛盾/s][GIN] 2025/11/08 - 21:09:36 |[97;42m 200 [0m|   1.89655993s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  46% 23/50 [00:39<00:08,  3.08矛盾/s][GIN] 2025/11/08 - 21:09:36 |[97;42m 200 [0m|  2.068648466s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  48% 24/50 [00:40<00:12,  2.03矛盾/s][GIN] 2025/11/08 - 21:09:36 |[97;42m 200 [0m|  1.852500367s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  50% 25/50 [00:40<00:09,  2.66矛盾/s][GIN] 2025/11/08 - 21:09:37 |[97;42m 200 [0m|   1.67771083s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  52% 26/50 [00:40<00:07,  3.21矛盾/s][GIN] 2025/11/08 - 21:09:37 |[97;42m 200 [0m|  1.731904374s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  54% 27/50 [00:41<00:07,  3.16矛盾/s][GIN] 2025/11/08 - 21:09:38 |[97;42m 200 [0m|  2.398478274s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  56% 28/50 [00:42<00:10,  2.00矛盾/s][GIN] 2025/11/08 - 21:09:38 |[97;42m 200 [0m|  1.586227395s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  58% 29/50 [00:42<00:08,  2.50矛盾/s][GIN] 2025/11/08 - 21:09:38 |[97;42m 200 [0m|  1.799569007s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 30 件
+query-optimizer  | 矛盾修正中:  60% 30/50 [00:42<00:06,  3.19矛盾/s][GIN] 2025/11/08 - 21:09:39 |[97;42m 200 [0m|  2.356247804s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  62% 31/50 [00:43<00:08,  2.14矛盾/s][GIN] 2025/11/08 - 21:09:39 |[97;42m 200 [0m|  2.466434302s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  64% 32/50 [00:43<00:08,  2.18矛盾/s][GIN] 2025/11/08 - 21:09:40 |[97;42m 200 [0m|  1.461212409s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/08 - 21:09:40 |[97;42m 200 [0m|  1.808480767s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  68% 34/50 [00:44<00:04,  3.25矛盾/s][GIN] 2025/11/08 - 21:09:40 |[97;42m 200 [0m|  2.239542991s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  70% 35/50 [00:44<00:06,  2.45矛盾/s][GIN] 2025/11/08 - 21:09:41 |[97;42m 200 [0m|  1.500817601s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  72% 36/50 [00:45<00:06,  2.28矛盾/s][GIN] 2025/11/08 - 21:09:41 |[97;42m 200 [0m|  2.044666571s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  74% 37/50 [00:45<00:04,  2.87矛盾/s][GIN] 2025/11/08 - 21:09:41 |[97;42m 200 [0m|  1.769881113s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  76% 38/50 [00:45<00:03,  3.11矛盾/s][GIN] 2025/11/08 - 21:09:42 |[97;42m 200 [0m|  2.114391986s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  78% 39/50 [00:46<00:04,  2.64矛盾/s][GIN] 2025/11/08 - 21:09:42 |[97;42m 200 [0m|  1.929426749s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 40 件
+query-optimizer  | 矛盾修正中:  80% 40/50 [00:46<00:04,  2.37矛盾/s][GIN] 2025/11/08 - 21:09:43 |[97;42m 200 [0m|  1.605800023s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  82% 41/50 [00:46<00:03,  2.58矛盾/s][GIN] 2025/11/08 - 21:09:43 |[97;42m 200 [0m|  1.933978596s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  84% 42/50 [00:47<00:02,  2.95矛盾/s][GIN] 2025/11/08 - 21:09:43 |[97;42m 200 [0m|  2.062016673s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  86% 43/50 [00:47<00:02,  2.61矛盾/s][GIN] 2025/11/08 - 21:09:44 |[97;42m 200 [0m|  1.714620222s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  88% 44/50 [00:48<00:02,  2.10矛盾/s][GIN] 2025/11/08 - 21:09:44 |[97;42m 200 [0m|   1.55135708s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  90% 45/50 [00:48<00:01,  2.65矛盾/s][GIN] 2025/11/08 - 21:09:44 |[97;42m 200 [0m|  2.397306669s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/08 - 21:09:45 |[97;42m 200 [0m|  1.900024435s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  94% 47/50 [00:49<00:01,  2.99矛盾/s][GIN] 2025/11/08 - 21:09:45 |[97;42m 200 [0m|  2.117653582s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:  96% 48/50 [00:49<00:00,  2.34矛盾/s][GIN] 2025/11/08 - 21:09:46 |[97;42m 200 [0m|  1.508492238s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/08 - 21:09:46 |[97;42m 200 [0m|  1.401954691s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 50 件
+query-optimizer  | 矛盾修正中: 100% 50/50 [00:49<00:00,  3.62矛盾/s]矛盾修正中: 100% 50/50 [00:49<00:00,  1.00矛盾/s]
+query-optimizer  | 修正完了: 50 箇所
+query-optimizer  |   3レコード比較: 50 クエリ (247.14秒)
+query-optimizer  | 
+query-optimizer  | === 修正結果の統合 ===
+query-optimizer  | 初期ペア数: 480
+query-optimizer  | 追加ペア: 51
+query-optimizer  | 削除ペア: 86
+query-optimizer  | 最終ペア数: 444
+query-optimizer  | 
+query-optimizer  | === レポート生成中 ===
+query-optimizer  | 修正前の評価指標を計算中...
+query-optimizer  | 修正後の評価指標を計算中...
+query-optimizer  | 
+query-optimizer  | レポートを保存しました: optimization_results/query_optimizer_llama3.1_8b_20251108_210947_report.txt
+query-optimizer  | 最終グラフを保存しました: optimization_results/query_optimizer_llama3.1_8b_20251108_210947_final_graph.json
+query-optimizer  | 修正詳細を保存しました: optimization_results/query_optimizer_llama3.1_8b_20251108_210947_corrections.jsonl
+query-optimizer  | キャッシュを保存しました: 50 件
+query-optimizer  | 
+query-optimizer  | ===== 処理完了 =====
+query-optimizer  | 総処理時間: 49.92秒
+query-optimizer  | 検出矛盾数: 300
+query-optimizer  | 修正実行数: 50
+query-optimizer  | 
+query-optimizer  | ===== Query Optimizer Completed =====
+query-optimizer  | 
+query-optimizer  | Results saved in optimization_results directory:
+query-optimizer  | total 112K
+query-optimizer  | -rw-r--r-- 1 root root  60K Nov  8 21:09 query_optimizer_llama3.1_8b_20251108_210947_corrections.jsonl
+query-optimizer  | -rw-r--r-- 1 root root  46K Nov  8 21:09 query_optimizer_llama3.1_8b_20251108_210947_final_graph.json
+query-optimizer  | -rw-r--r-- 1 root root 3.0K Nov  8 21:09 query_optimizer_llama3.1_8b_20251108_210947_report.txt
+[Kquery-optimizer exited with code 0

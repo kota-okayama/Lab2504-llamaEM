@@ -1,0 +1,15 @@
+[
+  {
+    "name": "full",
+    "fields": [
+      "bib1_title",
+      "bib1_author",
+      "bib1_publisher",
+      "bib1_pubdate"
+    ],
+    "embeddings_file": "results_bibkyoto/run_2k_ite1_kyoto/embeddings/embeddings_full.npy",
+    "ids_file": "results_bibkyoto/run_2k_ite1_kyoto/embeddings/record_ids_full.pkl",
+    "record_count": 2000,
+    "dimension": 1536
+  }
+]

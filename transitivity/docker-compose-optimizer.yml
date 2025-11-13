@@ -1,0 +1,118 @@
+version: '3.8'
+
+services:
+  query-optimizer:
+    build:
+      context: .
+      dockerfile: Dockerfile.optimizer
+    container_name: query-optimizer
+    environment:
+      # === 高性能マシン用設定 ===
+      - MAX_CONCURRENT=${MAX_CONCURRENT:-5}  # 同時実行数
+      - MODEL=${MODEL:-llama3.1:8b}  # 使用モデル
+      - OLLAMA_NUM_PARALLEL=${OLLAMA_NUM_PARALLEL:-4}  # Ollama並列処理数
+      
+      # === ファイルパス設定（カスタマイズ可能） ===
+      - SELECTING_RESULTS=${SELECTING_RESULTS:-results_music/run_1k_ite0_music/evaluation_results/transitivity_eval_llama3.1_8b_20251028_034205.jsonl}
+      - KNN_GRAPH=${KNN_GRAPH:-results_music/run_1k_ite0_music/graphs/knn_graph_full_k10.json}
+      - GROUND_TRUTH_YAML=${GROUND_TRUTH_YAML:-benchmark/music_lepizig_20241024/1k/record.yml}
+      - DATA_TYPE=${DATA_TYPE:-music}
+      - MAX_CORRECTIONS=${MAX_CORRECTIONS:-}  # 空の場合は全件処理
+      
+      # === Ollama設定 ===
+      - OLLAMA_MAX_LOADED_MODELS=2  # 複数モデル同時読み込み
+      - OLLAMA_KEEP_ALIVE=30m       # モデル保持時間延長
+      - OLLAMA_HOST=0.0.0.0:11434
+      
+      # === GPU設定 ===
+      - CUDA_VISIBLE_DEVICES=0,1    # デュアルRTX 3090を両方使用
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      
+      # === システム最適化 ===
+      - OMP_NUM_THREADS=12          # OpenMP並列数
+      - PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:512
+      - TOKENIZERS_PARALLELISM=true
+      - TZ=Asia/Tokyo               # 日本時間設定
+      
+    volumes:
+      # プロジェクト全体をマウント
+      - .:/app
+      # Ollamaモデルの永続化
+      - ollama_models:/root/.ollama
+      # GPUドライバー用
+      - /usr/lib/x86_64-linux-gnu/libcuda.so.1:/usr/lib/x86_64-linux-gnu/libcuda.so.1:ro
+      
+    ports:
+      - "11434:11434"
+      
+    # === 高性能リソース設定 ===
+    deploy:
+      resources:
+        limits:
+          memory: 48G               # 64GBの75%使用
+          cpus: '20.0'              # 24コアの83%使用
+        reservations:
+          memory: 32G               # 予約メモリ
+          cpus: '16.0'              # 予約CPU
+          
+    # === GPU設定 ===
+    runtime: nvidia
+    
+    # === 高性能設定 ===
+    restart: "no"
+    stdin_open: true
+    tty: true
+    
+    # 共有メモリサイズを大幅増加（GPU処理用）
+    shm_size: '8gb'
+    
+    # IPC設定（プロセス間通信最適化）
+    ipc: host
+    
+    # ネットワーク最適化
+    network_mode: host
+    
+    # ulimit設定でシステム制限を緩和
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 1048576
+        hard: 1048576
+      nproc:
+        soft: 65536
+        hard: 65536
+        
+    # セキュリティ設定（GPU使用のため）
+    privileged: false
+    cap_add:
+      - SYS_NICE
+      - SYS_RESOURCE
+      
+    # CPU親和性設定（パフォーマンス向上）
+    cpuset: "0-23"  # 全CPUコアを使用
+
+# === ボリューム定義 ===
+volumes:
+  ollama_models:
+    driver: local
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

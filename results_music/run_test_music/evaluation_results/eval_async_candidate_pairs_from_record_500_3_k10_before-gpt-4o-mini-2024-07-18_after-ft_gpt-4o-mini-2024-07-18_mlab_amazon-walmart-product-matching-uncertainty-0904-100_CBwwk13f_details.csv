@@ -1,0 +1,2 @@
+﻿record_id_1,record_id_2,ground_truth_similar,predicted_similar_before,score_before,error_before,predicted_similar_after,score_after,error_after
+71d182d6-6747-45b0-90cb-390cf8083261,fdb34ccb-6471-4c25-bd2e-798d4f8db503,False,False,0.0,,False,0.0,

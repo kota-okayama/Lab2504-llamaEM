@@ -1,0 +1,15 @@
+[
+  {
+    "name": "full",
+    "fields": [
+      "givenname",
+      "surname",
+      "suburb",
+      "postcode"
+    ],
+    "embeddings_file": "results_person/run_500_200_person/embeddings/embeddings_full.npy",
+    "ids_file": "results_person/run_500_200_person/embeddings/record_ids_full.pkl",
+    "record_count": 501,
+    "dimension": 1536
+  }
+]

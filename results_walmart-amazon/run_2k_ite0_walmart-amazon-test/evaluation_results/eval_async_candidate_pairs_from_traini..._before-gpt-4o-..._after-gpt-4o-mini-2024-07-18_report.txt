@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-14 07:43:11
+
+## 評価対象
+- 書誌データ: benchmark/product_walmart_amazon/refined/topN_large_clusters/2k/training_set_1.yml
+- K近傍ペアリスト: results_walmart-amazon/run_2k_ite0_walmart-amazon/llm_evaluation_pairs/candidate_pairs_from_training_set_1_k10.csv (14031 ペア)
+- 全レコード数: 2000
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 422.25秒
+- ファインチューニング後モデル評価時間: 11.29秒
+- 平均処理時間（前）: 0.030秒/ペア
+- 平均処理時間（後）: 0.001秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 237                | FN: 31                
+  Actual: Negative  | FP: 28                 | TN: 13734             
+- 適合率: 0.8943, 再現率: 0.8843, F1: 0.8893
+- エラー数: 1
+
+### クラスタリング評価（前）
+- ARI: 0.8909
+- NMI: 0.9979
+- Homogeneity: 0.9973, Completeness: 0.9986, V-measure: 0.9979
+
+### ファインチューニング後モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 237                | FN: 31                
+  Actual: Negative  | FP: 28                 | TN: 13734             
+- 適合率: 0.8943, 再現率: 0.8843, F1: 0.8893
+- エラー数: 1
+
+### クラスタリング評価（後）
+- ARI: 0.8909
+- NMI: 0.9979
+- Homogeneity: 0.9973, Completeness: 0.9986, V-measure: 0.9979
+
+## 全ペア推論評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 249                | FN: 24                
+  Actual: Negative  | FP: 37                 | TN: 1998690           
+- 適合率: 0.8706, 再現率: 0.9121, F1: 0.8909
+
+### ファインチューニング後モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 249                | FN: 24                
+  Actual: Negative  | FP: 37                 | TN: 1998690           
+- 適合率: 0.8706, 再現率: 0.9121, F1: 0.8909
+
+## 改善度
+- F1スコア改善: +0.0000
+- ARI改善: +0.0000
+- 全ペアF1改善: +0.0000

@@ -1,0 +1,1213 @@
+[
+  {
+    "anchor_id": "d46c87db-6b1f-46cc-bc06-fd2bfd66bdfd",
+    "violations": [
+      {
+        "records": [
+          4,
+          3
+        ],
+        "description": "Different suburbs and postcodes"
+      },
+      {
+        "records": [
+          4,
+          5
+        ],
+        "description": "Different suburbs and postcodes"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c6b6604d-5a70-4ce9-b806-b9615f00f926",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ],
+        "description": "All records except record 1 have mismatch on surname and/or suburb/postcode with the anchor record"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "7e1ec020-eff3-4dcc-ab0d-d7378ecd6aa3",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ],
+        "description": "Transitivity violation due to mismatch on suburb and postcode"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c6a77f02-c1f5-4e3e-baaf-cc586f2d8822",
+    "violations": [
+      {
+        "records": [
+          4,
+          8,
+          9,
+          10
+        ],
+        "description": "record 4 does not match records 8, 9, or 10 due to different givenname and surname"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d4a447c1-e6aa-45e5-98c4-27653c915a0c",
+    "violations": [
+      {
+        "records": [
+          6,
+          7,
+          8
+        ],
+        "description": "All pairs have different surnames or givennames, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f5807351-d2a8-4266-bd94-0ffdd72f9280",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 matches the anchor record but does not match Record 2; however, Record 2 was initially selected due to lack of matching information"
+      },
+      {
+        "records": [
+          4,
+          5,
+          6,
+          7,
+          10
+        ],
+        "description": "These records do not directly match the anchor record and only share Suburb/Postcode with other selected records"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "98f27f00-77d9-4bf9-927e-01be3f43a28e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "description": "Records 2-5 have identical information but do not match record 1 or 10. This indicates a transitivity violation as records 2-5 are considered matches to the anchor but do not match other selected records (1 and 10)."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5b783076-4f62-44af-8aca-1b6df75f27e0",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "A≈Anchor and B≈Anchor but A≉B due to different surname"
+      },
+      {
+        "records": [
+          4,
+          10
+        ],
+        "description": "A≈Anchor and B≈Anchor but A≉B due to different surname"
+      },
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "A≈Anchor and B≈Anchor but A≉B due to different surname"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "7e0d7f82-5556-435b-ad6a-4952c99df027",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "different postcodes"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "different postcodes"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "70c2b4ac-8823-48cd-8435-79223dd5ca81",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Transitivity violation due to different suburb spelling and postcode format between records 1 and 9."
+      },
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Transitivity violation due to different suburb spelling and postcode format between records 2 and 9."
+      },
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "Transitivity violation due to different suburb spelling and postcode format between records 3 and 9."
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 6
+  },
+  {
+    "anchor_id": "3c409a42-610c-4c5a-89c8-6207f03d6ed8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "description": "Records 1-5 are identical, but record 6 has a different postcode and minor variation in surname spelling, violating transitivity with the other records."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4835a5ec-6c9c-4e2e-8061-03a681d51fd8",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "description": "all records have different givennames or surnames except for the briana hamilton group"
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "22983066-81d5-409d-9941-b2fd8a755a2e",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7b01d4d1-62a9-4e53-9e90-88e4fb648396",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          9
+        ],
+        "description": "Candidates 3 and 4 match each other but not candidate 9, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "242a63e0-64a9-4230-bcb1-f78ca4f93fe3",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        "description": "all records have different given names except for the group of john wawruck"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "da31c73e-0bc8-4a22-a400-e197dcc49961",
+    "violations": [
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "Different surnames ('durham' vs 'joyner')"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4e7ba3b1-f443-4558-9c11-c1019f3b45da",
+    "violations": [
+      {
+        "records": [
+          2,
+          8,
+          9,
+          10
+        ],
+        "description": "Transitivity is violated because records with matching Givenname have different Surnames and Suburbs."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5a83854c-1aa6-400a-b01a-23bb51ae2a41",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "description": "All records have identical information except for record [7] which has a minor error in Postcode"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f0f54d65-6e58-4a90-a68c-e924200151fb",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Significant suburb variation between the two records."
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 6
+  },
+  {
+    "anchor_id": "4303a011-b4e7-4b8f-9922-9b5aa4da302c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different suburb spellings despite matching anchor record"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different suburb spellings despite matching anchor record"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different suburb spellings despite matching anchor record"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different suburb spellings despite matching anchor record"
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different suburb spellings despite matching anchor record"
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 6
+  },
+  {
+    "anchor_id": "b5e31599-de77-40a5-b0ec-fb422c31df14",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Transitivity violation due to non-matching givenname and surname between the two selected records initially thought to be a match with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "33bd1baf-bfe5-423d-969f-059b82f6ec36",
+    "violations": [
+      {
+        "records": [
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "description": "All records have different Givenname or Surname compared to the anchor record"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "69b45bdd-061b-45b0-ab2e-11087e68a9ae",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "transitivity violation due to different givenname and postcode"
+      },
+      {
+        "records": [
+          4,
+          10
+        ],
+        "description": "transitivity violation due to different givenname and postcode"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e4d1ce4a-43eb-40fb-aa6c-1b8ae70e8750",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "description": "All these records have different givennames but same surname and suburb and postcode."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cad0a734-d468-417a-91fc-6fedc0b725fd",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different surnames ('jones' and 'garland')"
+      },
+      {
+        "records": [
+          4,
+          7
+        ],
+        "description": "Different surnames ('garland' and 'richmond')"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2db4ecd1-c4b9-43c2-952c-c2352c37e436",
+    "violations": [
+      {
+        "records": [
+          5,
+          7
+        ],
+        "description": "do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "35a49de8-a775-431a-bf4d-f309ce8ac86c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          7
+        ],
+        "description": "All three records have multiple mismatches with each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "925d5e61-3215-446d-af40-d15a2170c3fd",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1, 2, and 3 violate transitivity because record 1 does not match records 2 or 3 despite all being matched to the anchor record initially."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe022f34-e569-47a4-9190-7716613d21b3",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Suburb name typo and postcode mismatch between records 1 and 3"
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Givenname typo and suburb name typo between records 1 and 7"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "949494b6-304b-4e87-b8ea-6916c936618e",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          9
+        ],
+        "description": "All selected records have different Surnames or Postcodes/Suburbs, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4f8da1e8-fcbf-4204-925b-07e9b505be25",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different suburb spellings"
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 7
+  },
+  {
+    "anchor_id": "a3a20326-7bd6-45a4-962c-288859aade99",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10
+        ],
+        "description": "Records 1-7 are identical but do not match record 10 due to minor variations in givenname and suburb spelling."
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cffed813-4451-4650-88cf-d7a34d094b19",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          10
+        ],
+        "description": "All records match the anchor but not each other due to different givenname and surname in record 10"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0e316c64-25c4-426b-a47b-9cb75d51a008",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Significant variation in Suburb"
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 7
+  },
+  {
+    "anchor_id": "8e6722ae-f951-47b4-bf6a-500f151d631e",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "All pairs have at least one mismatched attribute"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4bcbd9fb-2a89-472f-880f-385dddb7ff57",
+    "violations": [
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "They have different suburbs and postcodes, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9b617fde-efb2-4545-ae0e-e440111a8031",
+    "violations": [
+      {
+        "records": [
+          2,
+          8,
+          9
+        ],
+        "description": "all three records match the anchor but not each other due to different names"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c6f66c19-75ba-4909-98c5-f628b8624d05",
+    "violations": [
+      {
+        "records": [
+          4,
+          9
+        ],
+        "description": "do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "38bdd585-f8a3-4add-9e6b-be83073d3e74",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to postcode mismatch between Records 2 and 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "8586d97a-ed1c-44cf-8c8a-ec4a2d52abb5",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different surname (harrington vs harrinkton)"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Typo in postcode (283o4) but different surname (harrington vs harrinkton)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "8c6109b7-49c0-4ba1-a063-a4d4c87d3c5d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to different spellings of Suburb (Fayetteville vs fayeteville)"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b84f19a9-1060-415c-afff-219ebe23650b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to inconsistent matching between records with similar variations in suburb spelling and postcode formatting."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "70dc2def-757c-43b7-9c14-7116483a8aa9",
+    "violations": [
+      {
+        "records": [
+          6,
+          8,
+          10
+        ],
+        "description": "all three records have different given names and/or surnames, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bab5376e-91e2-403c-b98c-ec2e72706d99",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "The initial selection of record 10 was incorrect; it does not match the anchor or any other selected records."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "18db900a-664a-4035-91e1-32a990b039a7",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 violate transitivity because they both match the anchor record but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8de0f403-2478-40cc-8bbd-19cd385a2ecb",
+    "violations": [
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Both match the anchor record but not each other due to different suburbs and postcodes"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "670356c3-f6cd-448a-b7f8-32112555b3f4",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "These records violate transitivity because they both match the anchor but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "86e31870-99b3-40fe-8447-9d41d8a97f85",
+    "violations": [
+      {
+        "records": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "description": "All pairs do not match each other due to different Surnames and/or Suburbs/Postcodes."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3749fbb8-bda8-416b-ad66-31c4e877882d",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they both match the anchor record but have different surnames."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9396020f-7a9c-48c1-b2da-4ced1aba8c72",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "both match anchor record but not each other due to different names"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "86b16cc9-ff9b-40dc-a9b0-6f34d8928241",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "description": "all records except 4 have different postcodes"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "79100926-3f8b-4bc0-8689-8d8b31f7bb68",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "description": "all records with suburb 'durham' but different surnames or givennames"
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "10f24038-1f75-4c6f-83ca-8b5625ab96e7",
+    "violations": [
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "transitivity violation: A≈Anchor (4) and B≈Anchor (6) but A≉B"
+      },
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "transitivity violation: A≈Anchor (5) and B≈Anchor (6) but A≉B"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "af7ea2ec-9674-4bb5-a6fb-b3f09fb56fbe",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "description": "Candidate 2 does not match any of the other selected candidates due to different givenname and surname, violating transitivity."
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "900de1fb-5972-4d06-8cc4-020ff0d60511",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "description": "Record 1 has a different surname (hvnt) than the other records (hunt), causing transitivity violations with all other selected records."
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 8
+  },
+  {
+    "anchor_id": "825f87c8-a9c8-4389-a39c-cd65ca458623",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "Transitivity violation due to minor variations in givenname and surname between record 7 and other selected records"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "81d792c3-0ad7-4469-aa77-6a1d3d0ba0cb",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "Transitivity violation due to minor variation in givenname between 'robert' and 'robeaht', which affects all selected records"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "def63065-a3a0-4e92-8cd9-447d0f9de961",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "Transitivity violation due to minor variation in givenname between records"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "98554199-1ac9-4541-9582-53c1a7526169",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "All selected records have minor variations with record 7, violating transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "99f502f9-8abd-4d8e-a849-a05638568b2b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "description": "Transitivity violation due to minor variations in givenname and surname among selected records"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d2bd2ecb-fe25-4fd9-a5f4-da8031c27f0e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "description": "Records 1-5 are identical, but record 6 has different givenname and surname variations, violating transitivity with records 1-5."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "52da9ded-3b28-46fe-ad4e-365a62f606cc",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          7,
+          8,
+          9
+        ],
+        "description": "All pairs do not match each other"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bcb798d4-615b-4d25-8a86-a45d773be6ce",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          2
+        ],
+        "description": "Records 1 and 2 match the anchor exactly, but not with record 7"
+      },
+      {
+        "records": [
+          1,
+          8,
+          2
+        ],
+        "description": "Records 1 and 2 match the anchor exactly, but not with record 8"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9c5d551e-e427-4c32-a433-460e3b73aea7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          7,
+          8
+        ],
+        "description": "Transitivity is violated because record 1 matches record 2 but not records 7 or 8, which match each other"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "03b8e989-eb99-4ced-b45c-d6e33ad8893f",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          8
+        ],
+        "description": "Records 1 and 2 match the anchor record exactly but records 7 and 8 do not match records 1 and 2 due to different givenname and surname"
+      },
+      {
+        "records": [
+          2,
+          7,
+          8
+        ],
+        "description": "Records 1 and 2 match the anchor record exactly but records 7 and 8 do not match records 1 and 2 due to different givenname and surname"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "3528c1f8-c6e9-4309-b1ef-ade4cb26d3ec",
+    "violations": [
+      {
+        "records": [
+          5,
+          8
+        ],
+        "description": "Records 5 and 8 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "83391370-eff6-4d93-9b73-c7416c54d4ad",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1's Givenname 'kat'le' does not match Record 2's Givenname 'katie', despite both being selected as matches to the anchor record."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1's Givenname 'kat'le' does not match Record 3's Givenname 'katie', despite both being selected as matches to the anchor record."
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 8
+  },
+  {
+    "anchor_id": "eac281cd-2be0-4c6c-bedd-31c8a07ee653",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ],
+        "description": "all records have same givenname but different surnames and suburbs"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  }
+]

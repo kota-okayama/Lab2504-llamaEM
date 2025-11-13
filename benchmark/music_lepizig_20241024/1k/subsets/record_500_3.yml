@@ -1,0 +1,33 @@
+summary:
+  creation_date: '2025-09-03 08:40:35.306'
+  update_date: '2025-09-03 08:40:35.306'
+  num_of_records: 2
+  num_of_pairs:
+    1: 2
+  config_match: null
+  config_mismatch: null
+inf_attr:
+  title: TEXT_EN
+  length: COMPLEMENT_ASCII
+  artist: COMPLEMENT_ASCII
+  album: COMPLEMENT_ASCII
+  year: COMPLEMENT_DATE
+records:
+  '903391':
+  - id: 71d182d6-6747-45b0-90cb-390cf8083261
+    cluster_id: '903391'
+    data:
+      title: 004-Neva Soft (McGregor remix)
+      length: 3m 54sec
+      artist: Ms. Dynamite
+      album: Neva Soft (2011)
+      year: 'null'
+  '433862':
+  - id: fdb34ccb-6471-4c25-bd2e-798d4f8db503
+    cluster_id: '433862'
+    data:
+      title: New Society of Anarchists - Rubber Crutch
+      length: '142'
+      artist: ''
+      album: Come Out Swinging
+      year: ''

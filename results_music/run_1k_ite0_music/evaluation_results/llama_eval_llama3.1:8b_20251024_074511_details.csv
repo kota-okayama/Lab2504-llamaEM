@@ -1,0 +1,21 @@
+﻿record_id_1,record_id_2,ground_truth_similar,predicted_similar,score,llm_response,error
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,0fa89fcd-26ec-4bec-8e8f-ca50b809357c,False,False,0.0,"Answer: No
+Confidence Score: 0.0",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,31ba66c5-72a0-44b2-acbe-10b4f288c3b1,False,False,0.0,"Answer: No
+Confidence Score: 0.0",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,331e4446-c090-4a9d-a6c5-8954d5e95791,True,True,0.9,"Answer: Yes
+Confidence Score: 0.9",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,3eb914ae-11f0-4da7-a37b-5cfa2903f0b1,False,False,0.2,"Answer: No
+Confidence Score: 0.2",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,7070e282-74e5-4e0a-b637-5320daa0d321,False,False,0.0,"Answer: No
+Confidence Score: 0.0",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,822009ba-bbe5-42e8-8df1-92a0eb904ddf,False,False,0.2,"Answer: No
+Confidence Score: 0.2",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,841129f2-6bad-4458-9333-2ec7bbf07306,False,False,0.0,"Answer: No
+Confidence Score: 0.0",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,969d7c58-585d-4ec2-a31c-98932c36d071,False,False,0.0,"Answer: No
+Confidence Score: 0.0",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,9ce5401a-9bd4-45a0-a56f-fb1d9628ffbc,False,False,0.3,"Answer: No
+Confidence Score: 0.3",
+0008bbc9-a45e-46a8-8a45-99e1bdbd709e,fc32c7b1-5b95-4ad0-be81-69b86c8fa9be,False,False,0.0,"Answer: No
+Confidence Score: 0.0",

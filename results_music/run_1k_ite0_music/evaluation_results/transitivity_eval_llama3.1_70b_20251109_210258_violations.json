@@ -1,0 +1,8092 @@
+[
+  {
+    "anchor_id": "9ae8592e-57af-42ee-b795-6b7e42f23f71",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "description": "These records form a transitivity violation because they are all similar to each other but not to the anchor record or record 1 and 10. They likely represent a different song by the same artist."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "1bd5f479-4949-4122-8787-d87044ca3d28",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different lengths between records"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different lengths between records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "617790c7-bc7d-4a9e-a852-090f46ce5811",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length formats indicate a potential mismatch."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different length formats indicate a potential mismatch."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "bb02a5f8-9bf2-44b7-8ecc-89bb322ce14a",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to significant differences in length and title formatting despite both being selected in the primary selection."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 also show a violation due to the same reasons as above."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "9b1b3b83-23e6-4a24-86ff-09cdb42c9187",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but not with Record 3, which has a different title format."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match each other, but not with Record 3, which has a different title format."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "afd8ce99-2694-4a78-9b67-1173f138f89f",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differences in title formatting, despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "70559fd4-ca40-4fcf-905e-56ca2b34d3b3",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other, despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "5bc9924d-5eae-4f2d-9de9-7712b08a6f7e",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have conflicting lengths, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "044c1364-8ac6-419e-a6a8-6daa7d1a80ae",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differing Lengths, despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8b0223ab-c6de-4625-8d7f-6097d1f0d7b0",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "Records 1 and 10 match the anchor, but record 4 does not match records 1 or 10 due to different albums"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ac83632f-13b2-47cf-8591-9012d80a953c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have different album titles."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different artist names."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "960cc6f9-6f5c-460a-89fe-b0d1fbe6e084",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 and Record 3 do not match due to the album title difference, violating transitivity with Records 2 and 3 matching each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "acd206fa-6692-490f-b625-e053cac26266",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both being similar to the anchor record. Record 2 lacks album information present in Record 3, and their lengths differ."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "4d910c1a-526c-448c-ab49-64d0dd1b6c58",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch between Record 1 and Record 3 violates transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c5203636-0b9c-4376-80e0-9e6c69b5c063",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other due to differences in Artist name formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8fe85ba0-d96b-4366-9c3b-4fef7e5db829",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          7
+        ],
+        "description": "All selected records violate transitivity with each other due to lack of matching attributes or unclear connections between them."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "07decee0-2ffa-4013-8f7f-c1ba69e9f2f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8789493b-1be8-4224-b786-36e3eded5e98",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Lack of clear connection between the two records despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4a1f82be-ed6b-419e-9947-ec5506078ae9",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          9
+        ],
+        "description": "Records 1 and 4 have different song titles; records 1 and 9 have different song titles and artists."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4c54c0b1-617d-4ae0-af9a-08473757c8db",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the Anchor Record but do not match each other due to differences in Artist and Album fields."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "891c8e0a-bbb8-4ced-a5f0-abd2b27ff00d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but do not match each other due to differences in Artist and Album fields."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5bfa66f4-5f1c-4857-9f7e-6b5e103fb40d",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "abe01a7d-a47c-475b-9b95-8827c371a820",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Significant difference in length"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant difference in length"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Significant difference in length"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "508a355e-42fc-4f50-8b61-43e1e5704c4a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 have different lengths, records 1 and 4 have different lengths, but records 2 and 4 have similar lengths"
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 3 have identical lengths, but record 4 has a significantly different length"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e285470c-f0c0-4133-bee5-2922b3081409",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "e310864a-e7b0-484c-b1f1-1088b88d768f",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have differing titles and lengths."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 have differing lengths."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Records 3 and 4 have differing titles and lengths."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "0aab54f5-fc30-43e8-91b7-3c7c047a6be7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, and records 2 and 3 also do not, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e7ee6fbe-dfa9-4e94-bbc1-9d206a79c7a4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1, 2, and 3 violate transitivity due to significant length differences between records 1 and the other two."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b8ad5f2e-6dab-4d58-99cd-e7933260aa7e",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to significant differences in length and title formatting."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 also violate transitivity for the same reasons as records 1 and 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "74e94b3d-c67a-418d-b3eb-f148bd64b12a",
+    "violations": [
+      {
+        "records": [
+          4,
+          8
+        ],
+        "description": "No transitive match due to different artist and length"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1b9cb0c1-9286-49da-a3cf-088e35ae2208",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9cab4ed0-e0ff-4521-a5d6-acb6c2a32daf",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to differences in title and artist."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "76fe4116-1a14-49a4-93f9-40538163945b",
+    "violations": [
+      {
+        "records": [
+          4,
+          6,
+          7,
+          10
+        ],
+        "description": "All pairs except (4, 7) have transitivity violations due to different artists or album styles"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "59c7bd8f-3573-4dbc-a5f3-da3fd4cdbdc7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to different lengths and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4109ab13-43ac-4b23-a4b7-073a07e31cec",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but do not match each other due to formatting differences and possible typo in title."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "78ce88e2-3d70-49ad-8ea9-78bf0e14f5e8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8a5a2394-2c8b-43a4-b3ee-c948b3bf0657",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d88e5aaa-0239-4bbb-8e0d-ab5c07535244",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          6
+        ],
+        "description": "[1] and [6] match, but [1] and [4] do not. Also, [4] and [6] match."
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "[1] and [10] do not match."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ea233671-b744-4a3a-8eb2-ba80a6806bcf",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          8
+        ],
+        "description": "A≈Anchor (1), B≈Anchor (6) but A≉B; A≈Anchor (1), C≈Anchor (8) but A≉C"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "875ace58-953f-4643-8825-a4e10467864a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Album titles do not match exactly"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9bd928c9-b095-46b6-8874-0f713be37f39",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different album titles ('Trust in Numbers' vs 'in Numbers')"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9339f0d1-577f-4966-b127-b668a0390a0b",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Record 1 matches the anchor, but record 10 does not match record 1; this is a transitivity violation due to weak matching in primary selection"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "5a75aad1-73d5-412b-b981-5c518f9888c7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 are considered matches, as are records 3 and 4. However, record 1 does not perfectly match record 4 due to the year information in record 4 being null."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "80c5b52f-c4e6-490d-9e0b-45db5f960dd7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Inconsistent length values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1fd1ffdb-704c-4ea7-a9c8-4c1573bc14d3",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different length units and title prefixes"
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to different length units and title prefixes"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Transitivity violation due to different length units and title prefixes"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "20d65153-2587-452c-9fc7-b6ea53ea934d",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant variations in title and length"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "a503380d-fb28-4124-9eb6-f790d040e404",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not; similarly, records 2 and 4 match, but records 3 and 4 do not."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not; similarly, records 3 and 4 do not match."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "92372c11-5fc4-454f-9e59-e6b00cbddea6",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3's length and artist name do not match records 1 and 2"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 3's length and artist name do not match records 1 and 2"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3's length and artist name do not match records 1, 2, and 4"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "7c449b6c-9c27-400b-b2e0-d5d9d7ee0239",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch and minor spelling variation in artist name"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch and minor spelling variation in artist name"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "5a241af4-ba34-43ff-87ef-bb526ee9500a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1, 2, and 3 form a transitivity violation due to length mismatches"
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1, 4, and 3 form a transitivity violation due to length mismatches"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "204930e9-252c-4a41-80d8-60a45c8add0a",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Record 6 does not match the anchor record or Record 1"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c1616ed3-f7ab-49eb-811c-49ca4660927b",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 match the anchor record but not each other due to different artists and lengths."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5ad6816e-e847-4fa2-a34b-c9bdd797b633",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length format mismatch."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length format mismatch."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length format mismatch."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "223d8988-c947-407a-b2da-71638081cb8b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not due to length unit discrepancy. Records 2 and 3 also do not match due to title variation."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "0431e30e-6e65-4a92-bc88-016f8eee8923",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have matching titles, artists, albums, and years, but significantly different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "335040b0-ea14-4289-8276-3002954ec9bf",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both being matched to the anchor record and record 1."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "a25322d9-55b4-43fd-94ee-1cfbdf57eee6",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not. Records 2 and 3 also do not match."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not. Records 3 and 4 also do not match."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "53cf0883-e918-4ab2-8b4c-4e71c563d2cf",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 matches the anchor but not Record 2, violating transitivity."
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Record 1 matches the anchor but not Record 7, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "8da488e6-336a-49e6-8a32-7b1d809d136c",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Anchor matches both records, but they don't match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "35e43045-a6a4-4a3e-a3c6-8ac91e0bfac7",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity because record 1 is similar to the anchor record, but record 3 does not match the anchor record in terms of artist, album, or length."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "18efba64-a221-4b0b-8847-7b68ea404885",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Candidate 1 has a different album and length compared to candidate 10"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "565d1c10-c18f-4917-9102-1d5ff5252f14",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are different (03:20 vs 200000)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b31cc429-74e0-41ab-b109-6e962dbc8d7d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant difference in length values"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9444b402-42d5-446d-96e9-23273a9ed608",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length unit mismatch and non-exact album name match"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different title formats, album names, and length unit issues"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "1803436f-d194-4823-b572-9e62eaa9c1d2",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Album name mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Album name mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5bb76caa-5546-409b-ba94-a18342bb025e",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch between the two records."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "841129f2-6bad-4458-9333-2ec7bbf07306",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Partial artist name mismatch."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Partial artist name mismatch."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Partial artist name mismatch."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a56b826f-f0ed-4eef-b41c-09a368a16db2",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 has a different length format than the anchor, while record 3 is missing the year."
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 1 has a different artist name format than the anchor, while record 4 is missing the year."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 has a similar title to the anchor, but record 4 has a different artist name format and missing year."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3e58206e-d3a3-425d-8e25-2849bc50dfd7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Length and formatting differences between records"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Length and formatting differences between records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "10dae04b-0d96-414d-9c6b-fd6882dc92e2",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Uncertainty about matching versions due to title and artist variations."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Uncertainty about matching versions due to differences in title specificity."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Uncertainty about matching versions due to differences in title specificity and artist name variation."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "86254fb5-44fa-4352-9110-6ca3c075ee17",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1's album title format does not match record 3's."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different year formats."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "61998a20-6380-4abe-a5bc-62df63abb4fa",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "a8c73b66-26c5-453b-9e4f-19665699af7c",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they both match the anchor record but do not match each other due to differences in their titles."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "e225a96c-8e93-4429-974d-da713a1f44fc",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to a mismatch in Year information."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "89b33897-5f9a-41cf-9e67-d7625aaddd22",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different artists despite similar albums"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "903392bd-b4c4-4148-809c-020923cde20a",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 were initially selected but actually refer to different songs"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 was not initially selected, but record 4 matches with it, violating transitivity"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6bea85e6-8f6a-449d-b094-42ebde1e6f7a",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 and Record 3 do not match each other despite both matching the anchor record."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 and Record 3 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ff4109e2-6685-469a-92c6-6ac248265758",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "54f7ebd4-aeef-42e8-959d-cc1ee3a6d3fa",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Title format mismatch and missing year"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a10a248c-4c81-431f-94d3-4eac62f7a2d9",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different songs with similar metadata"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "3ab0559a-c666-4171-89f6-cff87be46d70",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to differing length values."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6eaf63ba-57fc-40c9-9201-727322441358",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Artist names do not exactly match (DJ Mystik vs. D JMystik)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "62526558-6f09-450a-9d19-8e46e92de1ff",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different lengths and title formats"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "efff2a52-d052-425d-8f4e-5be34a4c620b",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length units mismatch between records 2 and 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "518afce6-5e5c-4984-8a13-f94ea689f42c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match each other due to differences in artist name and year."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match each other due to differences in title and year."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5c54f9ef-99c9-4282-a412-f25e9f2c4fb3",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have conflicting information, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "979616a6-a35e-4689-b000-c682780d8197",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Violate transitivity due to differing lengths and album years"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "51dfc9c7-2435-4014-b583-42c3b7e9d570",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Inconsistent length values indicate a transitivity violation"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "19f478c1-3e81-483e-88e0-71b36921a646",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch between Record 1 and Record 3"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length and formatting mismatches between Records 2 and 3"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4da05745-69c6-4c3f-8def-c0c2a9124d58",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length field mismatch between Records 2 and 3"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "876ff3ec-e557-40d4-9d83-083b06584b76",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match in length"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match in title format and length"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9adaebf0-118e-4c32-ae61-a4a6d3f34d4a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to length format mismatch"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Transitivity violation due to year mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Transitivity violation due to year mismatch and album title variation"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f409ad95-8a7a-4751-aa67-84366bdc9337",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but do not match each other due to different lengths and title formatting differences."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c1a3181d-f197-4251-b0a2-0d201a40ec6f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but do not match each other due to differing lengths."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cfcb9fa2-a21a-427d-9a3a-5761910e208b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "[1] and [3] match the anchor but not each other due to length format differences with [2]."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5ad52315-efde-44d9-8d63-7698c4065d9b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 are similar to the anchor record, but record 3 is not."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 are similar to the anchor record, but record 3 is not."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "53ede570-7e62-4901-aa21-527e9a9f3e9b",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 have different album titles."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 have different album titles."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "786ada63-280a-4fcc-8467-f87751411af1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but neither matches record 3 due to significant differences in length and title formatting."
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 4 match each other, but neither matches record 3 due to significant differences in length and title formatting."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8ab3d13e-4e74-4cbc-ac58-57c265723fe9",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but not with record 3, which has a different title format."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match each other, but not with record 3, which has a different title format."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a9a810d1-f4af-4c44-9351-bd5ea77940f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Both records match the anchor but not each other due to different artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1de509da-8a59-42e2-ac54-d8d975d4c9e2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "description": "All pairs have mismatches; no transitive match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "28505985-7483-4ad6-9917-2a998f46ece2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 match, but records 1 and 2 do not, violating transitivity"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 1 matches other selected records, but record 4 does not match any of them"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "935e523b-755a-4df7-89df-402ec4ab0d09",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both being similar to the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "91b5db11-5c3f-4610-8b3a-e61f9d357fab",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 have different lengths and formatting issues, making it uncertain if they refer to the same song."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different lengths and formatting issues, making it uncertain if they refer to the same song."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 have different lengths and formatting issues, making it uncertain if they refer to the same song."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "fbe01a63-83b1-48ac-b0c3-97f61d3b14bc",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "Records 1 and 4 do not match, and records 1 and 10 do not match, but records 4 and 10 match."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "071b5e7f-1904-431a-bc9f-89e31db831b0",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Anchor record matches candidate 1 but not candidate 6, and vice versa."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ddaded12-a839-4d77-9c51-474939212877",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different Album titles despite matching Artist"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b63d4e13-4360-47de-8104-9733e9ae3235",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to different lengths and one having an artist while the other does not."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0ce8a00a-cc4b-4276-8e98-2d3d6df222f7",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "They do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2db5dc40-0c80-4df4-a47f-4d29f5d760d5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Inconsistent album names among matching records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "835b5fec-4cc0-4a96-bbb2-66c75bee7fb1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, due to length unit mismatch."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, due to length unit mismatch and album title variation."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0facc8c4-9f79-4440-a18d-51cf4a257a94",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but neither matches record 3 due to differences in title formatting and artist mention."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match each other, but neither matches record 3 due to differences in title formatting and artist mention."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0c4500cb-c662-49c5-aab3-545199ac3098",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Inconsistent album names and formats"
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Inconsistent album names"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "177652b7-a23b-4b44-bf3b-4cbc9f247059",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but neither matches record 3 due to length discrepancies."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match, but neither matches record 3 due to length discrepancies."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2d947f4d-7e2e-4019-abbc-27aef1827c0b",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Non-matching artists despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cf0bdb2b-4493-4e42-b2e8-dd377fc4220a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 are a match, but records 1 and 2 are not, and records 2 and 3 are not. This creates a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc7c1d96-5d98-4a60-8f68-42f1d75b6b72",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "4a19853d-aa34-4eb3-9252-e0e4c85cfcb7",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not match each other despite both being selected as matches to the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9602a1e4-3f46-4262-8c3a-776765571d68",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to inconsistent matches between records."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "96945828-8b92-4f61-ae9b-23bb861fde91",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Artist and Album do not match between the two records."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "be94689f-0c9f-420f-9ac2-6c600a09fe16",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Different titles and lengths."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c3618f25-f884-47a9-a968-b99a2fca1e81",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Length and year mismatch"
+      },
+      {
+        "records": [
+          8,
+          10
+        ],
+        "description": "Length and year mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc32c7b1-5b95-4ad0-be81-69b86c8fa9be",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          9
+        ],
+        "description": "All pairs do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "38b10e36-06b8-43df-a4d8-6b5fc2d3701d",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Artist and album do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "49513830-befc-4b80-aeda-16ca92056dc7",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Anchor matches both records, but they have different artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b8e6c5b4-db72-4eae-8e6b-6ce5d38f7c9d",
+    "violations": [
+      {
+        "records": [
+          6,
+          7
+        ],
+        "description": "Different artists and album titles"
+      },
+      {
+        "records": [
+          7,
+          8
+        ],
+        "description": "Different artists and album titles"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "072b4d0f-8fbc-4d7f-b39e-6ebc03991b63",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different artists"
+      },
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "1fc92478-2a0f-4e2a-a7fd-92920d1b12a0",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "485e1fbb-0958-4e6a-bf25-3f362fc32690",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch despite matching other attributes"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7134d126-8086-4e6d-a1d3-59e22af522eb",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Artist mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Artist and length mismatches"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "78fbf7b6-5558-4fb9-b888-9495b0f8c52c",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differences in title format and length unit"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a573c528-ac6b-4efe-9028-956bd3050c3d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch despite matching other attributes"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f316790a-ad8e-40e6-a2b8-e6e77537d115",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 match, but records 1 and 2 do not, violating transitivity."
+      },
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 4 do not match, but record 1 matches other records that do not match record 4, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "26853f34-a932-4d40-9a97-4dcf954cd00e",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different album years"
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different album years"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different album years"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "819fabc7-1d1e-4242-a437-a362650cc1c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 are similar, but record 4 has a different album number, violating transitivity with records 1 and 2."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3 is similar to records 1 and 2, but record 4 has a different album number, violating transitivity with record 3."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "97295abc-3ab4-41bd-8e02-ab59eb860ca5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 have different subtitles, while record 4 has formatting issues. Records 2 and 4 also have multiple differences."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Album title is different (550 vs 50)."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "29b3e033-6625-4477-93fe-36cf5781c34a",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 4's incorrect artist name spelling and missing year information create a transitivity violation with Record 1."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 4's incorrect artist name spelling and missing year information create a transitivity violation with Record 2."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 4's incorrect artist name spelling and missing year information create a transitivity violation with Record 3."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "aeae3ec6-05f7-4b0b-a877-04187bbde054",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both being selected in the primary selection"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "da003138-7e06-43f2-80ca-eb561d4da865",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Year discrepancy between the two records that both matched the anchor record indicates a potential error or difference, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "62fe2525-b399-451b-a563-a5e4931f2e91",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4a850497-ea41-4d30-a253-ee7ce06f7650",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist mismatch between the two records"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "46c94aa7-21ce-41e1-b426-d1e80840927f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to different lengths and title formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "63854882-0370-422f-8939-d03b88d5669f",
+    "violations": [
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Different albums"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "1f4193cb-8cb8-4593-b0a5-9cc7078410e7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          10
+        ],
+        "description": "Record 10 violates transitivity with both records 1 and 2 due to its mismatched title and artist information."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "6469c920-ca04-4bc0-9d77-2e9572a34221",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different artists and no other matching attributes, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "78644ac7-ebec-448c-9f5d-f49068cf6e0c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Transitivity violation due to non-matching titles and lengths"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d186506b-729d-4522-a720-16f1dfd79713",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Length and artist name inconsistencies"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "da6491ab-ddc2-461f-93d9-2c693b0b9441",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to the length mismatch."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to the length mismatch."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Records 3 and 4 violate transitivity due to the length mismatch."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a79b2fbf-add3-4678-a7e5-9ac6ab951aa8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but Records 1 and 3 do not match, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but Records 2 and 3 do not match, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "29ae577f-8035-4702-bcd0-c458f438107f",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Artist name mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "52baa824-d36c-47d1-9313-d6eb7beba8ff",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length and year mismatches"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "14268e7c-03c3-48e4-ab69-898a61bda183",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different title formats despite matching anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "55fa4466-da49-4576-b962-f50e9132e61f",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different Title formats, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "d1401e0c-60a6-4223-b70b-90b5a0a62968",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different Title formats and lack of exact matching"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different Title details and lack of exact matching"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6b1f8356-9be5-42e3-9c3f-9c10173d76c0",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "No clear connection between the two records despite both being selected in primary selection."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "f9ce0d19-dd56-494e-bf0e-123840227fc2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 and Record 2 do not match each other due to missing Album and Year in record 2"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d265c7fc-77bf-4026-90e4-57dce8c16850",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Records 1 and 9 both match the anchor record but not each other due to different artist and album"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "122122cf-ae48-4c6d-9887-9ba23ef83224",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 has a different length format than record 4, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "1f3c6344-3eb1-493a-9c50-b0b35dca1a48",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "e3cc3058-8e13-4b37-b57e-5acf1019faae",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "93ca7e3d-3108-4f49-a766-458ca1b4dc57",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length units and formatting issues violate transitivity."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different length units and formatting issues violate transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "0b6d3f2f-05b6-4438-93de-45b39b3490de",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch after unit conversion"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length and title mismatches"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "493a73fd-2ca9-4dfe-a2ac-bc28b5ea12b1",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have different Albums."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different Artist formats and Album information."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "36bc57df-a76e-445e-a724-ac914ff3e5f5",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Anchor matches both records, but they don't match each other due to different artists and albums"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bab234bb-79b5-4b5c-8447-7de369d80329",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different title formats and missing length in record 4"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different title formats and missing length in record 4"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different title formats and missing length in record 4"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "4003b217-3ef1-418d-b06d-c96f926bc439",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Artist mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Artist mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "edcb54ce-af20-4f34-8b81-f127fbc55572",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different lengths"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "aa68ea20-e03a-47ee-a7d1-f1ab413970dc",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match the anchor record, but record 3 does not match records 1 or 2 due to significant differences in length and artist."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match the anchor record, but record 3 does not match records 1 or 4 due to significant differences in length and artist."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "db23130e-5a01-483b-86ec-b43af4db2d3c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity is violated due to differing length values"
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Transitivity is violated due to differing length values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9c39633e-a242-4941-a4d8-8f96e1cb2ab3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to differences in artist and year formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b3e8a10f-9a92-4c39-bee8-15c2c392b3a3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 are similar, but both do not match with Record 3 due to its partially unknown title."
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Record 1 matches with Records 2 and 4, but not with Record 3. Record 4 also does not match with Record 3."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cfc335cf-dafe-4be4-b70c-3357543ac3f2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 are similar, but neither matches record 3 due to title and length differences"
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 are similar, but neither matches record 3 due to title and length differences"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8e31c3f1-6592-4b21-a243-cb4274f4c0c7",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different formatting in title and album"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "8813ccd2-1297-473c-aab6-d9f788833324",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other but not with Record 3, violating transitivity."
+      },
+      {
+        "records": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "description": "Records 1, 2, and 4 match each other but not with Record 3, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1f3c8c46-7597-44dd-8417-756e3ec68778",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Inconsistent artist and track title"
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Inconsistent artist and track title"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "f1b47d11-7589-4913-af67-5cdd72584f7f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records cannot match each other due to significant length differences and formatting issues."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7e473779-877d-4f82-b50d-017c9ca07b4c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch and artist name variation."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch and artist name variation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9e7aab3c-14e0-4382-9193-7cfd18b83c88",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have different artist names and lengths."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different artist names and lengths."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d1dd12b6-f39c-4f91-b98a-6f9b7a26be85",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 are similar, but neither matches record 3 exactly. Record 3's differences with both records indicate a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "32436a54-49e3-4ce0-ab50-973d26277bbf",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 1 matches the anchor but not record 4 due to artist name difference."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 matches the anchor but not record 4 due to artist name difference."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3 matches the anchor but not record 4 due to missing artist and possible typo in record 4."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "05dcc334-6e02-482a-8739-25a773839194",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist spelling difference (Accadia vs. Acadia)"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Artist spelling difference (Accadia vs. Acadia)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "0491d89a-9224-4e18-b125-cf9f47b7dfbe",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist name mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Artist name mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ea2ba535-197a-4ec7-9865-071a6a407275",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match the anchor, but not with record 3 due to missing information."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match the anchor, but not with record 3 due to missing information."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "56a42d5c-0ceb-4c35-8248-352b41edf48c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match the anchor record, but not Record 3, which has a different length and formatting."
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Record 1 matches Records 2 and 4, but not Record 3, which has a different length and formatting."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d36091b3-87ef-4a9b-b105-dc1f30a14245",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length unit mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length unit mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length unit mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "e5cfabb4-83c5-4291-aba8-71f8cf292277",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Inconsistent year formatting and different lengths"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Inconsistent year formatting and different lengths"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Inconsistent year formatting and different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "25238027-8c75-42e8-85a5-b777da6d95c9",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Both records have lengths that are not comparable to the anchor record or other selected records"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "No direct comparison issues, but inconsistencies with other pairs"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1350af88-9b5c-4564-851a-4dc281428d39",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length units and values"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different length units and values"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different length units and values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a4482d97-601c-45ad-8116-9b2914d8549d",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Significant difference in length field"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant difference in length field"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Significant difference in length field"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "bb104f8e-6c7a-4105-92d1-6005ec465d69",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 both match the anchor but not each other due to different Artists and Albums."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a5c90cdd-59fe-42eb-874e-6217329bf0f8",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Artist name mismatch despite matching anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "335de861-a0c1-4a55-adb7-690c9196ae7b",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "A≈Anchor (2) and B≈Anchor (3), but A≉B due to different title formatting and length units"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dbaab872-9c19-4b7b-90ff-fc794dd9df1b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 matches the anchor record, but not Record 3, which also matches the anchor record."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 both match the anchor record, but not each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8a3b7ada-513b-4f21-bc6d-50109501333f",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Artist name formatting difference between 'Great Park' and 'The Great Park'"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "79e470fe-fd70-462a-afc0-b6c6769437f4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but have different artist names and lengths, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dd6414cf-7513-450f-8157-0f7917e3e1eb",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Records 1 and 9 both match the anchor record but do not match each other due to different artists and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "85f2db85-8476-4301-b843-3bbf263d3668",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Anchor record's artist is 武満徹, but candidate 1 has no artist and candidate 4 has a different Japanese name"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "30d16b16-f780-4c9f-a75d-e37e5d980c3c",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Selected records do not match each other"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "963931a5-a7af-4b35-80ce-193d93b69e28",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not; similarly, records 2 and 4 match, but records 3 and 4 do not"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not; similarly, records 3 and 4 do not match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "8f178cef-4588-42a5-9d30-91d34cca5283",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats, indicating possible different versions or releases"
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3 has a different title format, which may indicate a different version or release"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "5eb2d000-dc88-4067-8465-5669389255a0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but not with record 3 due to title format differences"
+      },
+      {
+        "records": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "description": "Records 1, 2, and 4 match each other, but not with record 3 due to title format differences"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7fc1d6dd-a387-4878-a50c-8bfb66b545a1",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Formatting differences and additional information create uncertainty."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Formatting differences and additional information create uncertainty."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Formatting differences and additional information create uncertainty."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "826fe9dc-fbf4-4edf-a2cb-ab44e377c2e4",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 matches the anchor but not record 3, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 matches the anchor but not record 3, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "eb440984-c326-497d-bfb6-f4342a71c4c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Artist name and length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Artist name and length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f7fa69c5-8ec1-4ef3-a0f4-85634dc45c13",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3's inconsistent data (artist name and length format) causes a transitivity violation."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Similar to the previous violation, record 3's inconsistencies cause another transitivity issue."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "e2d2e9aa-6c55-4259-be36-96450966ad8f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other but not record 3, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "caf20d4d-f32a-4243-aea3-3c0bc4fee151",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "These records violate transitivity because they both match the anchor but have distinct differences in artist and title."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a4641e71-ae92-446f-b07c-3514cab5b9cc",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different lengths, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "449ce7e3-81ca-4c63-9fda-a4265beb2c95",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length format mismatch and album year inconsistency"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "41a89817-f9fc-45bd-aeed-723f70d81748",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match each other due to differences in length format and artist spelling."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match each other due to differences in length format and artist spelling."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "9d282b6e-d22b-4771-9e8d-9a677299edf0",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 matches the anchor, but not Record 3; Record 3's title prefix and length format differ"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different album titles (with minor variation) and length formats"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8bfa6cf3-e48f-4391-a0eb-1107549a9f41",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 do not match each other due to different artists."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1cfff6ad-1e38-4d60-9fcd-90e8763fe772",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Record 1 and Record 8 do not match each other despite both being selected in the primary stage."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "158a70e8-264f-4657-a721-8ea783bd9c13",
+    "violations": [
+      {
+        "records": [
+          3
+        ],
+        "description": "Record 3 does not match record 1 despite both being selected in stage 1."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "3c498b97-897f-45e1-996b-9b036815e2b9",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "36f2b4c4-33ec-4d94-8358-470bb51c5b9e",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different titles and lengths"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "49411001-6f6e-4fc3-923c-03a4b3008148",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 has more complete album information than Record 3, indicating they might not refer to the same song despite matching Artist."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "07e6639f-bf0c-4551-a4eb-0a2062324235",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Album title mismatch despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "ae5f1d14-ef7e-40ea-9178-2f0615ffc6d0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records cannot match each other due to differences in length and year between record 1 and records 2/3, as well as between records 2 and 3 themselves."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d48878ba-11e8-45fd-a08b-5870d2371599",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Formatting difference in length and possible typo in artist name"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Formatting difference in length and possible typo in artist name"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "03b2643f-92bc-44f5-b76c-fa7c020a4e54",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats and length units, violating transitivity with the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "71f0f899-eb74-4a29-8fa2-778b1de31cfa",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length format mismatch and minor artist name variation"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Year format mismatch and minor artist name variation"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cadc97e8-e11b-4162-8586-ced193110d5b",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different artists"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "2ead565f-bf1f-4cc5-a479-5dad090cabcc",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Records 1 and 10 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "97d116dd-6682-4f33-8107-d447474ea1b0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but neither matches record 3 due to length discrepancies"
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match, but neither matches record 3 due to length discrepancies"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "062cea20-d53a-433f-9431-b025547e1c9c",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different lengths and a typo in the title of record 3, violating transitivity with records 1 and 4."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3 has a different length and a typo in the title compared to record 4, violating transitivity with records 1 and 2."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "e153d7f3-f31a-4e3a-8ba9-3ded2629ca31",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "15d7f7a7-d103-49c4-9ddb-05340f470841",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different length formatting and a minor typo in title."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to different length formatting and a minor typo in title."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "a7e2203c-72e2-4628-9142-dfeff10838ed",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not (album name mismatch)"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not (album name mismatch)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0eb6da9e-d5ec-4681-870a-1ca479456c22",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other but both do not match record 3 due to minor spelling differences in artist name and inconsistent lengths."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match each other but both do not match record 3 due to minor spelling differences in artist name and inconsistent lengths."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0e87d586-29a6-4a3a-b417-abd35bcdad5e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "f61829c0-81ba-4a8b-8494-269a7cda6d2b",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Album information mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "d47f2bcb-21cd-4560-92cb-9d22de3f54c2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Length mismatch and artist typo"
+      },
+      {
+        "records": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "description": "Artist typo and length mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "357e7c27-93e9-4e91-8829-39d5314f8b67",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "759bd8aa-6463-455d-8684-3d85f9f4878f",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Album mismatch between the two records."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "ec66ac2f-8f80-4318-8bd3-95a3a09c242e",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats, indicating potential transitivity violations with other records."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3 has a different title format than record 1, which may indicate a different song or version."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "024470f0-aaf6-46b9-bda5-4e9ef8acc474",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7eaa9bf9-fdf9-475d-a1fa-8efd4b3783b9",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e0cdb1a4-5d0d-4449-85fe-8d26a95e7555",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "Records 1 and 4 do not match, violating transitivity with record 10"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "afef839b-34c5-4392-a7c8-85162f129d7e",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7c2a4139-e5c2-43ca-b345-204be521e3e1",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different artists and albums"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d44f1d43-4ee3-4034-978e-7b0ac2222b37",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b8ae549a-d42b-440c-be69-6104df12de77",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differences in title format and length."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c882d571-b52e-406d-a27e-3176fe227ff8",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 is missing album information, which causes a transitivity violation with Record 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "ae0272cf-fc55-4f04-89c4-2a80f5b355bf",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity is violated because record 1 matches record 3 but not record 2, and record 2 does not match either record 1 or 3 due to length discrepancies."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe4f3223-d6a2-499e-96a1-5e4cc4fc65e5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1, 2, and 3 form a transitivity violation due to differing attributes"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "32960060-d327-41d2-9d68-b1c3bd0314c2",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different artists and titles, violating transitivity with the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "4b84e85e-72ec-44d2-b3ab-499256fa42e7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 do not match due to different lengths and title formatting. Record 2 does not match with record 3 due to missing album information."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "ad645e00-038b-4b24-a727-a2a735d99a5b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch after conversion"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch after conversion"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch after conversion"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "123ff7ae-aa4e-4614-89e6-c1032afceecf",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but both do not match record 3 due to its differing length."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match each other, but both do not match record 3 due to its differing length."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "79e0af09-c60b-4eb2-acdd-658fd6d4cb0c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 2 are similar, but Records 3 and 4 have different title formats and no length matches with Record 1, causing a transitivity violation."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "03645f3a-4a5c-4af7-9d4d-60df4679dee1",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fa37e0fd-520b-4013-8ff5-2157b1fb194a",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 match the anchor record but not each other due to different artists."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ca0bf27a-619e-4307-b9d5-6e1d4c73855b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but do not match each other due to differences in length and title formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "72789c9b-b40a-4303-9f43-ea958422edf2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are significantly different (04:47 vs 287), violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d410dd64-2dab-4577-afe7-3dd53aedbaa6",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          10
+        ],
+        "description": "Records 1 and 10 match the anchor record, but record 5 does not match records 1 or 10 due to different titles and artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "97a9e8da-acad-4fee-976f-1f7805001545",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Year mismatch between records 2 and 3"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "7b8decd4-682a-4c22-9adb-42c0075d42c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch and year format difference"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "65a0eb10-d52d-4254-9773-7058b2d66160",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "20b19490-afc1-417e-ae3d-a68b1f643c7e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant difference in length values."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "0850f6bd-6f17-4f74-97de-0f7e81de27c3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are different (3.426 vs 205)."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f7306a02-f04a-4d59-a1e7-863a5dba8ea3",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Records 1 and 10 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4e26e5f4-7cb9-4b44-8390-59aac945f979",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d9f6e250-81f0-40a5-9710-07303361db58",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 do not match each other due to missing information in Record 6."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b73c6ad4-52df-473f-8fc8-907f4237b7c9",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both being selected in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5e3c3814-993c-4815-83d4-a146ae87b527",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other due to a typo in the Artist name of record 2."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ab4f99cc-cb2d-4979-94b1-cef2ef2182cf",
+    "violations": [
+      {
+        "records": [
+          6,
+          9
+        ],
+        "description": "No common attributes besides year/title structure"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "337be852-8967-4bff-bb69-83b0c73875be",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Album title mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Album title mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Album title mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "5f0b112a-e0ca-4ded-a0cd-228654bf74b3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant difference in length values"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant difference in length values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "0ac2f17e-62b0-42ee-88fc-6969107f739d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "773fef71-f7bc-49af-a582-9e5cab1f7281",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats and length units"
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have different title formats and length units"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Records 3 and 4 have different title formats and length units"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "c12ba634-bc5f-49ae-a153-7aa8385751eb",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3 has a different length format that doesn't match Record 1's length, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "9671c117-35b3-4fcc-971d-494ede31b0a9",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different lengths, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 has a different length than Record 3, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "0e5a5845-25a1-4293-abbc-d11d90d359f8",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Inconsistent length values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "93e070d6-6061-4afe-841d-89d367a00cc0",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different lengths"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different lengths"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ee0ab551-07d5-4c7b-821a-91cde3a4d69c",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 has a different length than Record 3, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "f8108716-d9ae-40df-8b5b-a9c97ccdaba0",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Title and length mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "410d9e03-90da-49d7-ac6e-d977ccad1f58",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other but both do not match record 3 due to album discrepancies."
+      },
+      {
+        "records": [
+          1,
+          4,
+          3
+        ],
+        "description": "Records 1 and 4 match each other but both do not match record 3 due to album discrepancies."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1f552923-26e6-48e6-b832-0f9d0a92d248",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "30fa629a-0e7a-4e5c-8e01-4e575d5d467c",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3 has a different title format than record 1, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3 has a different title format than record 4, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "8e28c236-1028-4406-b155-dc5da8b53510",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not match due to album name difference"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not match due to length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6c46d382-5d08-48d8-a5a2-efbdb8aa0758",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Length format inconsistencies"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "56c1ecb8-55b2-4c74-b159-833a84dc3356",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Inconsistent length values."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "fb85f1ae-9f71-4774-89ef-fa15b5b22c4f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are significantly different (06:00 vs 360)."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "da447800-b09c-4708-addc-36b45b535f1d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length format mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "6ae821f2-fe23-4910-bf9e-a74d4db4d9eb",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Title mismatch between the two records"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Title mismatch between the two records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "2e8cafd7-0a9c-4c0c-b5c4-6621c551ce82",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats and missing length information, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 3 has a different title format and missing length information compared to Record 1, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "60aeed52-e12b-4b7d-aae4-de1177c87338",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch between the two records."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch between the two records."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch between the two records."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "296fd1b1-6ddf-446a-8883-a8af0488339b",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 1 and Record 4 do not match due to different lengths and title formats."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 and Record 4 do not match due to different lengths and title formats."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "5740aace-394e-4f12-aca8-aff51a261cbe",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to differences in title format and missing year."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differences in title format and missing year."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "c3d9e894-f281-486a-83e4-0637f83949f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length format mismatch between the two records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "36ee3923-6532-426c-afd2-8fbe1a72bec9",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match due to differences in title format and artist specification"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match due to differences in title format and length unit"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b0b29f39-d1c7-40c3-aae2-2eaabc3b6b7e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are significantly different, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ec2dcfa6-8722-4994-80f1-f0b64156b50a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "These two records match the anchor but not each other due to differences in Title and Length formats."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e67a4091-fb55-4d2d-af2d-0433d491da06",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "These records violate transitivity because they both match the anchor record but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b6c2ccc6-c581-4ae4-86de-b66baf707fd6",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different artists (Bass vs Lake Heartbeat)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "03dbc356-0b19-472c-aec2-9d0973fbcd1c",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Both match the anchor but not each other"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3c65c8f4-98c5-4ca3-91c4-5bf1c7c7f8c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to differing length and album information among the three records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d8eda32f-152c-42a1-8f9f-a9a2c4ee4446",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differing lengths."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "82f9328c-78b7-4ebd-86de-c9b5ba7ae8c2",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different Album titles, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "d070803a-b7fa-463b-a191-e953870f17c2",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Album mismatch despite both being similar to the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "7ece1235-0d5d-4e37-959a-24bbdd6150ff",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but do not match each other due to minor discrepancies in artist name and album title formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5f685cb7-d5d3-4d76-b43d-ff510deaacbe",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Inconsistent artist and album information"
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Inconsistent artist and album information"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "a80a0159-e2d3-46c1-8050-e542da9d5c01",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Transitivity violation due to different titles and artists"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6bfaae0d-7f4d-446c-afbf-d0a734b0f08e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "The significant difference in Length values between these two records violates transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d9764a9a-dedc-42c4-8042-4cda12ee9b5d",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist name mismatch (Sism vs Mest)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4d491bec-9ca4-4293-9b12-b5ff788dfd72",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          10
+        ],
+        "description": "Record 1 matches the anchor but does not match record 10. Record 10 matches record 7 but has a different title and artist than record 1."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7a76e5e8-15f6-4117-8170-fb9e33379216",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "754fb023-fd9f-4f4d-ab85-230910ffeba9",
+    "violations": [
+      {
+        "records": [
+          2,
+          7,
+          9
+        ],
+        "description": "Candidate [2] matches candidate [9], but neither [2] nor [9] match candidate [7]"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "eec79985-2de8-48cc-bd30-9daa64403018",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "28bc482c-4dbb-489a-9d63-591868db737c",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Record 8 was incorrectly included in primary selection and does not match record 1 or the anchor."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7cbc46d0-44ff-48a8-93c0-7a537bf9112a",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Album mismatch"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "95f5df69-02ff-47e4-8c2d-74a8a19dcc42",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but do not match each other due to different lengths."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "79a36317-5886-4c80-9921-eb56609bb7fd",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are different (6.458 vs 387), indicating a possible mismatch."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3328b86a-3a54-40f5-9b87-11cf0e4632d9",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist mismatch"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f4cf4e0b-70ae-4bb4-8e86-3aa99f7e5b0e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Artist name is spelled differently (Necrophorus vs Necropohrus)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ecd21d6f-2512-478d-addb-47cc590a7b5c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 violate transitivity due to different lengths and artist names."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1fd5cf0d-2de4-45ec-9b5e-2487a716fd17",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6
+        ],
+        "description": "Record 5 has a similar title to record 6 but not enough information to confirm match; record 1 matches the anchor but not records 5 or 6 in all aspects"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7070e282-74e5-4e0a-b637-5320daa0d321",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 both match the anchor record but do not match each other due to different titles and artists."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5788d2b9-f1e6-4484-8a91-369e7aac5609",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          9
+        ],
+        "description": "Transitivity violation due to different artists"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8c1d30c9-00d8-4137-a803-bfc2a0a92cbd",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different title formats and length units, violating transitivity with record 1."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Record 3 has a different title format and length unit, violating transitivity with records 1 and 2."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "90e66554-9304-4981-8be5-37525c35bb36",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but Records 1 and 3 do not match due to Length difference"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but Records 2 and 3 do not match due to Title difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "6f006e93-d127-4a40-a4f4-dbec6bb4fa6e",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "962d48ff-c3ca-489b-b7e0-5e625ea6a904",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to differing length units and title differences"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "edc5a06a-7e2a-46ee-8e07-6b3ff829f44c",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 1 has a title and length that do not match record 4"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Record 2 has a title and length that do not match record 4"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "a4fe8925-af25-4665-b41e-14a23595d5a7",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "These records violate transitivity because they both match the anchor record but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1988cb8d-666f-4e7c-a3ee-bc86f98e60bb",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Record 1 matches the anchor but record 10 does not match record 1"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dc075d80-187b-456c-91b3-58c9c8bb7570",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Significant length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "f433dde5-1fdd-4328-8c62-3c452863e359",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "294235e4-6f79-4440-afc1-c4e2e6faf61e",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch between records 1 and 4."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch between records 2 and 4."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "3e377f96-02da-42df-a761-6be11a0a44a8",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a1b9c689-8566-4ad7-b824-87a7a91946f9",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch between records 2 and 3"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "03142da6-d6f3-4e3b-9235-ad1cdef96c83",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity is violated because records 1 and 2 match, but neither matches record 3 due to differences in title format and length."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a50cb676-ddf2-4f2a-a670-d74de6f3fee9",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Artist name mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length unit and value mismatch, and artist name variation"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "557cf0a8-c665-4a13-a51b-1091cd1e5bc2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match the anchor but not each other due to differences in length and formatting. Records 2 and 3 also do not match due to differences in artist name and length."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e593173b-003c-455f-a9ef-d38099dc9012",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 and Record 3 do not match due to differences in artist name and formatting."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match due to differences in length and possible typos in the artist's name."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b688097c-3492-4400-9800-ddd163acc0ce",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have conflicting information (reversed title in record 3)."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "78f381f2-aba5-4f4b-b0ab-c859ab763927",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch between records 1 and 3"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch between records 1 and 4"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch between records 2 and 4"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9ff164e5-cfe6-419c-893b-f349441c2b73",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 4 match, but records 1 and 2 do not match, and records 2 and 4 do not match, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d26c0b73-b22c-4516-812b-603157f60e90",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different artists"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different titles"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6453483e-afd7-4a3c-9abe-5c7b534045bf",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          9,
+          10
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation among all selected records."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1fb5ad40-4bf3-4a82-9c89-40083b2d0fc5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other due to the unknown title in Record 2."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "44925aeb-eb14-481f-b74d-3816d5c1c76f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 and Record 2 do not match each other due to the unknown title of Record 2."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9e4571f5-dbb5-4ed9-9de5-80176adcd8e6",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different titles and lengths despite matching the anchor record in other fields."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b20fa92e-2776-479a-b1a1-083a176c2995",
+    "violations": [
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Record 2 does not match record 9 due to different title and length."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "e0e0f507-4b0a-4d5f-a4ea-b1937820171a",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different albums and lengths violate transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "45d53f01-9f03-4087-b271-0b9fe357153d",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Anchor matches both records, but they don't match each other due to different titles and lengths."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ea2db4a7-0171-4a6c-a49b-10b67470b74b",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "They do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b906bc8d-cf89-4f90-9be8-99f1c2fc983f",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7e3d1a4d-a87a-415f-96fc-c3d01419fe43",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 violate transitivity due to different length formats."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dd3c13da-bb62-4371-8062-cb0360c8a555",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Minor typo in artist name (Jjohnny vs Johnny) causes transitivity violation"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fb0cd930-fe65-4d0e-93a1-8e32ac900781",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 are considered matches, but neither of them matches Record 3, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 are considered matches, but neither of them matches Record 3, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9c440573-dde9-4256-9213-f479e95ac7c1",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 3 do not match due to missing artist information in record 3. Records 1 and 4 do not match due to incorrect year and album title variation in record 4."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9beca97b-f997-4405-b0d3-7f6501986ba4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5df8bd82-ba9f-455b-b24b-aac23926df51",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have different title formats, indicating potential differences in songs or albums."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 has an exact title match with the anchor record, while record 3 does not, indicating a potential mismatch."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Records 3 and 4 have different title formats, indicating potential differences in songs or albums."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "baa9372d-b7bc-4152-9ff3-37f2f29b96bb",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6b444292-130e-4867-8808-c16cdfe34564",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Non-matching titles despite matching anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "05f9be16-584b-4006-9ac6-de66c7045520",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0ee70549-6f69-4950-94da-98a9221c1a01",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 match, but records 1 and 2 do not, and records 2 and 3 do not."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8a872ccf-012c-4709-8679-5d76c2697fcf",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 has more complete information than Record 3, violating transitivity with Record 2 which matches both Records 1 and 3"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "46039f71-5a4a-4877-8084-51d4f33d11c5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Artist name mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "8486006f-c19d-4255-b070-7ba2c86faea0",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 have significantly different lengths, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "089fb6c5-b5ed-4419-8704-a09978d06240",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "35f78904-f5ed-4970-9cf2-cd88130acad8",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 3 do not match, but Records 3 and 4 do, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 3 do not match, but Records 3 and 4 do, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "34968288-f23d-4f5f-a7fc-827475c6352e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "366a3e28-5b18-43d3-987e-dcac6c20ad74",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but Records 1 and 3 do not"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but Records 2 and 3 do not"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5c0ffa16-f00d-4693-9b15-9577d3e02604",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1f2d1e97-7e34-4c9b-a361-662ea37d9549",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Candidate 1 and candidate 7 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a49b06f8-c2a5-404c-9b66-486a80f3b6ab",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different artists and albums despite matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b5e047f0-6000-42b7-8deb-fcd27e8622e5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but do not match each other due to different lengths and title formatting."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2f627cce-0b37-4c2d-b0a9-ae23fc2316c9",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length formats differ significantly, indicating potential mismatch."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3770d4d6-4837-4d78-8c6f-5d6a96333f1e",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "091468ee-5662-491d-bd55-c7c18a57000c",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          10
+        ],
+        "description": "All three records match the anchor but not each other due to different titles and artists"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cc44c91a-159e-4f1c-b2df-feb6a0af52aa",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Inconsistent information (title and artist name)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6598b35c-c840-4874-813c-ac529fbf7fc7",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "description": "Records 1, 5, 6, and 7 form a transitivity violation due to different titles and lengths"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dff25d74-77ba-4b96-b727-72dc351f9973",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different titles"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "1e60ad4d-2dc9-4b7d-9fee-1a0df349c305",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cf1cba93-f33b-4667-95df-31ce2349ff83",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "They do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3a2fcb61-e3d5-403c-9bbe-5d1a4a01222c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "88ee950e-35df-4ef5-a140-d5ed664b8c85",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "45fc0711-3842-443e-82f6-e2de811bd23a",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 have different years and formatting, violating transitivity with record 1."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "6261eb87-5b11-41a3-800d-085fcd32bc1c",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "No common attributes between the two selected records"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "057318fa-f0f7-4715-b163-2a3ed1c1ec37",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          10
+        ],
+        "description": "All three records do not match each other, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4f1a9c5f-ce91-488b-803e-26b85056b4e8",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 both match the anchor but not each other due to different artists and albums."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f3163be0-94c4-473d-8c15-561f03586887",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist name difference and length mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Significant length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "19a610e6-6c5e-4eed-8f01-b23461c29c58",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length mismatch and different formatting"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch and different formatting"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch and different formatting"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "ff71fba5-9139-426a-8aaa-6c06ee279698",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "14af12cb-e6be-40b2-a6e5-bfa51a742674",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "d86fbc67-6544-4125-8686-c2cdbe87f467",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match each other, but not with record 3 due to differences in length and artist spelling."
+      },
+      {
+        "records": [
+          2,
+          4,
+          3
+        ],
+        "description": "Records 2 and 4 match each other, but not with record 3 due to differences in length and artist spelling."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "78d188cd-a218-4ce6-8a5b-5f2b95850643",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differing title formats."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "1b0d304c-71b8-48db-80aa-23b67390a43d",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length format mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "daf76433-a10a-4c0d-a896-e1168a6ecfc6",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length unit mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length unit mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e751542b-1edf-490b-bc67-33da263144bd",
+    "violations": [
+      {
+        "records": [
+          7,
+          9
+        ],
+        "description": "Both match the anchor record but not each other due to different lengths and artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cc015ac4-88b2-4270-add7-18ddce7e6764",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "52bbc4cc-530b-485c-ae9d-26fd4d5786bc",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ed96888b-4d18-4fb3-8c2b-cc36e0508471",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Record 6 does not match Record 1 or the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "cd3e4b33-0b3c-47d4-a0ad-e27521df6cf3",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          9
+        ],
+        "description": "All three records do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5272cfc1-c1b7-4e0f-bfdc-1641d2ff7e9f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both being selected in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b5dca149-8f69-4557-b122-d9710d5bdfa7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length formatting"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "23b3ab6d-bde0-47fa-ae5f-15eca160b627",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values that cannot be attributed to formatting issues."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Significant difference in length values that cannot be attributed to formatting issues."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a53cb75b-433f-40fc-833d-5294d9fbf797",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length units prevent direct comparison"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different length units prevent direct comparison"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different length units prevent direct comparison"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "3de71c99-d7da-4fa1-a03e-2dce35665f47",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Length inconsistencies between records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "1dc12742-3940-4288-a125-b6ca0b9d41e3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not; similarly, records 2 and 4 match, but records 3 and 4 do not"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not; similarly, records 3 and 4 do not match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "37b5c859-3675-4bcc-9a81-a3696aee0fe4",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Length mismatch and unclear unit match"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length mismatch and unclear unit match"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length mismatch and unclear unit match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "592d4acb-a7af-4d97-910c-71d8d7ff347d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Length format mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e7ecea8a-dc95-406d-927b-1315a3a26008",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3 do not, violating transitivity."
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 4 match, but records 2 and 3 do not, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "050d5461-d8f1-4f97-be99-afd901970193",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Inconsistent matching due to varying lengths and formatting"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "f8096f21-3f1c-46d8-b424-0e82eeaf920c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 3 do not match despite both matching the anchor and record 2."
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Record 4 does not match records 1 and 2 despite all three being selected initially."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c60c2c46-1c95-49dd-8898-7164ad8a905a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length is significantly different"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Artist has a typo and length is different"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Artist has a typo and length is different"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "336a07f3-60b9-4bfb-9861-9767b77df4e0",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Length mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Year mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe08ae5a-7706-4d14-bbbe-721517b87d4d",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length units do not match between these two records, indicating a possible transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f0a88d4f-260a-4341-851b-a2e6c8a38ef7",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Year mismatch between records 2 and 3"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "83357fa6-a226-4a57-a6c8-6ffbcd7fa086",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different lengths"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different lengths"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9bea0b3a-b590-4cb3-817e-89aac2b1a800",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          9
+        ],
+        "description": "All three records have different Artists, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "eda8d2c4-3a36-454b-89c4-62153b7cb041",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different title and artist"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "aa6e78d4-8e0b-4e5e-8be5-9dab766e704d",
+    "violations": [
+      {
+        "records": [
+          1,
+          8,
+          9,
+          10
+        ],
+        "description": "All pairs involving record 1 violate transitivity due to different titles"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "503a1d27-3187-46de-aa11-624827b41c3f",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          7
+        ],
+        "description": "Records 1, 5, and 7 cannot all match each other; specifically, records 5 and 7 seem to refer to a different song than record 1."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "df272665-3d0f-4647-8460-750a8cc26dcd",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Although both match the anchor record, they do not match each other due to different titles and artists"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "24bd2945-2c67-4b33-aedf-89f71616a644",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Records 1 and 10 have different artists and albums, violating transitivity"
+      },
+      {
+        "records": [
+          7,
+          10
+        ],
+        "description": "Records 7 and 10 have different artists and albums, with unknown length in record 7, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e7b54b17-ec9b-40e6-b106-5dfdeb40a795",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to inconsistent album names and lengths."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 also violate transitivity for the same reasons as records 1 and 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ac45b20f-86fb-4f18-bc49-68157aaf37d6",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match, but neither matches record 3 due to length discrepancies and typos in the title."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d68c6ef3-7e2a-4dff-b4b9-97b76f3dae61",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length format mismatch"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length format mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9275ee26-75f9-4158-8b31-1b90d9e84128",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to non-equivalent lengths despite matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "21fac7b8-ac6c-4603-99a9-0203d942cdc4",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "These records violate transitivity because they both match the anchor but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e693a8ff-7356-4437-b3db-61884bcdc68c",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different artists and no other matching fields."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "92745d3c-0ed5-4020-9e95-5b35eb71a658",
+    "violations": [
+      {
+        "records": [
+          2,
+          8
+        ],
+        "description": "Both match the anchor but not each other due to different artists and albums"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d0e21947-e034-4b6a-bf42-2afd73ca7c12",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different length values"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different length values"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "c62bd8fd-6942-4fc3-8d27-f03e9f07bf8d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "A≈Anchor and B≈Anchor but A≉B due to length and year format discrepancies between records 2 and 3."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7f635a4e-f9bb-43e7-ae10-b3a9d6247daa",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to mismatch in length and year fields."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "1d412b0f-69ce-4db7-8505-603529774e52",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Length mismatch between the two records."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "eb2ff4eb-5353-4664-96b4-32b3df55b790",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different titles and lengths"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "22af8de1-05e0-410a-966c-f7d6cb9cd68c",
+    "violations": [
+      {
+        "records": [
+          6,
+          7
+        ],
+        "description": "Different artists and album titles"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1a9dc943-b4d6-4545-8aae-d63db61bef50",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 both match the anchor but do not match each other due to different artists and albums."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9a977a6e-b55c-47cd-b735-2d74397d92dc",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different artists"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Different albums"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "463d1185-bd79-474d-a2a1-e0f65a9be634",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant length difference"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant length difference"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "2ee1cc69-956b-419a-bdbc-82cc9976ae82",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant difference in length values"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Significant difference in length values"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Significant difference in length values"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "c409444c-87e1-4962-8229-1e23867f9177",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Title format mismatch."
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Album name variation and title format mismatch."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c7cdebdf-f753-404f-b6f5-d5d41eb7358d",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Records 1 and 4 violate transitivity due to title typo in record 4."
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 violate transitivity due to album format difference."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fdb66353-8c89-4e4b-8722-7e1068705ae9",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 2 match, but records 1 and 3/4 do not, violating transitivity"
+      },
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "Records 2 and 1 match, but records 2 and 3/4 do not, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4128b254-94aa-40ce-9af4-c74157758302",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Both match the anchor but not each other due to different titles and albums"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8cf15073-3635-4bbc-b85f-4cf5a59adac2",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "These records have conflicting length values."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "105ec996-a3f1-4f60-b4fa-6d9d87a3b17d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Violate transitivity due to different titles"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fac28bbb-4e98-4bd4-a13a-fe726a320eda",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "A≈Anchor (1), B≈Anchor (2), but A≉B; also C≈Anchor (3) but A≉C and B≈C"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "efc4536e-39e1-4f2f-b03e-a29bc96709a9",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Records 1 and 5 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "209136d1-9754-4f27-99f4-31d4793bb122",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Length values are different (3.097 vs 185)."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c8ee535c-fb5e-4dac-a01e-7694e9c94d67",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity because they do not share a common attribute (Album) despite both being similar to the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c3c10985-1822-4115-bc83-4502a06d6f1f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different titles and lengths"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different titles and lengths"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "34d46d44-1b4b-4a35-9ed5-75f91f6c9d34",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity due to differences in album title casing and unknown year."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 violate transitivity due to differences in album title casing and unknown year."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f6f8c25c-16dc-4f3b-a658-77afb51dabce",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match due to differences in length."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match due to differences in length and album information."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "1e66be39-78aa-4e46-b06c-2191bb0486f2",
+    "violations": [
+      {
+        "records": [
+          5,
+          9,
+          3
+        ],
+        "description": "Transitivity violation due to differing titles and lengths between records 5 and 9, despite record 9 matching record 3"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7074cb5d-9685-466d-98f9-c135b2a1a77c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different lengths and title formatting violate transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3b66039a-28ef-4a22-a3ec-4b5f4d56d338",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  }
+]

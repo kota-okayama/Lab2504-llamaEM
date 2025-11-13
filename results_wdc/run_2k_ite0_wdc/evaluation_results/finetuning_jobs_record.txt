@@ -1,0 +1,26 @@
+Fine-tuning Jobs Record (2025-09-11 18:36:11)
+
+Inconsistency_Cumulative_Ite0 Strategy:
+  - Job ID: ftjob-iRrcpfXXRuhtgwGDww9rE3fm
+  - Training File: file-4AsnFxkhggg4c9PFjXbvuy
+  - Suffix: wdc-product-inconsistency_cumulative_ite0-300
+  - Model ID: [Pending...]
+
+Uncertainty_Cumulative_Ite0 Strategy:
+  - Job ID: ftjob-q87SXeO0H7nqm15aDxRiTMPD
+  - Training File: file-9D2LDXa61FnsoEaC2ukUKq
+  - Suffix: wdc-product-uncertainty_cumulative_ite0-300
+  - Model ID: [Pending...]
+
+Random_Cumulative_Ite0 Strategy:
+  - Job ID: ftjob-fLuHPZfEBZX2y8Ey8lepM4Gu
+  - Training File: file-LjC3icwGf95m9Kj6DHjEJM
+  - Suffix: wdc-product-random_cumulative_ite0-300
+  - Model ID: [Pending...]
+
+Lowest_Score_Cumulative_Ite0 Strategy:
+  - Job ID: ftjob-XaXjKJoZ3jnEsYarTMdrZ8nS
+  - Training File: file-6kmWBL3ByDjJvheor6JZqL
+  - Suffix: wdc-product-lowest_score_cumulative_ite0-300
+  - Model ID: [Pending...]
+

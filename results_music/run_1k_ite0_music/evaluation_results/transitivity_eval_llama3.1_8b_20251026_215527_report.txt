@@ -1,0 +1,65 @@
+# 推移律検証評価レポート
+日付: 2025-10-26 21:55:27
+
+## 評価対象
+- データ: benchmark/music_lepizig_20241024/1k/record.yml
+- 候補リスト: results_music/run_1k_ite0_music/graphs/knn_graph_full_k10.json (1002 アンカー)
+- 全レコード数: 1002
+- モデル: llama3.1:8b
+- Ollama URL: http://localhost:11434
+
+## 処理時間
+- 評価時間: 25.02秒
+- 平均処理時間: 0.025秒/アンカー
+
+## 一次選択（推移律検証前）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 776          | FN: 0           
+  GT: No      | FP: 0            | TN: 226         
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 1.0000
+- F1 Score: 1.0000
+
+### クラスタリング評価
+- ARI: 0.0005
+- NMI: 0.1366
+- Homogeneity: 0.0733
+- Completeness: 1.0000
+- V-measure: 0.1366
+
+## 最終選択（推移律検証後）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 427          | FN: 349         
+  GT: No      | FP: 0            | TN: 226         
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 0.5503
+- F1 Score: 0.7099
+
+### クラスタリング評価
+- ARI: 0.6014
+- NMI: 0.9546
+- Homogeneity: 0.9580
+- Completeness: 0.9513
+- V-measure: 0.9546
+
+## 推移律違反の統計
+- 違反検出数: 980アンカー (97.8%)
+- 除外レコード数: 2251
+- 違反あたり平均除外数: 2.30
+
+## 改善度（一次選択 → 最終選択）
+- Precision改善: +0.0000
+- Recall改善: -0.4497
+- F1 Score改善: -0.2901
+- ARI改善: +0.6008
+
+## エラー統計
+- エラー数: 0件

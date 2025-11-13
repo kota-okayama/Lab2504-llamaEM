@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-04 16:48:33
+
+## 評価対象
+- 書誌データ: benchmark/music_lepizig_20241024/1k/subsets/record_500_1.yml
+- K近傍ペアリスト: results_music/run_500_music/llm_evaluation_pairs/candidate_pairs_from_record_500_1_k10.csv (3633 ペア)
+- 全レコード数: 500
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 2320.07秒
+- ファインチューニング後モデル評価時間: 1258.07秒
+- 平均処理時間（前）: 0.639秒/ペア
+- 平均処理時間（後）: 0.346秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:music-matching-random-0904-100:CBxB5Hu9)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 422                | FN: 34                
+  Actual: Negative  | FP: 0                  | TN: 3177              
+- 適合率: 1.0000, 再現率: 0.9254, F1: 0.9613
+- エラー数: 0
+
+### クラスタリング評価（前）
+- ARI: 0.9811
+- NMI: 0.9966
+- Homogeneity: 1.0000, Completeness: 0.9932, V-measure: 0.9966
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:music-matching-diversity-0904-100:CBxQbOVW)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 455                | FN: 1                 
+  Actual: Negative  | FP: 0                  | TN: 3177              
+- 適合率: 1.0000, 再現率: 0.9978, F1: 0.9989
+- エラー数: 0
+
+### クラスタリング評価（後）
+- ARI: 0.9956
+- NMI: 0.9991
+- Homogeneity: 1.0000, Completeness: 0.9982, V-measure: 0.9991
+
+## 全ペア推論評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:music-matching-random-0904-100:CBxB5Hu9)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 442                | FN: 17                
+  Actual: Negative  | FP: 0                  | TN: 124291            
+- 適合率: 1.0000, 再現率: 0.9630, F1: 0.9811
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:music-matching-diversity-0904-100:CBxQbOVW)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 455                | FN: 4                 
+  Actual: Negative  | FP: 0                  | TN: 124291            
+- 適合率: 1.0000, 再現率: 0.9913, F1: 0.9956
+
+## 改善度
+- F1スコア改善: +0.0376
+- ARI改善: +0.0145
+- 全ペアF1改善: +0.0145

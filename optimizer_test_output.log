@@ -1,0 +1,93 @@
+===== クエリオプティマイザー テスト実行 =====
+
+設定:
+  モデル: llama3.1:8b
+  データセット: music (1k)
+  修正数: 50件（テスト用）
+  並列度: 5
+
+time="2025-11-08T21:05:25+09:00" level=warning msg="/home/okayama/server_transfer_package/docker-compose-optimizer.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#1 [internal] load local bake definitions
+#1 reading from stdin 605B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.optimizer
+#2 transferring dockerfile: 1.09kB 0.0s done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/python:3.9-slim
+#3 DONE 1.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.1s
+
+#5 [ 1/15] FROM docker.io/library/python:3.9-slim@sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 272.96kB 0.1s done
+#6 DONE 0.3s
+
+#7 [ 2/15] WORKDIR /app
+#7 CACHED
+
+#8 [ 3/15] RUN apt-get update && apt-get install -y     curl     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [ 4/15] RUN curl -fsSL https://ollama.com/install.sh | sh
+#9 CACHED
+
+#10 [ 5/15] COPY requirements.txt .
+#10 CACHED
+
+#11 [ 6/15] RUN pip install --no-cache-dir -r requirements.txt
+#11 CACHED
+
+#12 [ 7/15] COPY query_optimizer.py .
+#12 DONE 0.6s
+
+#13 [ 8/15] COPY benchmark/ ./benchmark/
+#13 DONE 7.5s
+
+#14 [ 9/15] COPY results_bibkyoto/ ./results_bibkyoto/
+#14 DONE 4.2s
+
+#15 [10/15] COPY results_music/ ./results_music/
+#15 DONE 3.6s
+
+#16 [11/15] COPY results_person/ ./results_person/
+#16 DONE 2.9s
+
+#17 [12/15] COPY results_walmart-amazon/ ./results_walmart-amazon/
+#17 DONE 3.1s
+
+#18 [13/15] COPY results_wdc/ ./results_wdc/
+#18 DONE 3.5s
+
+#19 [14/15] COPY docker_run_optimizer.sh .
+#19 DONE 1.8s
+
+#20 [15/15] RUN chmod +x docker_run_optimizer.sh
+#20 DONE 1.8s
+
+#21 exporting to image
+#21 exporting layers
+#21 exporting layers 3.9s done
+#21 writing image sha256:1737060d79c916b94c886fc4abcfae8d6caf461f492062d90774212e27d88654 0.0s done
+#21 naming to docker.io/library/server_transfer_package-query-optimizer 0.1s done
+#21 DONE 4.7s
+
+#22 resolving provenance for metadata file
+#22 DONE 0.0s
+ server_transfer_package-query-optimizer  Built
+time="2025-11-08T21:06:03+09:00" level=warning msg="Found orphan containers ([llama-entity-matching-optimized llama-selecting-strategy llama-transitivity-verification]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container query-optimizer  Creating
+ query-optimizer Published ports are discarded when using host network mode 
+ Container query-optimizer  Created
+Attaching to query-optimizer
+Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "./docker_run_optimizer.sh": permission denied: unknown
+
+===== 実行完了 =====
+
+警告: optimization_resultsディレクトリが見つかりません

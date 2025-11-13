@@ -1,0 +1,83 @@
+# 高性能マシン用最適化Dockerfile
+# Ryzen 9 5900X + 64GB RAM + デュアルRTX 3090 対応
+
+# GPU対応の軽量ベースイメージを使用
+FROM python:3.10-slim
+
+# 作業ディレクトリを設定
+WORKDIR /app
+
+# 環境変数設定
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+
+# システムパッケージの更新と必要なパッケージのインストール
+RUN apt-get update && apt-get install -y \
+    python3.10 \
+    python3-pip \
+    python3-dev \
+    curl \
+    wget \
+    git \
+    build-essential \
+    cmake \
+    libblas-dev \
+    liblapack-dev \
+    libopenblas-dev \
+    libgomp1 \
+    htop \
+    nvtop \
+    && rm -rf /var/lib/apt/lists/* \
+    && apt-get clean
+
+# Python3をデフォルトに設定
+RUN ln -sf /usr/bin/python3 /usr/bin/python
+
+# Ollamaのインストール（最新版）
+RUN curl -fsSL https://ollama.com/install.sh | sh
+
+# Pythonの依存関係をコピーしてインストール
+COPY requirements.txt .
+
+# 高性能環境用のPythonパッケージインストール
+RUN pip3 install --no-cache-dir --upgrade pip setuptools wheel && \
+    pip3 install --no-cache-dir -r requirements.txt && \
+    # GPU対応のfaiss-gpuをインストール（faiss-cpuを置き換え）
+    pip3 uninstall -y faiss-cpu && \
+    pip3 install --no-cache-dir faiss-gpu && \
+    # PyTorchをGPU対応版に更新
+    pip3 install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# アプリケーションファイルをコピー
+COPY test_llama_evaluation_clean.py .
+COPY benchmark/ ./benchmark/
+COPY results_wdc/ ./results_wdc/
+
+# 実行用スクリプトをコピー
+COPY docker_run_optimized.sh .
+RUN chmod +x docker_run_optimized.sh
+
+# キャッシュディレクトリの作成
+RUN mkdir -p /app/cache /app/results /app/host_output/results
+
+# Ollamaサーバー用のポートを公開
+EXPOSE 11434
+
+# GPU使用のための環境変数設定
+ENV NVIDIA_VISIBLE_DEVICES=all
+ENV NVIDIA_DRIVER_CAPABILITIES=compute,utility
+ENV CUDA_VISIBLE_DEVICES=0,1
+
+# OpenMP設定（CPU並列処理最適化）
+ENV OMP_NUM_THREADS=12
+ENV OMP_THREAD_LIMIT=24
+ENV OMP_PROC_BIND=true
+ENV OMP_PLACES=cores
+
+# PyTorch設定
+ENV PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:512
+ENV TOKENIZERS_PARALLELISM=true
+
+# デフォルトコマンド
+CMD ["./docker_run_optimized.sh"]

@@ -1,0 +1,15 @@
+[
+  {
+    "name": "full",
+    "fields": [
+      "title",
+      "price",
+      "brand",
+      "modelno"
+    ],
+    "embeddings_file": "results_walmart-amazon/run_500_walmart-amazon/embeddings/embeddings_full.npy",
+    "ids_file": "results_walmart-amazon/run_500_walmart-amazon/embeddings/record_ids_full.pkl",
+    "record_count": 500,
+    "dimension": 1536
+  }
+]

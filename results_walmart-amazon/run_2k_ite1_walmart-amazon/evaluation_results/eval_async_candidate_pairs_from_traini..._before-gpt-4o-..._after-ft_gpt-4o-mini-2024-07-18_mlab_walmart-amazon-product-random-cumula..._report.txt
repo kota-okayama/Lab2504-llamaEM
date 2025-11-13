@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-09 16:23:38
+
+## 評価対象
+- 書誌データ: benchmark/product_walmart_amazon/refined/topN_large_clusters/2k/training_set_1.yml
+- K近傍ペアリスト: results_walmart-amazon/run_2k_ite1_walmart-amazon/llm_evaluation_pairs/candidate_pairs_from_training_set_1_k10.csv (14025 ペア)
+- 全レコード数: 2000
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 10.56秒
+- ファインチューニング後モデル評価時間: 10.79秒
+- 平均処理時間（前）: 0.001秒/ペア
+- 平均処理時間（後）: 0.001秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 243                | FN: 31                
+  Actual: Negative  | FP: 30                 | TN: 13720             
+- 適合率: 0.8901, 再現率: 0.8869, F1: 0.8885
+- エラー数: 1
+
+### クラスタリング評価（前）
+- ARI: 0.8846
+- NMI: 0.9978
+- Homogeneity: 0.9972, Completeness: 0.9984, V-measure: 0.9978
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-product-random-cumulative-ite0-100:CDc3yuYC)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 94                 | FN: 180               
+  Actual: Negative  | FP: 3                  | TN: 13747             
+- 適合率: 0.9691, 再現率: 0.3431, F1: 0.5067
+- エラー数: 1
+
+### クラスタリング評価（後）
+- ARI: 0.5235
+- NMI: 0.9936
+- Homogeneity: 0.9997, Completeness: 0.9875, V-measure: 0.9936
+
+## 全ペア推論評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 253                | FN: 26                
+  Actual: Negative  | FP: 40                 | TN: 1998681           
+- 適合率: 0.8635, 再現率: 0.9068, F1: 0.8846
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-product-random-cumulative-ite0-100:CDc3yuYC)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 100                | FN: 179               
+  Actual: Negative  | FP: 3                  | TN: 1998718           
+- 適合率: 0.9709, 再現率: 0.3584, F1: 0.5236
+
+## 改善度
+- F1スコア改善: -0.3817
+- ARI改善: -0.3611
+- 全ペアF1改善: -0.3611

@@ -1,0 +1,96 @@
+# 推移律検証評価レポート
+日付: 2025-10-28 03:43:30
+
+## 評価対象
+- データ: benchmark/product_walmart_amazon/1k/test_subset_1.yml
+- 候補リスト: results_walmart-amazon/run_1k_ite0_walmart-amazon/graphs/knn_graph_full_k10.json (1000 アンカー)
+- 全レコード数: 1000
+- モデル: llama3.1:8b
+- Ollama URL: http://localhost:11434
+
+## 処理時間
+- 評価時間: 1.52秒
+- 平均処理時間: 0.002秒/アンカー
+
+## 一次選択（推移律検証前）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 73           | FN: 0           
+  GT: No      | FP: 0            | TN: 927         
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 1.0000
+- F1 Score: 1.0000
+
+### クラスタリング評価
+- ARI: 0.0000
+- NMI: 0.0637
+- Homogeneity: 0.0329
+- Completeness: 1.0000
+- V-measure: 0.0637
+
+## 最終選択（推移律検証後）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 36           | FN: 37          
+  GT: No      | FP: 0            | TN: 927         
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 0.4932
+- F1 Score: 0.6606
+
+### クラスタリング評価
+- ARI: 0.0850
+- NMI: 0.9620
+- Homogeneity: 0.9290
+- Completeness: 0.9975
+- V-measure: 0.9620
+
+## 全ペア推論評価
+### 一次選択（推移律検証前）
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 38                 | FN: 0                 
+  Actual: Negative  | FP: 465156             | TN: 34306             
+- Precision: 0.0001
+- Recall: 1.0000
+- F1 Score: 0.0002
+
+### 最終選択（推移律検証後）
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 26                 | FN: 12                
+  Actual: Negative  | FP: 547                | TN: 498915            
+- Precision: 0.0454
+- Recall: 0.6842
+- F1 Score: 0.0851
+
+## 推移律違反の統計
+- 違反検出数: 954アンカー (95.4%)
+- 除外レコード数: 2206
+- 違反あたり平均除外数: 2.31
+
+## 改善度（一次選択 → 最終選択）
+### Selecting戦略
+- Precision改善: +0.0000
+- Recall改善: -0.5068
+- F1 Score改善: -0.3394
+
+### クラスタリング
+- ARI改善: +0.0850
+- NMI改善: +0.8983
+- V-measure改善: +0.8983
+
+### 全ペア推論
+- Precision改善: +0.0453
+- Recall改善: -0.3158
+- F1 Score改善: +0.0849
+
+## エラー統計
+- エラー数: 0件

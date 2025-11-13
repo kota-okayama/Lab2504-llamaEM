@@ -1,0 +1,522 @@
+time="2025-11-09T11:18:54+09:00" level=warning msg="/home/okayama/server_transfer_package/docker-compose-optimizer.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+#1 [internal] load local bake definitions
+#1 reading from stdin 605B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.optimizer
+#2 transferring dockerfile: 1.14kB done
+#2 DONE 0.2s
+
+#3 [internal] load metadata for docker.io/library/python:3.9-slim
+#3 DONE 0.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.2s
+
+#5 [ 1/15] FROM docker.io/library/python:3.9-slim@sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 272.52kB 0.0s done
+#6 DONE 0.2s
+
+#7 [ 2/15] WORKDIR /app
+#7 CACHED
+
+#8 [ 3/15] RUN apt-get update && apt-get install -y     curl     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [ 4/15] RUN curl -fsSL https://ollama.com/install.sh | sh
+#9 CACHED
+
+#10 [ 5/15] COPY requirements.txt .
+#10 CACHED
+
+#11 [ 6/15] RUN pip install --no-cache-dir -r requirements.txt
+#11 CACHED
+
+#12 [ 7/15] COPY query_optimizer.py .
+#12 DONE 0.7s
+
+#13 [ 8/15] COPY benchmark/ ./benchmark/
+#13 DONE 7.8s
+
+#14 [ 9/15] COPY results_bibkyoto/ ./results_bibkyoto/
+#14 DONE 2.5s
+
+#15 [10/15] COPY results_music/ ./results_music/
+#15 DONE 2.3s
+
+#16 [11/15] COPY results_person/ ./results_person/
+#16 DONE 2.2s
+
+#17 [12/15] COPY results_walmart-amazon/ ./results_walmart-amazon/
+#17 DONE 3.5s
+
+#18 [13/15] COPY results_wdc/ ./results_wdc/
+#18 DONE 2.6s
+
+#19 [14/15] COPY docker_run_optimizer.sh .
+#19 DONE 1.6s
+
+#20 [15/15] RUN chmod +x docker_run_optimizer.sh
+#20 DONE 2.2s
+
+#21 exporting to image
+#21 exporting layers
+#21 exporting layers 4.7s done
+#21 writing image sha256:b508c4b6bb556002ddfa8673eae47efd74c3ac19efe80561ccb35125ae3cc33f 0.1s done
+#21 naming to docker.io/library/server_transfer_package-query-optimizer 0.1s done
+#21 DONE 5.1s
+
+#22 resolving provenance for metadata file
+#22 DONE 1.0s
+ server_transfer_package-query-optimizer  Built
+time="2025-11-09T11:19:30+09:00" level=warning msg="Found orphan containers ([llama-entity-matching-optimized llama-selecting-strategy llama-transitivity-verification]) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container query-optimizer  Creating
+ query-optimizer Published ports are discarded when using host network mode 
+ Container query-optimizer  Created
+Attaching to query-optimizer
+query-optimizer  | ===== Query Optimizer for Entity Matching =====
+query-optimizer  | Model: llama3.1:70b
+query-optimizer  | Data Type: music
+query-optimizer  | Max Concurrent: 5
+query-optimizer  | 
+query-optimizer  | Starting Ollama server...
+query-optimizer  | time=2025-11-09T11:19:32.884+09:00 level=INFO source=routes.go:1525 msg="server config" env="map[CUDA_VISIBLE_DEVICES:0,1 GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:4096 OLLAMA_DEBUG:INFO OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://0.0.0.0:11434 OLLAMA_INTEL_GPU:false OLLAMA_KEEP_ALIVE:30m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:2 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:/root/.ollama/models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NUM_PARALLEL:4 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+query-optimizer  | time=2025-11-09T11:19:33.169+09:00 level=INFO source=images.go:522 msg="total blobs: 7"
+query-optimizer  | time=2025-11-09T11:19:33.169+09:00 level=INFO source=images.go:529 msg="total unused blobs removed: 0"
+query-optimizer  | time=2025-11-09T11:19:33.170+09:00 level=INFO source=routes.go:1578 msg="Listening on [::]:11434 (version 0.12.10)"
+query-optimizer  | time=2025-11-09T11:19:33.170+09:00 level=INFO source=runner.go:67 msg="discovering available GPUs..."
+query-optimizer  | time=2025-11-09T11:19:33.171+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 39749"
+query-optimizer  | time=2025-11-09T11:19:33.429+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 38729"
+query-optimizer  | time=2025-11-09T11:19:34.124+09:00 level=INFO source=types.go:42 msg="inference compute" id=GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 filter_id="" library=CUDA compute=8.6 name=CUDA0 description="NVIDIA GeForce RTX 3090" libdirs=ollama,cuda_v12 driver=12.7 pci_id=0000:04:00.0 type=discrete total="24.0 GiB" available="23.6 GiB"
+query-optimizer  | time=2025-11-09T11:19:34.124+09:00 level=INFO source=types.go:42 msg="inference compute" id=GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e filter_id="" library=CUDA compute=8.6 name=CUDA1 description="NVIDIA GeForce RTX 3090" libdirs=ollama,cuda_v12 driver=12.7 pci_id=0000:0f:00.0 type=discrete total="24.0 GiB" available="23.1 GiB"
+query-optimizer  | Loading model: llama3.1:70b...
+query-optimizer  | [GIN] 2025/11/09 - 11:19:37 |[97;42m 200 [0m|      45.676µs |       127.0.0.1 |[97;45m HEAD    [0m "/"
+query-optimizer  | [?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[?2026h[?25l[1G[?25h[?2026l[GIN] 2025/11/09 - 11:19:39 |[97;42m 200 [0m|  1.137678485s |       127.0.0.1 |[97;46m POST    [0m "/api/pull"
+query-optimizer  | [?2026h[?25l[1G[?25h[?2026l
+query-optimizer  | [GIN] 2025/11/09 - 11:19:39 |[97;42m 200 [0m|      20.338µs |       127.0.0.1 |[97;45m HEAD    [0m "/"
+query-optimizer  | [GIN] 2025/11/09 - 11:19:39 |[97;42m 200 [0m|   721.48716ms |       127.0.0.1 |[97;44m GET     [0m "/api/tags"
+query-optimizer  | NAME            ID              SIZE      MODIFIED               
+query-optimizer  | llama3.1:70b    711a9e8463af    42 GB     Less than a second ago    
+query-optimizer  | llama3.1:8b     46e0c10c039e    4.9 GB    49 minutes ago            
+query-optimizer  | 
+query-optimizer  | ===== Starting Query Optimizer =====
+query-optimizer  | 
+query-optimizer  | ===== クエリオプティマイザー =====
+query-optimizer  | モデル: llama3.1:70b
+query-optimizer  | Ollama URL: http://localhost:11434
+query-optimizer  | 最大同時リクエスト数: 5
+query-optimizer  | キャッシュを読み込みました: 350 件
+query-optimizer  | データを読み込みました: 1002 レコード
+query-optimizer  | 正解クラスタ情報を読み込みました: 1002 レコード
+query-optimizer  | Selecting結果を読み込みました: 1002 アンカー
+query-optimizer  | KNNグラフを読み込みました: 1002 アンカー
+query-optimizer  | 
+query-optimizer  | === 推移律矛盾の検出 ===
+query-optimizer  | ノード数: 1002, エッジ数: 1891
+query-optimizer  | 三角形の列挙と矛盾検出を開始...
+query-optimizer  | 矛盾検出中:   0% 0/1002 [00:00<?, ?ノード/s]矛盾検出中: 100% 1002/1002 [00:00<00:00, 137937.92ノード/s]
+query-optimizer  | 三角形チェック数: 6884
+query-optimizer  | 検出された矛盾: 4385 箇所
+query-optimizer  | ユニークな矛盾: 4385 箇所
+query-optimizer  | 
+query-optimizer  | === 適応的修正の実行 ===
+query-optimizer  | 修正対象: 4385 箇所
+query-optimizer  | 矛盾修正中:   0% 0/4385 [00:00<?, ?矛盾/s]time=2025-11-09T11:19:46.405+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 34595"
+query-optimizer  | llama_model_loader: loaded meta data with 29 key-value pairs and 724 tensors from /root/.ollama/models/blobs/sha256-de20d2cf2dc430b1717a8b07a9df029d651f3895dbffec4729a3902a6fe344c9 (version GGUF V3 (latest))
+query-optimizer  | llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+query-optimizer  | llama_model_loader: - kv   0:                       general.architecture str              = llama
+query-optimizer  | llama_model_loader: - kv   1:                               general.type str              = model
+query-optimizer  | llama_model_loader: - kv   2:                               general.name str              = Meta Llama 3.1 70B Instruct
+query-optimizer  | llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+query-optimizer  | llama_model_loader: - kv   4:                           general.basename str              = Meta-Llama-3.1
+query-optimizer  | llama_model_loader: - kv   5:                         general.size_label str              = 70B
+query-optimizer  | llama_model_loader: - kv   6:                            general.license str              = llama3.1
+query-optimizer  | llama_model_loader: - kv   7:                               general.tags arr[str,6]       = ["facebook", "meta", "pytorch", "llam...
+query-optimizer  | llama_model_loader: - kv   8:                          general.languages arr[str,8]       = ["en", "de", "fr", "it", "pt", "hi", ...
+query-optimizer  | llama_model_loader: - kv   9:                          llama.block_count u32              = 80
+query-optimizer  | llama_model_loader: - kv  10:                       llama.context_length u32              = 131072
+query-optimizer  | llama_model_loader: - kv  11:                     llama.embedding_length u32              = 8192
+query-optimizer  | llama_model_loader: - kv  12:                  llama.feed_forward_length u32              = 28672
+query-optimizer  | llama_model_loader: - kv  13:                 llama.attention.head_count u32              = 64
+query-optimizer  | llama_model_loader: - kv  14:              llama.attention.head_count_kv u32              = 8
+query-optimizer  | llama_model_loader: - kv  15:                       llama.rope.freq_base f32              = 500000.000000
+query-optimizer  | llama_model_loader: - kv  16:     llama.attention.layer_norm_rms_epsilon f32              = 0.000010
+query-optimizer  | llama_model_loader: - kv  17:                          general.file_type u32              = 15
+query-optimizer  | llama_model_loader: - kv  18:                           llama.vocab_size u32              = 128256
+query-optimizer  | llama_model_loader: - kv  19:                 llama.rope.dimension_count u32              = 128
+query-optimizer  | llama_model_loader: - kv  20:                       tokenizer.ggml.model str              = gpt2
+query-optimizer  | llama_model_loader: - kv  21:                         tokenizer.ggml.pre str              = llama-bpe
+query-optimizer  | llama_model_loader: - kv  22:                      tokenizer.ggml.tokens arr[str,128256]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+query-optimizer  | llama_model_loader: - kv  23:                  tokenizer.ggml.token_type arr[i32,128256]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+query-optimizer  | llama_model_loader: - kv  24:                      tokenizer.ggml.merges arr[str,280147]  = ["Ġ Ġ", "Ġ ĠĠĠ", "ĠĠ ĠĠ", "...
+query-optimizer  | llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 128000
+query-optimizer  | llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 128009
+query-optimizer  | llama_model_loader: - kv  27:                    tokenizer.chat_template str              = {{- bos_token }}\n{%- if custom_tools ...
+query-optimizer  | llama_model_loader: - kv  28:               general.quantization_version u32              = 2
+query-optimizer  | llama_model_loader: - type  f32:  162 tensors
+query-optimizer  | llama_model_loader: - type q4_K:  441 tensors
+query-optimizer  | llama_model_loader: - type q5_K:   40 tensors
+query-optimizer  | llama_model_loader: - type q6_K:   81 tensors
+query-optimizer  | print_info: file format = GGUF V3 (latest)
+query-optimizer  | print_info: file type   = Q4_K - Medium
+query-optimizer  | print_info: file size   = 39.59 GiB (4.82 BPW) 
+query-optimizer  | load: printing all EOG tokens:
+query-optimizer  | load:   - 128001 ('<|end_of_text|>')
+query-optimizer  | load:   - 128008 ('<|eom_id|>')
+query-optimizer  | load:   - 128009 ('<|eot_id|>')
+query-optimizer  | load: special tokens cache size = 256
+query-optimizer  | load: token to piece cache size = 0.7999 MB
+query-optimizer  | print_info: arch             = llama
+query-optimizer  | print_info: vocab_only       = 1
+query-optimizer  | print_info: model type       = ?B
+query-optimizer  | print_info: model params     = 70.55 B
+query-optimizer  | print_info: general.name     = Meta Llama 3.1 70B Instruct
+query-optimizer  | print_info: vocab type       = BPE
+query-optimizer  | print_info: n_vocab          = 128256
+query-optimizer  | print_info: n_merges         = 280147
+query-optimizer  | print_info: BOS token        = 128000 '<|begin_of_text|>'
+query-optimizer  | print_info: EOS token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOT token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOM token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: LF token         = 198 'Ċ'
+query-optimizer  | print_info: EOG token        = 128001 '<|end_of_text|>'
+query-optimizer  | print_info: EOG token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: EOG token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: max token length = 256
+query-optimizer  | llama_model_load: vocab only - skipping tensors
+query-optimizer  | time=2025-11-09T11:19:47.132+09:00 level=INFO source=server.go:400 msg="starting runner" cmd="/usr/local/bin/ollama runner --model /root/.ollama/models/blobs/sha256-de20d2cf2dc430b1717a8b07a9df029d651f3895dbffec4729a3902a6fe344c9 --port 32789"
+query-optimizer  | time=2025-11-09T11:19:47.132+09:00 level=INFO source=server.go:470 msg="system memory" total="62.7 GiB" free="58.2 GiB" free_swap="1.7 GiB"
+query-optimizer  | time=2025-11-09T11:19:47.134+09:00 level=INFO source=server.go:522 msg=offload library=CUDA layers.requested=-1 layers.model=81 layers.offload=74 layers.split="[37 37]" memory.available="[23.6 GiB 23.1 GiB]" memory.gpu_overhead="0 B" memory.required.full="50.4 GiB" memory.required.partial="46.2 GiB" memory.required.kv="5.0 GiB" memory.required.allocations="[23.1 GiB 23.1 GiB]" memory.weights.total="39.0 GiB" memory.weights.repeating="38.2 GiB" memory.weights.nonrepeating="822.0 MiB" memory.graph.full="2.2 GiB" memory.graph.partial="2.2 GiB"
+query-optimizer  | time=2025-11-09T11:19:47.146+09:00 level=INFO source=runner.go:910 msg="starting go runner"
+query-optimizer  | load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-haswell.so
+query-optimizer  | ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+query-optimizer  | ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+query-optimizer  | ggml_cuda_init: found 2 CUDA devices:
+query-optimizer  |   Device 0: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, ID: GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648
+query-optimizer  |   Device 1: NVIDIA GeForce RTX 3090, compute capability 8.6, VMM: yes, ID: GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e
+query-optimizer  | load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v12/libggml-cuda.so
+query-optimizer  | time=2025-11-09T11:19:47.351+09:00 level=INFO source=ggml.go:104 msg=system CPU.0.SSE3=1 CPU.0.SSSE3=1 CPU.0.AVX=1 CPU.0.AVX2=1 CPU.0.F16C=1 CPU.0.FMA=1 CPU.0.BMI2=1 CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 CUDA.0.ARCHS=500,520,600,610,700,750,800,860,890,900,1200 CUDA.0.USE_GRAPHS=1 CUDA.0.PEER_MAX_BATCH_SIZE=128 CUDA.1.ARCHS=500,520,600,610,700,750,800,860,890,900,1200 CUDA.1.USE_GRAPHS=1 CUDA.1.PEER_MAX_BATCH_SIZE=128 compiler=cgo(gcc)
+query-optimizer  | time=2025-11-09T11:19:47.351+09:00 level=INFO source=runner.go:946 msg="Server listening on 127.0.0.1:32789"
+query-optimizer  | time=2025-11-09T11:19:47.360+09:00 level=INFO source=runner.go:845 msg=load request="{Operation:commit LoraPath:[] Parallel:4 BatchSize:512 FlashAttention:false KvSize:16384 KvCacheType: NumThreads:12 GPULayers:74[ID:GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 Layers:37(6..42) ID:GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e Layers:37(43..79)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:true}"
+query-optimizer  | time=2025-11-09T11:19:47.360+09:00 level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+query-optimizer  | time=2025-11-09T11:19:47.360+09:00 level=INFO source=server.go:1285 msg="waiting for server to become available" status="llm server loading model"
+query-optimizer  | ggml_backend_cuda_device_get_memory device GPU-8f5f7da0-e96f-0823-f4eb-2891ac463648 utilizing NVML memory reporting free: 25305022464 total: 25769803776
+query-optimizer  | llama_model_load_from_file_impl: using device CUDA0 (NVIDIA GeForce RTX 3090) (0000:04:00.0) - 24132 MiB free
+query-optimizer  | ggml_backend_cuda_device_get_memory device GPU-568ac8b3-e095-e2bb-c3e8-b06fe4c8da5e utilizing NVML memory reporting free: 24805310464 total: 25769803776
+query-optimizer  | llama_model_load_from_file_impl: using device CUDA1 (NVIDIA GeForce RTX 3090) (0000:0f:00.0) - 23656 MiB free
+query-optimizer  | llama_model_loader: loaded meta data with 29 key-value pairs and 724 tensors from /root/.ollama/models/blobs/sha256-de20d2cf2dc430b1717a8b07a9df029d651f3895dbffec4729a3902a6fe344c9 (version GGUF V3 (latest))
+query-optimizer  | llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+query-optimizer  | llama_model_loader: - kv   0:                       general.architecture str              = llama
+query-optimizer  | llama_model_loader: - kv   1:                               general.type str              = model
+query-optimizer  | llama_model_loader: - kv   2:                               general.name str              = Meta Llama 3.1 70B Instruct
+query-optimizer  | llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+query-optimizer  | llama_model_loader: - kv   4:                           general.basename str              = Meta-Llama-3.1
+query-optimizer  | llama_model_loader: - kv   5:                         general.size_label str              = 70B
+query-optimizer  | llama_model_loader: - kv   6:                            general.license str              = llama3.1
+query-optimizer  | llama_model_loader: - kv   7:                               general.tags arr[str,6]       = ["facebook", "meta", "pytorch", "llam...
+query-optimizer  | llama_model_loader: - kv   8:                          general.languages arr[str,8]       = ["en", "de", "fr", "it", "pt", "hi", ...
+query-optimizer  | llama_model_loader: - kv   9:                          llama.block_count u32              = 80
+query-optimizer  | llama_model_loader: - kv  10:                       llama.context_length u32              = 131072
+query-optimizer  | llama_model_loader: - kv  11:                     llama.embedding_length u32              = 8192
+query-optimizer  | llama_model_loader: - kv  12:                  llama.feed_forward_length u32              = 28672
+query-optimizer  | llama_model_loader: - kv  13:                 llama.attention.head_count u32              = 64
+query-optimizer  | llama_model_loader: - kv  14:              llama.attention.head_count_kv u32              = 8
+query-optimizer  | llama_model_loader: - kv  15:                       llama.rope.freq_base f32              = 500000.000000
+query-optimizer  | llama_model_loader: - kv  16:     llama.attention.layer_norm_rms_epsilon f32              = 0.000010
+query-optimizer  | llama_model_loader: - kv  17:                          general.file_type u32              = 15
+query-optimizer  | llama_model_loader: - kv  18:                           llama.vocab_size u32              = 128256
+query-optimizer  | llama_model_loader: - kv  19:                 llama.rope.dimension_count u32              = 128
+query-optimizer  | llama_model_loader: - kv  20:                       tokenizer.ggml.model str              = gpt2
+query-optimizer  | llama_model_loader: - kv  21:                         tokenizer.ggml.pre str              = llama-bpe
+query-optimizer  | llama_model_loader: - kv  22:                      tokenizer.ggml.tokens arr[str,128256]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+query-optimizer  | llama_model_loader: - kv  23:                  tokenizer.ggml.token_type arr[i32,128256]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+query-optimizer  | llama_model_loader: - kv  24:                      tokenizer.ggml.merges arr[str,280147]  = ["Ġ Ġ", "Ġ ĠĠĠ", "ĠĠ ĠĠ", "...
+query-optimizer  | llama_model_loader: - kv  25:                tokenizer.ggml.bos_token_id u32              = 128000
+query-optimizer  | llama_model_loader: - kv  26:                tokenizer.ggml.eos_token_id u32              = 128009
+query-optimizer  | llama_model_loader: - kv  27:                    tokenizer.chat_template str              = {{- bos_token }}\n{%- if custom_tools ...
+query-optimizer  | llama_model_loader: - kv  28:               general.quantization_version u32              = 2
+query-optimizer  | llama_model_loader: - type  f32:  162 tensors
+query-optimizer  | llama_model_loader: - type q4_K:  441 tensors
+query-optimizer  | llama_model_loader: - type q5_K:   40 tensors
+query-optimizer  | llama_model_loader: - type q6_K:   81 tensors
+query-optimizer  | print_info: file format = GGUF V3 (latest)
+query-optimizer  | print_info: file type   = Q4_K - Medium
+query-optimizer  | print_info: file size   = 39.59 GiB (4.82 BPW) 
+query-optimizer  | load: printing all EOG tokens:
+query-optimizer  | load:   - 128001 ('<|end_of_text|>')
+query-optimizer  | load:   - 128008 ('<|eom_id|>')
+query-optimizer  | load:   - 128009 ('<|eot_id|>')
+query-optimizer  | load: special tokens cache size = 256
+query-optimizer  | load: token to piece cache size = 0.7999 MB
+query-optimizer  | print_info: arch             = llama
+query-optimizer  | print_info: vocab_only       = 0
+query-optimizer  | print_info: n_ctx_train      = 131072
+query-optimizer  | print_info: n_embd           = 8192
+query-optimizer  | print_info: n_layer          = 80
+query-optimizer  | print_info: n_head           = 64
+query-optimizer  | print_info: n_head_kv        = 8
+query-optimizer  | print_info: n_rot            = 128
+query-optimizer  | print_info: n_swa            = 0
+query-optimizer  | print_info: is_swa_any       = 0
+query-optimizer  | print_info: n_embd_head_k    = 128
+query-optimizer  | print_info: n_embd_head_v    = 128
+query-optimizer  | print_info: n_gqa            = 8
+query-optimizer  | print_info: n_embd_k_gqa     = 1024
+query-optimizer  | print_info: n_embd_v_gqa     = 1024
+query-optimizer  | print_info: f_norm_eps       = 0.0e+00
+query-optimizer  | print_info: f_norm_rms_eps   = 1.0e-05
+query-optimizer  | print_info: f_clamp_kqv      = 0.0e+00
+query-optimizer  | print_info: f_max_alibi_bias = 0.0e+00
+query-optimizer  | print_info: f_logit_scale    = 0.0e+00
+query-optimizer  | print_info: f_attn_scale     = 0.0e+00
+query-optimizer  | print_info: n_ff             = 28672
+query-optimizer  | print_info: n_expert         = 0
+query-optimizer  | print_info: n_expert_used    = 0
+query-optimizer  | print_info: causal attn      = 1
+query-optimizer  | print_info: pooling type     = 0
+query-optimizer  | print_info: rope type        = 0
+query-optimizer  | print_info: rope scaling     = linear
+query-optimizer  | print_info: freq_base_train  = 500000.0
+query-optimizer  | print_info: freq_scale_train = 1
+query-optimizer  | print_info: n_ctx_orig_yarn  = 131072
+query-optimizer  | print_info: rope_finetuned   = unknown
+query-optimizer  | print_info: model type       = 70B
+query-optimizer  | print_info: model params     = 70.55 B
+query-optimizer  | print_info: general.name     = Meta Llama 3.1 70B Instruct
+query-optimizer  | print_info: vocab type       = BPE
+query-optimizer  | print_info: n_vocab          = 128256
+query-optimizer  | print_info: n_merges         = 280147
+query-optimizer  | print_info: BOS token        = 128000 '<|begin_of_text|>'
+query-optimizer  | print_info: EOS token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOT token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: EOM token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: LF token         = 198 'Ċ'
+query-optimizer  | print_info: EOG token        = 128001 '<|end_of_text|>'
+query-optimizer  | print_info: EOG token        = 128008 '<|eom_id|>'
+query-optimizer  | print_info: EOG token        = 128009 '<|eot_id|>'
+query-optimizer  | print_info: max token length = 256
+query-optimizer  | load_tensors: loading model tensors, this can take a while... (mmap = true)
+query-optimizer  | load_tensors: offloading 74 repeating layers to GPU
+query-optimizer  | load_tensors: offloaded 74/81 layers to GPU
+query-optimizer  | load_tensors:        CUDA0 model buffer size = 17904.50 MiB
+query-optimizer  | load_tensors:        CUDA1 model buffer size = 18139.75 MiB
+query-optimizer  | load_tensors:   CPU_Mapped model buffer size = 40543.11 MiB
+query-optimizer  | llama_init_from_model: model default pooling_type is [0], but [-1] was specified
+query-optimizer  | llama_context: constructing llama_context
+query-optimizer  | llama_context: n_seq_max     = 4
+query-optimizer  | llama_context: n_ctx         = 16384
+query-optimizer  | llama_context: n_ctx_per_seq = 4096
+query-optimizer  | llama_context: n_batch       = 2048
+query-optimizer  | llama_context: n_ubatch      = 512
+query-optimizer  | llama_context: causal_attn   = 1
+query-optimizer  | llama_context: flash_attn    = disabled
+query-optimizer  | llama_context: kv_unified    = false
+query-optimizer  | llama_context: freq_base     = 500000.0
+query-optimizer  | llama_context: freq_scale    = 1
+query-optimizer  | llama_context: n_ctx_per_seq (4096) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+query-optimizer  | llama_context:        CPU  output buffer size =     2.08 MiB
+query-optimizer  | llama_kv_cache:      CUDA0 KV buffer size =  2368.00 MiB
+query-optimizer  | llama_kv_cache:      CUDA1 KV buffer size =  2368.00 MiB
+query-optimizer  | llama_kv_cache:        CPU KV buffer size =   384.00 MiB
+query-optimizer  | llama_kv_cache: size = 5120.00 MiB (  4096 cells,  80 layers,  4/4 seqs), K (f16): 2560.00 MiB, V (f16): 2560.00 MiB
+query-optimizer  | llama_context:      CUDA0 compute buffer size =  1088.45 MiB
+query-optimizer  | llama_context:      CUDA1 compute buffer size =   588.01 MiB
+query-optimizer  | llama_context:  CUDA_Host compute buffer size =    28.01 MiB
+query-optimizer  | llama_context: graph nodes  = 2966
+query-optimizer  | llama_context: graph splits = 72 (with bs=512), 4 (with bs=1)
+query-optimizer  | time=2025-11-09T11:23:48.715+09:00 level=INFO source=server.go:1289 msg="llama runner started in 241.58 seconds"
+query-optimizer  | time=2025-11-09T11:23:48.715+09:00 level=INFO source=sched.go:500 msg="loaded runners" count=1
+query-optimizer  | time=2025-11-09T11:23:48.715+09:00 level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+query-optimizer  | time=2025-11-09T11:23:48.715+09:00 level=INFO source=server.go:1289 msg="llama runner started in 241.58 seconds"
+query-optimizer  | [GIN] 2025/11/09 - 11:24:03 |[97;42m 200 [0m|         4m16s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 2/4385 [04:17<156:29:26, 128.53s/矛盾][GIN] 2025/11/09 - 11:24:03 |[97;42m 200 [0m|         4m17s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:24:03 |[97;42m 200 [0m|         4m17s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 3/4385 [04:17<91:26:30, 75.12s/矛盾]  [GIN] 2025/11/09 - 11:24:15 |[97;42m 200 [0m|         4m29s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 5/4385 [04:29<45:41:53, 37.56s/矛盾][GIN] 2025/11/09 - 11:24:27 |[97;42m 200 [0m|         4m41s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 6/4385 [04:41<37:00:59, 30.43s/矛盾][GIN] 2025/11/09 - 11:24:28 |[97;42m 200 [0m| 24.956766111s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 7/4385 [04:42<26:44:52, 21.99s/矛盾][GIN] 2025/11/09 - 11:24:37 |[97;42m 200 [0m| 34.017186513s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 8/4385 [04:51<22:11:12, 18.25s/矛盾][GIN] 2025/11/09 - 11:24:40 |[97;42m 200 [0m| 36.882392333s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 9/4385 [04:53<16:35:05, 13.64s/矛盾][GIN] 2025/11/09 - 11:24:46 |[97;42m 200 [0m| 19.143523827s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 359 件
+query-optimizer  | 矛盾修正中:   0% 10/4385 [05:00<14:05:40, 11.60s/矛盾][GIN] 2025/11/09 - 11:24:56 |[97;42m 200 [0m|  40.65483905s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 11/4385 [05:10<13:18:37, 10.96s/矛盾][GIN] 2025/11/09 - 11:25:02 |[97;42m 200 [0m| 34.370354545s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 12/4385 [05:16<11:45:18,  9.68s/矛盾][GIN] 2025/11/09 - 11:25:05 |[97;42m 200 [0m| 25.577567804s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 13/4385 [05:19<9:15:23,  7.62s/矛盾] [GIN] 2025/11/09 - 11:25:07 |[97;42m 200 [0m| 30.159544985s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 14/4385 [05:21<7:14:18,  5.96s/矛盾][GIN] 2025/11/09 - 11:25:15 |[97;42m 200 [0m| 28.772153715s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 15/4385 [05:29<7:54:42,  6.52s/矛盾][GIN] 2025/11/09 - 11:25:24 |[97;42m 200 [0m| 21.207150418s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 16/4385 [05:37<8:38:37,  7.12s/矛盾][GIN] 2025/11/09 - 11:25:28 |[97;42m 200 [0m| 23.106532628s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 17/4385 [05:42<7:45:20,  6.39s/矛盾][GIN] 2025/11/09 - 11:25:31 |[97;42m 200 [0m| 35.705779687s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 18/4385 [05:45<6:34:37,  5.42s/矛盾][GIN] 2025/11/09 - 11:25:40 |[97;42m 200 [0m| 33.052277219s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 19/4385 [05:54<7:49:26,  6.45s/矛盾][GIN] 2025/11/09 - 11:25:43 |[97;42m 200 [0m| 27.755128901s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 369 件
+query-optimizer  | 矛盾修正中:   0% 20/4385 [05:57<6:23:39,  5.27s/矛盾][GIN] 2025/11/09 - 11:25:47 |[97;42m 200 [0m| 23.897348772s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   0% 21/4385 [06:01<6:10:35,  5.10s/矛盾][GIN] 2025/11/09 - 11:26:01 |[97;42m 200 [0m| 29.309344359s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 22/4385 [06:15<9:08:24,  7.54s/矛盾][GIN] 2025/11/09 - 11:26:01 |[97;42m 200 [0m| 33.071240459s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 23/4385 [06:15<6:37:03,  5.46s/矛盾][GIN] 2025/11/09 - 11:26:04 |[97;42m 200 [0m| 23.793389783s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 24/4385 [06:18<5:37:28,  4.64s/矛盾][GIN] 2025/11/09 - 11:26:17 |[97;42m 200 [0m| 34.271251029s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 25/4385 [06:31<8:39:34,  7.15s/矛盾][GIN] 2025/11/09 - 11:26:20 |[97;42m 200 [0m| 32.713632544s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 26/4385 [06:34<7:11:40,  5.94s/矛盾][GIN] 2025/11/09 - 11:26:21 |[97;42m 200 [0m| 20.069485459s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 27/4385 [06:35<5:15:20,  4.34s/矛盾][GIN] 2025/11/09 - 11:26:36 |[97;42m 200 [0m| 34.968259429s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 28/4385 [06:50<9:18:28,  7.69s/矛盾][GIN] 2025/11/09 - 11:26:41 |[97;42m 200 [0m| 36.762446908s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 29/4385 [06:55<8:09:26,  6.74s/矛盾][GIN] 2025/11/09 - 11:26:45 |[97;42m 200 [0m| 28.257951885s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 379 件
+query-optimizer  | 矛盾修正中:   1% 30/4385 [06:59<7:20:27,  6.07s/矛盾][GIN] 2025/11/09 - 11:27:02 |[97;42m 200 [0m| 41.422125588s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 31/4385 [07:16<11:16:00,  9.32s/矛盾][GIN] 2025/11/09 - 11:27:05 |[97;42m 200 [0m| 28.581833475s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 32/4385 [07:19<8:51:06,  7.32s/矛盾] [GIN] 2025/11/09 - 11:27:10 |[97;42m 200 [0m| 49.832285286s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 33/4385 [07:24<8:03:28,  6.67s/矛盾][GIN] 2025/11/09 - 11:27:26 |[97;42m 200 [0m| 44.730217146s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 34/4385 [07:39<11:16:23,  9.33s/矛盾][GIN] 2025/11/09 - 11:27:29 |[97;42m 200 [0m|  26.98163056s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 35/4385 [07:43<9:12:34,  7.62s/矛盾] [GIN] 2025/11/09 - 11:27:30 |[97;42m 200 [0m| 44.315541543s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 36/4385 [07:44<6:36:16,  5.47s/矛盾][GIN] 2025/11/09 - 11:27:45 |[97;42m 200 [0m| 40.336821192s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 37/4385 [07:59<10:16:03,  8.50s/矛盾][GIN] 2025/11/09 - 11:27:54 |[97;42m 200 [0m| 43.696192598s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:27:54 |[97;42m 200 [0m| 28.158513991s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 38/4385 [08:08<10:15:48,  8.50s/矛盾]キャッシュを保存しました: 388 件
+query-optimizer  | [GIN] 2025/11/09 - 11:28:09 |[97;42m 200 [0m| 39.969886411s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 41/4385 [08:23<7:59:00,  6.62s/矛盾] [GIN] 2025/11/09 - 11:28:12 |[97;42m 200 [0m| 42.287385154s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 42/4385 [08:26<6:59:53,  5.80s/矛盾][GIN] 2025/11/09 - 11:28:19 |[97;42m 200 [0m| 33.471927189s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 43/4385 [08:33<7:15:58,  6.02s/矛盾][GIN] 2025/11/09 - 11:28:34 |[97;42m 200 [0m| 40.142124114s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 44/4385 [08:48<10:00:27,  8.30s/矛盾][GIN] 2025/11/09 - 11:28:37 |[97;42m 200 [0m| 43.251086288s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 45/4385 [08:51<8:21:50,  6.94s/矛盾] [GIN] 2025/11/09 - 11:28:45 |[97;42m 200 [0m|  32.67567272s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 46/4385 [08:58<8:35:28,  7.13s/矛盾][GIN] 2025/11/09 - 11:28:53 |[97;42m 200 [0m| 44.131559941s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 47/4385 [09:07<9:07:10,  7.57s/矛盾][GIN] 2025/11/09 - 11:28:59 |[97;42m 200 [0m| 39.942473312s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 48/4385 [09:13<8:20:52,  6.93s/矛盾][GIN] 2025/11/09 - 11:29:09 |[97;42m 200 [0m| 32.010025254s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 49/4385 [09:23<9:32:17,  7.92s/矛盾][GIN] 2025/11/09 - 11:29:12 |[97;42m 200 [0m| 37.749134242s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 398 件
+query-optimizer  | 矛盾修正中:   1% 50/4385 [09:25<7:40:17,  6.37s/矛盾][GIN] 2025/11/09 - 11:29:18 |[97;42m 200 [0m| 33.741604791s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 51/4385 [09:32<7:47:56,  6.48s/矛盾][GIN] 2025/11/09 - 11:29:33 |[97;42m 200 [0m| 39.352334642s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 52/4385 [09:47<10:35:29,  8.80s/矛盾][GIN] 2025/11/09 - 11:29:33 |[97;42m 200 [0m|  34.62309537s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 53/4385 [09:47<7:39:17,  6.36s/矛盾] [GIN] 2025/11/09 - 11:29:37 |[97;42m 200 [0m| 27.590015427s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 55/4385 [09:50<5:03:01,  4.20s/矛盾][GIN] 2025/11/09 - 11:29:51 |[97;42m 200 [0m| 39.200258485s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 56/4385 [10:05<8:02:00,  6.68s/矛盾][GIN] 2025/11/09 - 11:29:57 |[97;42m 200 [0m| 39.128917871s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 57/4385 [10:11<8:01:35,  6.68s/矛盾][GIN] 2025/11/09 - 11:29:57 |[97;42m 200 [0m| 24.820822523s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:30:05 |[97;42m 200 [0m|  31.36481831s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 59/4385 [10:19<6:25:51,  5.35s/矛盾][GIN] 2025/11/09 - 11:30:16 |[97;42m 200 [0m| 39.278446222s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 407 件
+query-optimizer  | 矛盾修正中:   1% 60/4385 [10:30<8:04:43,  6.72s/矛盾][GIN] 2025/11/09 - 11:30:22 |[97;42m 200 [0m| 25.049996239s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 61/4385 [10:36<8:03:45,  6.71s/矛盾][GIN] 2025/11/09 - 11:30:29 |[97;42m 200 [0m| 31.356934339s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 62/4385 [10:43<7:55:55,  6.61s/矛盾][GIN] 2025/11/09 - 11:30:43 |[97;42m 200 [0m| 52.314024062s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   1% 64/4385 [10:57<8:12:26,  6.84s/矛盾][GIN] 2025/11/09 - 11:30:43 |[97;42m 200 [0m| 38.501875218s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:30:50 |[97;42m 200 [0m| 33.749850792s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 66/4385 [11:03<6:33:38,  5.47s/矛盾][GIN] 2025/11/09 - 11:30:53 |[97;42m 200 [0m| 30.707461341s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 67/4385 [11:07<6:05:23,  5.08s/矛盾][GIN] 2025/11/09 - 11:31:07 |[97;42m 200 [0m| 38.656395025s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 68/4385 [11:21<8:39:41,  7.22s/矛盾][GIN] 2025/11/09 - 11:31:07 |[97;42m 200 [0m| 24.365037285s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:31:17 |[97;42m 200 [0m| 27.465104287s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 416 件
+query-optimizer  | 矛盾修正中:   2% 70/4385 [11:31<7:29:18,  6.25s/矛盾][GIN] 2025/11/09 - 11:31:28 |[97;42m 200 [0m| 45.108010804s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 71/4385 [11:42<8:47:55,  7.34s/矛盾][GIN] 2025/11/09 - 11:31:32 |[97;42m 200 [0m| 39.049846566s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 72/4385 [11:46<7:50:43,  6.55s/矛盾][GIN] 2025/11/09 - 11:31:32 |[97;42m 200 [0m| 24.794786781s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:31:53 |[97;42m 200 [0m| 35.718100149s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 74/4385 [12:07<9:38:58,  8.06s/矛盾][GIN] 2025/11/09 - 11:31:56 |[97;42m 200 [0m| 48.045810891s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 75/4385 [12:09<8:12:51,  6.86s/矛盾][GIN] 2025/11/09 - 11:31:56 |[97;42m 200 [0m| 23.852037755s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 76/4385 [12:10<6:23:11,  5.34s/矛盾][GIN] 2025/11/09 - 11:32:15 |[97;42m 200 [0m| 46.482401892s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 77/4385 [12:29<10:28:41,  8.76s/矛盾][GIN] 2025/11/09 - 11:32:18 |[97;42m 200 [0m| 45.607327369s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 78/4385 [12:32<8:40:33,  7.25s/矛盾] [GIN] 2025/11/09 - 11:32:21 |[97;42m 200 [0m| 25.952522138s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 79/4385 [12:35<7:27:30,  6.24s/矛盾][GIN] 2025/11/09 - 11:32:37 |[97;42m 200 [0m|  44.03916799s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 426 件
+query-optimizer  | 矛盾修正中:   2% 80/4385 [12:51<10:32:58,  8.82s/矛盾][GIN] 2025/11/09 - 11:32:40 |[97;42m 200 [0m| 43.436479764s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 81/4385 [12:53<8:27:05,  7.07s/矛盾] [GIN] 2025/11/09 - 11:32:46 |[97;42m 200 [0m| 27.913692102s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 82/4385 [13:00<8:09:25,  6.82s/矛盾][GIN] 2025/11/09 - 11:32:53 |[97;42m 200 [0m| 38.468384802s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 83/4385 [13:07<8:21:02,  6.99s/矛盾][GIN] 2025/11/09 - 11:33:02 |[97;42m 200 [0m| 40.213142594s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 84/4385 [13:16<8:53:20,  7.44s/矛盾][GIN] 2025/11/09 - 11:33:10 |[97;42m 200 [0m| 30.253479936s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 85/4385 [13:24<9:07:51,  7.64s/矛盾][GIN] 2025/11/09 - 11:33:16 |[97;42m 200 [0m| 39.198700253s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 86/4385 [13:30<8:36:42,  7.21s/矛盾][GIN] 2025/11/09 - 11:33:18 |[97;42m 200 [0m| 32.498818343s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 87/4385 [13:32<6:51:11,  5.74s/矛盾][GIN] 2025/11/09 - 11:33:34 |[97;42m 200 [0m|  32.72068464s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 88/4385 [13:48<10:33:20,  8.84s/矛盾][GIN] 2025/11/09 - 11:33:40 |[97;42m 200 [0m| 30.647901487s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 89/4385 [13:54<9:33:25,  8.01s/矛盾] [GIN] 2025/11/09 - 11:33:45 |[97;42m 200 [0m| 52.151013193s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 436 件
+query-optimizer  | 矛盾修正中:   2% 90/4385 [13:59<8:25:47,  7.07s/矛盾][GIN] 2025/11/09 - 11:33:57 |[97;42m 200 [0m| 40.575618586s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 91/4385 [14:10<9:55:35,  8.32s/矛盾][GIN] 2025/11/09 - 11:33:59 |[97;42m 200 [0m| 41.045420216s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 92/4385 [14:13<7:56:02,  6.65s/矛盾][GIN] 2025/11/09 - 11:34:09 |[97;42m 200 [0m| 34.748535235s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 93/4385 [14:23<9:03:52,  7.60s/矛盾][GIN] 2025/11/09 - 11:34:21 |[97;42m 200 [0m| 35.947386599s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 94/4385 [14:35<10:40:28,  8.96s/矛盾][GIN] 2025/11/09 - 11:34:23 |[97;42m 200 [0m| 42.874912249s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 95/4385 [14:37<8:12:37,  6.89s/矛盾] [GIN] 2025/11/09 - 11:34:24 |[97;42m 200 [0m| 27.061268203s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 96/4385 [14:38<5:51:20,  4.91s/矛盾][GIN] 2025/11/09 - 11:34:34 |[97;42m 200 [0m| 25.173418536s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 97/4385 [14:48<7:54:59,  6.65s/矛盾][GIN] 2025/11/09 - 11:34:36 |[97;42m 200 [0m|  14.93679171s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 98/4385 [14:50<6:12:39,  5.22s/矛盾][GIN] 2025/11/09 - 11:34:39 |[97;42m 200 [0m| 39.750025748s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 99/4385 [14:53<5:22:30,  4.51s/矛盾][GIN] 2025/11/09 - 11:34:45 |[97;42m 200 [0m| 21.815848126s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 446 件
+query-optimizer  | 矛盾修正中:   2% 100/4385 [14:59<5:55:44,  4.98s/矛盾][GIN] 2025/11/09 - 11:34:48 |[97;42m 200 [0m| 24.617829039s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 101/4385 [15:02<5:15:29,  4.42s/矛盾][GIN] 2025/11/09 - 11:34:50 |[97;42m 200 [0m| 15.898461939s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 102/4385 [15:04<4:22:56,  3.68s/矛盾][GIN] 2025/11/09 - 11:34:58 |[97;42m 200 [0m| 19.340494473s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 103/4385 [15:12<5:59:31,  5.04s/矛盾][GIN] 2025/11/09 - 11:35:00 |[97;42m 200 [0m| 24.094223193s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 104/4385 [15:14<4:51:44,  4.09s/矛盾][GIN] 2025/11/09 - 11:35:04 |[97;42m 200 [0m|  18.84294542s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 105/4385 [15:18<4:43:15,  3.97s/矛盾][GIN] 2025/11/09 - 11:35:11 |[97;42m 200 [0m| 21.189563898s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 106/4385 [15:25<5:57:02,  5.01s/矛盾][GIN] 2025/11/09 - 11:35:15 |[97;42m 200 [0m| 16.429466501s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 107/4385 [15:29<5:23:23,  4.54s/矛盾][GIN] 2025/11/09 - 11:35:23 |[97;42m 200 [0m| 18.802495335s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 108/4385 [15:37<6:36:11,  5.56s/矛盾][GIN] 2025/11/09 - 11:35:23 |[97;42m 200 [0m| 22.671352382s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   2% 109/4385 [15:37<4:40:58,  3.94s/矛盾][GIN] 2025/11/09 - 11:35:27 |[97;42m 200 [0m| 15.733450143s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 456 件
+query-optimizer  | 矛盾修正中:   3% 110/4385 [15:41<4:46:00,  4.01s/矛盾][GIN] 2025/11/09 - 11:35:30 |[97;42m 200 [0m| 41.450939654s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 111/4385 [15:44<4:14:49,  3.58s/矛盾][GIN] 2025/11/09 - 11:35:36 |[97;42m 200 [0m|  13.60932247s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 112/4385 [15:50<5:21:25,  4.51s/矛盾][GIN] 2025/11/09 - 11:35:40 |[97;42m 200 [0m| 16.714875061s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 113/4385 [15:54<4:54:59,  4.14s/矛盾][GIN] 2025/11/09 - 11:35:44 |[97;42m 200 [0m| 29.511054079s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 114/4385 [15:58<5:06:22,  4.30s/矛盾][GIN] 2025/11/09 - 11:35:49 |[97;42m 200 [0m| 19.435428683s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 115/4385 [16:03<5:16:28,  4.45s/矛盾][GIN] 2025/11/09 - 11:35:52 |[97;42m 200 [0m| 25.088988788s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 116/4385 [16:06<4:47:31,  4.04s/矛盾][GIN] 2025/11/09 - 11:35:53 |[97;42m 200 [0m| 16.139273044s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 117/4385 [16:06<3:27:46,  2.92s/矛盾][GIN] 2025/11/09 - 11:36:02 |[97;42m 200 [0m|  17.33254687s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 118/4385 [16:16<5:40:39,  4.79s/矛盾][GIN] 2025/11/09 - 11:36:05 |[97;42m 200 [0m| 15.961675633s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 119/4385 [16:19<5:11:07,  4.38s/矛盾][GIN] 2025/11/09 - 11:36:07 |[97;42m 200 [0m| 27.539918595s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 466 件
+query-optimizer  | 矛盾修正中:   3% 120/4385 [16:21<4:22:56,  3.70s/矛盾][GIN] 2025/11/09 - 11:36:13 |[97;42m 200 [0m| 21.090696603s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 121/4385 [16:27<5:14:08,  4.42s/矛盾][GIN] 2025/11/09 - 11:36:16 |[97;42m 200 [0m| 23.150179647s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 122/4385 [16:30<4:30:17,  3.80s/矛盾][GIN] 2025/11/09 - 11:36:19 |[97;42m 200 [0m| 17.545464645s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 123/4385 [16:33<4:24:44,  3.73s/矛盾][GIN] 2025/11/09 - 11:36:27 |[97;42m 200 [0m| 19.960958774s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 124/4385 [16:41<5:54:30,  4.99s/矛盾][GIN] 2025/11/09 - 11:36:28 |[97;42m 200 [0m| 14.463672817s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 125/4385 [16:42<4:21:02,  3.68s/矛盾][GIN] 2025/11/09 - 11:36:33 |[97;42m 200 [0m| 27.656683941s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 126/4385 [16:47<4:48:30,  4.06s/矛盾][GIN] 2025/11/09 - 11:36:39 |[97;42m 200 [0m| 23.330328063s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 127/4385 [16:53<5:35:15,  4.72s/矛盾][GIN] 2025/11/09 - 11:36:41 |[97;42m 200 [0m| 21.696632038s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 128/4385 [16:55<4:35:21,  3.88s/矛盾][GIN] 2025/11/09 - 11:36:42 |[97;42m 200 [0m| 14.357501742s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 129/4385 [16:55<3:25:33,  2.90s/矛盾][GIN] 2025/11/09 - 11:37:05 |[97;42m 200 [0m| 25.515020792s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 476 件
+query-optimizer  | 矛盾修正中:   3% 130/4385 [17:18<10:33:10,  8.93s/矛盾][GIN] 2025/11/09 - 11:37:05 |[97;42m 200 [0m| 32.385277587s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:37:05 |[97;42m 200 [0m| 37.355411695s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 131/4385 [17:19<7:36:00,  6.43s/矛盾] [GIN] 2025/11/09 - 11:37:24 |[97;42m 200 [0m| 43.328653146s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 133/4385 [17:38<9:18:06,  7.88s/矛盾][GIN] 2025/11/09 - 11:37:29 |[97;42m 200 [0m| 47.673893979s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 134/4385 [17:43<8:26:34,  7.15s/矛盾][GIN] 2025/11/09 - 11:37:30 |[97;42m 200 [0m| 25.552090588s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:37:30 |[97;42m 200 [0m| 24.945064219s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 135/4385 [17:44<6:30:13,  5.51s/矛盾][GIN] 2025/11/09 - 11:37:53 |[97;42m 200 [0m| 29.214743623s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 137/4385 [18:07<9:37:21,  8.15s/矛盾][GIN] 2025/11/09 - 11:37:54 |[97;42m 200 [0m| 23.995990612s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 138/4385 [18:08<7:32:12,  6.39s/矛盾][GIN] 2025/11/09 - 11:38:03 |[97;42m 200 [0m| 58.270223837s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 139/4385 [18:17<8:24:12,  7.13s/矛盾][GIN] 2025/11/09 - 11:38:07 |[97;42m 200 [0m|  37.49784597s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 486 件
+query-optimizer  | 矛盾修正中:   3% 140/4385 [18:21<7:12:43,  6.12s/矛盾][GIN] 2025/11/09 - 11:38:22 |[97;42m 200 [0m| 51.792715619s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 141/4385 [18:36<10:07:49,  8.59s/矛盾][GIN] 2025/11/09 - 11:38:28 |[97;42m 200 [0m|  34.11785921s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 142/4385 [18:42<9:22:32,  7.95s/矛盾] [GIN] 2025/11/09 - 11:38:31 |[97;42m 200 [0m| 27.871099756s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 143/4385 [18:45<7:43:43,  6.56s/矛盾][GIN] 2025/11/09 - 11:38:32 |[97;42m 200 [0m|  38.68200341s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 144/4385 [18:46<5:46:57,  4.91s/矛盾][GIN] 2025/11/09 - 11:38:55 |[97;42m 200 [0m|  26.55064752s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 145/4385 [19:09<11:53:18, 10.09s/矛盾][GIN] 2025/11/09 - 11:38:55 |[97;42m 200 [0m| 33.314780155s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 146/4385 [19:09<8:31:51,  7.24s/矛盾] [GIN] 2025/11/09 - 11:39:06 |[97;42m 200 [0m| 59.448848328s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 147/4385 [19:20<9:49:36,  8.35s/矛盾][GIN] 2025/11/09 - 11:39:09 |[97;42m 200 [0m| 38.068064807s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 148/4385 [19:23<8:01:09,  6.81s/矛盾][GIN] 2025/11/09 - 11:39:20 |[97;42m 200 [0m|  47.61808274s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 149/4385 [19:34<9:17:07,  7.89s/矛盾][GIN] 2025/11/09 - 11:39:20 |[97;42m 200 [0m| 25.024759918s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 496 件
+query-optimizer  | [GIN] 2025/11/09 - 11:39:37 |[97;42m 200 [0m| 30.932123579s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 151/4385 [19:51<9:41:42,  8.24s/矛盾][GIN] 2025/11/09 - 11:39:44 |[97;42m 200 [0m| 34.505272883s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 152/4385 [19:58<9:15:48,  7.88s/矛盾][GIN] 2025/11/09 - 11:39:47 |[97;42m 200 [0m| 51.567192523s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   3% 153/4385 [20:01<7:44:05,  6.58s/矛盾][GIN] 2025/11/09 - 11:40:01 |[97;42m 200 [0m| 40.856424492s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 154/4385 [20:15<10:03:40,  8.56s/矛盾][GIN] 2025/11/09 - 11:40:05 |[97;42m 200 [0m| 45.127969527s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 155/4385 [20:19<8:38:59,  7.36s/矛盾] [GIN] 2025/11/09 - 11:40:13 |[97;42m 200 [0m| 35.473200228s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 156/4385 [20:26<8:44:49,  7.45s/矛盾][GIN] 2025/11/09 - 11:40:25 |[97;42m 200 [0m| 38.722385716s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 157/4385 [20:39<10:36:28,  9.03s/矛盾][GIN] 2025/11/09 - 11:40:26 |[97;42m 200 [0m| 42.506800472s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 158/4385 [20:40<7:48:12,  6.65s/矛盾] [GIN] 2025/11/09 - 11:40:30 |[97;42m 200 [0m| 29.096820281s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 159/4385 [20:44<6:39:59,  5.68s/矛盾][GIN] 2025/11/09 - 11:40:45 |[97;42m 200 [0m| 40.081950616s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 506 件
+query-optimizer  | 矛盾修正中:   4% 160/4385 [20:59<9:59:49,  8.52s/矛盾][GIN] 2025/11/09 - 11:40:49 |[97;42m 200 [0m| 23.286196802s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 161/4385 [21:03<8:20:31,  7.11s/矛盾][GIN] 2025/11/09 - 11:40:57 |[97;42m 200 [0m| 44.776431453s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 162/4385 [21:11<8:51:00,  7.54s/矛盾][GIN] 2025/11/09 - 11:40:57 |[97;42m 200 [0m| 30.976593876s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:41:04 |[97;42m 200 [0m|  34.10956706s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 164/4385 [21:18<6:31:47,  5.57s/矛盾][GIN] 2025/11/09 - 11:41:08 |[97;42m 200 [0m|  22.95382076s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 165/4385 [21:22<6:06:09,  5.21s/矛盾][GIN] 2025/11/09 - 11:41:17 |[97;42m 200 [0m| 19.234953881s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 166/4385 [21:30<7:08:59,  6.10s/矛盾][GIN] 2025/11/09 - 11:41:23 |[97;42m 200 [0m| 26.003604521s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 167/4385 [21:37<7:21:39,  6.28s/矛盾][GIN] 2025/11/09 - 11:41:28 |[97;42m 200 [0m| 39.438683043s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 168/4385 [21:42<6:53:43,  5.89s/矛盾][GIN] 2025/11/09 - 11:41:34 |[97;42m 200 [0m|  26.52778374s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 169/4385 [21:48<7:01:06,  5.99s/矛盾][GIN] 2025/11/09 - 11:41:41 |[97;42m 200 [0m| 24.707193874s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | [GIN] 2025/11/09 - 11:41:41 |[97;42m 200 [0m| 37.443024154s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | キャッシュを保存しました: 516 件
+query-optimizer  | 矛盾修正中:   4% 170/4385 [21:55<7:17:42,  6.23s/矛盾][GIN] 2025/11/09 - 11:41:52 |[97;42m 200 [0m| 24.003446477s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 172/4385 [22:06<6:53:09,  5.88s/矛盾][GIN] 2025/11/09 - 11:41:55 |[97;42m 200 [0m| 31.420979248s |       127.0.0.1 |[97;46m POST    [0m "/api/chat"
+query-optimizer  | 矛盾修正中:   4% 173/4385 [22:09<5:55:53,  5.07s/矛盾]
+[Kquery-optimizer exited with code 137

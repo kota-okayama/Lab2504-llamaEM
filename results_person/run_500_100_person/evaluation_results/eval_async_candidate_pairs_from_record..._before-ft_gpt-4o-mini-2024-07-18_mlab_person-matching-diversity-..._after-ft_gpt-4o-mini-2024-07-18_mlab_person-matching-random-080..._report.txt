@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-07 11:40:02
+
+## 評価対象
+- 書誌データ: benchmark/persons_lepizig_20241024/1k/subsets/record_500_1.yml
+- K近傍ペアリスト: results_person/run_500_100_person/llm_evaluation_pairs/candidate_pairs_from_record_500_1_k10.csv (3542 ペア)
+- 全レコード数: 501
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 837.88秒
+- ファインチューニング後モデル評価時間: 896.05秒
+- 平均処理時間（前）: 0.237秒/ペア
+- 平均処理時間（後）: 0.253秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:person-matching-diversity-0808:C1zRVYwq)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 762                | FN: 0                 
+  Actual: Negative  | FP: 7                  | TN: 2773              
+- 適合率: 0.9909, 再現率: 1.0000, F1: 0.9954
+- エラー数: 0
+
+### クラスタリング評価（前）
+- ARI: 0.9705
+- NMI: 0.9967
+- Homogeneity: 0.9935, Completeness: 1.0000, V-measure: 0.9967
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:person-matching-random-0808:C1zKP8Br)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 761                | FN: 1                 
+  Actual: Negative  | FP: 0                  | TN: 2780              
+- 適合率: 1.0000, 再現率: 0.9987, F1: 0.9993
+- エラー数: 0
+
+### クラスタリング評価（後）
+- ARI: 1.0000
+- NMI: 1.0000
+- Homogeneity: 1.0000, Completeness: 1.0000, V-measure: 1.0000
+
+## 全ペア推論評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:person-matching-diversity-0808:C1zRVYwq)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 762                | FN: 0                 
+  Actual: Negative  | FP: 46                 | TN: 124442            
+- 適合率: 0.9431, 再現率: 1.0000, F1: 0.9707
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:person-matching-random-0808:C1zKP8Br)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 762                | FN: 0                 
+  Actual: Negative  | FP: 0                  | TN: 124488            
+- 適合率: 1.0000, 再現率: 1.0000, F1: 1.0000
+
+## 改善度
+- F1スコア改善: +0.0039
+- ARI改善: +0.0295
+- 全ペアF1改善: +0.0293

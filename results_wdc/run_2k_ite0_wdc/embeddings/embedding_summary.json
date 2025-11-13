@@ -1,0 +1,16 @@
+[
+  {
+    "name": "full",
+    "fields": [
+      "brand",
+      "title",
+      "description",
+      "price",
+      "priceCurrency"
+    ],
+    "embeddings_file": "results_wdc/run_2k_wdc/embeddings/embeddings_full.npy",
+    "ids_file": "results_wdc/run_2k_wdc/embeddings/record_ids_full.pkl",
+    "record_count": 2001,
+    "dimension": 1536
+  }
+]

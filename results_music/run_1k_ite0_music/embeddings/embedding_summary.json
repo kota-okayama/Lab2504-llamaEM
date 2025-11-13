@@ -1,0 +1,16 @@
+[
+  {
+    "name": "full",
+    "fields": [
+      "title",
+      "length",
+      "artist",
+      "album",
+      "year"
+    ],
+    "embeddings_file": "results_music/run_1k_music/embeddings/embeddings_full.npy",
+    "ids_file": "results_music/run_1k_music/embeddings/record_ids_full.pkl",
+    "record_count": 1002,
+    "dimension": 1536
+  }
+]

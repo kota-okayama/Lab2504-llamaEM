@@ -1,0 +1,65 @@
+# 推移律検証評価レポート
+日付: 2025-10-26 15:45:35
+
+## 評価対象
+- データ: benchmark/bib_kyoto_20241024/1k/record.yml
+- 候補リスト: results_bibkyoto/run_1k_ite0_kyoto/graphs/knn_graph_full_k10.json (1001 アンカー)
+- 全レコード数: 1001
+- モデル: llama3.1:8b
+- Ollama URL: http://localhost:11434
+
+## 処理時間
+- 評価時間: 2355.11秒
+- 平均処理時間: 2.353秒/アンカー
+
+## 一次選択（推移律検証前）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 999          | FN: 1           
+  GT: No      | FP: 0            | TN: 1           
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 0.9990
+- F1 Score: 0.9995
+
+### クラスタリング評価
+- ARI: 0.0163
+- NMI: 0.6456
+- Homogeneity: 0.4766
+- Completeness: 1.0000
+- V-measure: 0.6456
+
+## 最終選択（推移律検証後）
+### 混合行列
+    予測      |  Predicted: Yes | Predicted: No
+  ------------|-----------------|-----------------
+  GT: Yes     | TP: 340          | FN: 660         
+  GT: No      | FP: 0            | TN: 1           
+
+### 評価指標
+- Precision: 1.0000
+- Recall: 0.3400
+- F1 Score: 0.5075
+
+### クラスタリング評価
+- ARI: 0.4261
+- NMI: 0.9230
+- Homogeneity: 0.9902
+- Completeness: 0.8644
+- V-measure: 0.9230
+
+## 推移律違反の統計
+- 違反検出数: 997アンカー (99.6%)
+- 除外レコード数: 3119
+- 違反あたり平均除外数: 3.13
+
+## 改善度（一次選択 → 最終選択）
+- Precision改善: +0.0000
+- Recall改善: -0.6590
+- F1 Score改善: -0.4920
+- ARI改善: +0.4099
+
+## エラー統計
+- エラー数: 0件

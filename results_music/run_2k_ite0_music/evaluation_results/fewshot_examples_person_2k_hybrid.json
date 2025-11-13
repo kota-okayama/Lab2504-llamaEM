@@ -1,0 +1,37 @@
+{
+  "system_prompt": "あなたは2つの楽曲情報が同一の楽曲を指すかを判断する専門家です。\\n\\nまず、2つの楽曲情報が同一の楽曲と思われる場合は「はい」、そうでない場合は「いいえ」で明確に回答してください。\\n次に、その判断の確信度を示す類似度スコアを0.0（全く異なる）から1.0（完全に同一）の範囲で提示してください。\\nあなたの判断は次のルールに厳密に従う必要があります：\\n - 類似度スコアが0.5以上の場合、回答は必ず「はい」にしてください。\\n - 類似度スコアが0.5未満の場合、回答は必ず「いいえ」にしてください。\\n\\nさらに、あなたの判断は論理的に一貫している必要があります。\\n例えば、AとBが同じで、BとCが同じなら、AとCも同じでなければなりません。\\n以下に示すのは、過去のあなたの判断における推移律の矛盾の例です。このような矛盾した判断は避けてください。\\n\\n【悪い判断の例 1】\\n記録A: タイトル: Eine kleine Nachtmusik, K. 525: III. Minuetto. Allegretto & Trio, 長さ: 44200, アーティスト: Wolfgang Amadeus Mozart, アルバム: The Norton Recordings, Ninth Edition, Shorter Verbsion\\n記録B: タイトル: Wolfgang Amadeus Mozart - Mass No. 4 for Soloists, Chorus & Orchestra in C minor, K. 47a/139 \"Missa solemnis\", \"Waisenhausmesse\": III. \"Kyrie eleison\", 長さ: 136, アルバム: Complete Works, Volume 7: Sacred Works, 年: 05\\n記録C: タイトル: Movement for 2 Violins, 2 Violas, and Cello in B-flat major, K. 514a / Anh 80 Fr 1787j (122 measure fragment): (no tempo indication) (The Unfinished Mozart: 28 Unfinished Works), 長さ: 00:00, アーティスト: Wolfgang Amadeus Mozart, アルバム: The Unfinished Mozart: 28 Unfinished Works\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → いいえ (スコア: 0.20)\\n- ペア(B, C) → はい (スコア: 1.00)\\n- しかし、ペア(A, C) → はい (スコア: 1.00)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。\\n\\n【悪い判断の例 2】\\n記録A: タイトル: Symphonie Nr. 41 C-Dur, KV 551 \"Jupiter\": IV.. Molto allegro, 長さ: 6m 44sec, アーティスト: Wolfgang Amadeus Mozart, アルバム: Wiener Philharmoniker Live (2006), 年: null\\n記録B: タイトル: Wolfgang Amadeus Mozart - Movement for 2 Violins, 2 Violas, and Cello in B-flat major, K. 514az / Anh 80 Fr 1787j (122 measure fragment): (no tempo indication), 長さ: null, アルバム: The\\n記録C: タイトル: Movement for 2 Violins, 2 Violas, and Cello in B-flat major, K. 514a / Anh 80 Fr 1787j (122 measure fragment): (no tempo indication) (The Unfinished Mozart: 28 Unfinished Works), 長さ: 00:00, アーティスト: Wolfgang Amadeus Mozart, アルバム: The Unfinished Mozart: 28 Unfinished Works\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → いいえ (スコア: 0.20)\\n- ペア(B, C) → はい (スコア: 0.90)\\n- しかし、ペア(A, C) → はい (スコア: 1.00)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。\\n\\n【悪い判断の例 3】\\n記録A: タイトル: Wolfgang Amadeus Mozart - Mass No. 4 for Soloists, Chorus & Orchestra in C minor, K. 47a/139 \"Missa solemnis\", \"Waisenhausmesse\": III. \"Kyrie eleison\", 長さ: 136, アルバム: Complete Works, Volume 7: Sacred Works, 年: 05\\n記録B: タイトル: Wolfgang Amadeus Mozart - Movement for 2 Violins, 2 Violas, and Cello in B-flat major, K. 514az / Anh 80 Fr 1787j (122 measure fragment): (no tempo indication), 長さ: null, アルバム: The\\n記録C: タイトル: Movement for 2 Violins, 2 Violas, and Cello in B-flat major, K. 514a / Anh 80 Fr 1787j (122 measure fragment): (no tempo indication) (The Unfinished Mozart: 28 Unfinished Works), 長さ: 00:00, アーティスト: Wolfgang Amadeus Mozart, アルバム: The Unfinished Mozart: 28 Unfinished Works\\nあなたの以前の判断は以下の通りでした。\\n- ペア(A, B) → いいえ (スコア: 0.20)\\n- ペア(B, C) → はい (スコア: 0.90)\\n- しかし、ペア(A, C) → はい (スコア: 1.00)\\nこれは推移律 (A=B, B=C ならば A=C) に矛盾しています。",
+  "fewshot_examples": [
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Damrbeaker\\n長さ: 59000\\nアーティスト: Dominic Glynn\\nアルバム: Night at the Movies\\n\\n楽曲情報2:\\nタイトル: unk.\\n長さ: 1m 0sec\\nアーティスト: Dominicc Glynn\\nアルバム: Comic Strip Adventures (unknown)\\n年: null\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Damrbeaker\\n長さ: 59000\\nアーティスト: Dominic Glynn\\nアルバム: Night at the Movies\\n\\n楽曲情報2:\\nタイトル: Amazon Adventure\\n長さ: 60000\\nアーティスト: Dominic Glynn\\nアルバム: Comic Strip Adventures\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "いいえ\\n類似度スコア: 0.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Lump200 - Lou V Cats\\n長さ: 208\\nアルバム: Unsigned\\n\\n楽曲情報2:\\nタイトル: Lou V Cats (Unsigned)\\n長さ: 03:28\\nアーティスト: Lump00\\nアルバム: Unsigned\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    },
+    {
+      "role": "user",
+      "content": "以下の2つの楽曲情報が、実質的に同一の楽曲を指しているかどうかを判断してください。\\n\\n楽曲情報1:\\nタイトル: Baby Baby Baby Baby Baby (Hot Music)\\n長さ: 03:46\\nアーティスト: Julia Hart\\nアルバム: Hot Music\\n年: 2007\\n\\n楽曲情報2:\\nタイトル: Baby Baby Baby Baby Baby - Hot Music\\n長さ: 3.778\\nアーティスト: J. Hart\\n年: '07\\n\\nこれらは同一の楽曲ですか？\\n回答:"
+    },
+    {
+      "role": "assistant",
+      "content": "はい\\n類似度スコア: 1.0"
+    }
+  ]
+}

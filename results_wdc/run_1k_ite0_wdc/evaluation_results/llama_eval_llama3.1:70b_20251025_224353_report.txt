@@ -1,0 +1,26 @@
+# Llama製品マッチング評価レポート
+日付: 2025-10-25 22:43:53
+
+## 評価対象
+- 製品データ: benchmark/product_wdc/wdc_valid/small_clusters/1k/test_subset_1.yml
+- 候補ペアリスト: results_wdc/run_1k_ite0_wdc/llm_evaluation_pairs/candidate_pairs_from_test_subset_1_k10.csv (6145 ペア)
+- 使用モデル: llama3.1:70b
+- Ollama URL: http://localhost:11434
+
+## 処理時間
+- 評価時間: 22894.40秒
+- 平均処理時間: 3.726秒/ペア
+
+## ペアワイズ評価結果
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 420                | FN: 60                
+  Actual: Negative  | FP: 325                | TN: 5340              
+- 適合率: 0.5638
+- 再現率: 0.8750
+- F1スコア: 0.6857
+- エラー数: 0
+
+## エラー詳細
+エラーは発生しませんでした。

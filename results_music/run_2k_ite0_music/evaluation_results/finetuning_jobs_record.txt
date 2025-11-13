@@ -1,0 +1,8 @@
+Fine-tuning Jobs Record (2025-09-12 12:59:43)
+
+Inconsistency_Cumulative_Ite0 Strategy:
+  - Job ID: ftjob-wapyT0JCbVCccatQ04Jg9pNa
+  - Training File: file-Ax4N63rBK9ofSbEwVaz7dB
+  - Suffix: music-product-inconsistency_cumulative_ite0-300
+  - Model ID: ft:gpt-4o-mini-2024-07-18:mlab:music-product-inconsistency-cumulative-ite0-300:CEpXWC5U
+

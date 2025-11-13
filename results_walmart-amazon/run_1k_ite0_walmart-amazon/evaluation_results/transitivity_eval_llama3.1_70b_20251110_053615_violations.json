@@ -1,0 +1,7888 @@
+[
+  {
+    "anchor_id": "6e8bc5ca-3ebe-4313-ae37-19bb67788341",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        "description": "All pairs of records do not match each other"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2711d274-f1a6-4a87-8acb-2baacb69cf64",
+    "violations": [
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "No clear connection between lexerd and iluv records"
+      },
+      {
+        "records": [
+          4,
+          9
+        ],
+        "description": "No clear connection between lexerd and iluv records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "2e3efdd5-7f41-4607-888a-547017a522e0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 do not match, but both are selected. Record 4 matches record 2, but not record 1."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d108e54e-5252-47ec-815e-7791c377b947",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          10
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation among all three records."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "599edd7b-4470-4002-b2f6-9d58abc74719",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "description": "Records 1 and 3-6 do not match each other despite matching the anchor record"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b680363f-32b8-4932-9a48-408e0865732e",
+    "violations": [
+      {
+        "records": [
+          6,
+          8
+        ],
+        "description": "Records 6 and 8 do not match each other despite both matching the anchor record"
+      },
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "Record 3 matches record 6 but does not match record 8"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8a1e2283-ff2d-432d-bc0c-64dd9adb48cb",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          9
+        ],
+        "description": "Records 2 and 5 do not match each other, violating transitivity with record 9"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f6860f4d-18eb-4540-bdf8-85ede7814866",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different brands and product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "28189145-ce88-4d4d-ae9c-2c1cfbc9caa2",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          5
+        ],
+        "description": "Records 2 and 3 do not match despite both matching the anchor record. Record 5 matches both 2 and 3 but they don't match each other."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "924a92ed-2eb8-45b3-8e16-f0ad0da8353c",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Transitivity violation due to different product types."
+      },
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Transitivity violation due to different product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "211b363a-26c1-4772-8c98-20a4adedf1f2",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 have different model numbers and titles, violating transitivity"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ed2545f1-a0ee-446c-94f1-5c35779b7bdf",
+    "violations": [
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "[3] and [9] violate transitivity because they both match the anchor record but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cfba614b-6322-45c4-a2fa-31c61dcafea6",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          9
+        ],
+        "description": "All three records do not match each other due to different model numbers and product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "510684cb-4bbf-4b3b-8e8b-1a99be936559",
+    "violations": [
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Records 2 and 5 do not match each other due to different brands and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9029a9a0-b9e9-4a17-b6a5-280117b10b48",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        "description": "All pairs do not match closely, indicating a transitivity violation"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "470975a8-496b-4a78-ada9-609a9326df72",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          10
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation among all three records."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d51da528-188e-4082-9c97-8c4a0fb35554",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "08e88ce2-335f-4053-adf8-3b231e34ef96",
+    "violations": [
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "These records violate transitivity because they match the anchor but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6260dfe8-edb1-4ce4-ae51-d8e71d27c221",
+    "violations": [
+      {
+        "records": [
+          6,
+          7,
+          8,
+          10
+        ],
+        "description": "All pairs of records have different product types, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3f747284-f68e-4d24-89f3-5ca9598d0a7c",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to model number mismatch"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "93ab0f15-1630-4dfa-9c9e-882f0c14ccfd",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          9
+        ],
+        "description": "All selected records have different model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5f90d0af-ccf5-414e-be07-4ba88802b8c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "These records violate transitivity because they both match the anchor record but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "67c20a9b-a44a-4325-8d2f-55f94be1000e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All three records have different model numbers and/or prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7d02cb71-45c7-4da7-ae81-b880d85368e0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model number mismatch indicates different products, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "91e91748-e605-4c30-9826-00e9d0e17524",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 has a similar brand to the anchor, but record 2 does not match record 1."
+      },
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Record 2 was selected due to shared keywords, but it doesn't match record 7."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "ace2cdf1-e4aa-4ef0-bb9d-fcac0c2d52f7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "description": "All pairs of records do not match each other, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5b5fdd27-d0c3-48e9-b7df-93a51981175e",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Brand mismatch"
+      },
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "Brand mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "009cbadc-0ad9-4475-87e0-c1f292e1e5e1",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          9
+        ],
+        "description": "All three records do not match each other due to differences in brand, model number, or product type."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5b9adba2-1d9c-4fd6-bd0a-11fe5417ccd5",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different model numbers and non-matching titles"
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different model numbers and non-matching titles"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3ac2c7e1-3456-488d-a32c-18379110b7b1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6,
+          8
+        ],
+        "description": "All pairs do not match each other in modelno and/or price"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9ad4a112-9ef1-4737-96ec-839dc0ad74dd",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "description": "All pairs of records have different modelno or price, violating transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b4a86ffd-048a-49ef-bec4-f659f8d3dd55",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All three records match the anchor in brand but have different modelnos and/or product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cbbc4ad4-9ba2-411a-98d8-f8f5e58d5371",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          9
+        ],
+        "description": "Records 2 and 6 do not match each other, but both are matched to the anchor record. Record 9 matches record 2, but not record 6."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ecb90b88-0ed2-4b50-b479-1b9662fb43a8",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          5,
+          8
+        ],
+        "description": "All pairs of selected records do not match each other due to different model numbers and titles"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a0ef6a7c-62a1-458d-bdd4-326a387ed747",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "They do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "158a8644-2486-4336-b8ad-5610e4c7d45a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers are significantly different, violating transitivity"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0285974b-0264-4649-b195-f017dfa4afd7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          9
+        ],
+        "description": "All records except 8 and 9 have different modelnos or product types, violating transitivity with the anchor record"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f8c965d6-465e-4406-914a-7ba301be1422",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        "description": "All records have different model numbers or product types except for record 1 and 6 which are similar but not identical products"
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "d9ea96c6-097c-4d0a-86fc-4c3170158351",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "The initial selection of records 2 and 10 violates transitivity since they do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "69415721-0926-441f-8f87-312c06dafcfd",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Brand and model number mismatch"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Brand and model number mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a2abc86e-86a4-41c1-80d3-0d52809db067",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Model numbers do not match."
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Model numbers do not match."
+      },
+      {
+        "records": [
+          4,
+          8
+        ],
+        "description": "Model numbers do not match."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "01186eb6-7246-4282-81ad-ff3f97019f80",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different brands and model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1821da94-086b-4b4c-9819-a94fd19073c3",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          8
+        ],
+        "description": "All three records match the anchor record, but not each other due to different product categories."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8d46cd8f-31be-4b8e-a219-428fa085b3ec",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          8
+        ],
+        "description": "All three records cannot match each other due to different model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "15af8415-3bb6-46fa-b595-754af2f55fd8",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          6
+        ],
+        "description": "All pairs do not match each other due to different brands, model numbers, or unrelated titles."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "541a36f1-b0b8-4ec1-8f87-7e372fad37e1",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        "description": "All selected records have different products and model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4af1e681-16bd-423c-a019-eebaa0bd30e9",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 do not match, records 1 and 3 do not match, but all three were initially selected"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Records 2 and 4 do not match, despite both being initially selected"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2f7311c6-04b5-4a28-aea0-cce856686a23",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          6
+        ],
+        "description": "All pairs violate transitivity due to significant differences in product type or model number"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "743362a0-2bdb-4b71-95b2-119f7b88b67e",
+    "violations": [
+      {
+        "records": [
+          6,
+          8,
+          10
+        ],
+        "description": "All three records are from the same brand but represent different products, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "66b0251d-0a28-45d2-8169-221e327766cf",
+    "violations": [
+      {
+        "records": [
+          6,
+          2
+        ],
+        "description": "Different model numbers and prices indicate they are not the same product."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "111c6e12-60da-499f-83ae-3c6b95bbe691",
+    "violations": [
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "No transitive match due to different brands and product types."
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different brands and product types, no transitivity expected."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b14c91d7-60dc-4a4f-a888-1e55b43314c9",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          7
+        ],
+        "description": "All three records have different product types, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3d621a55-8dae-4c04-8955-a4467370eb82",
+    "violations": [
+      {
+        "records": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "description": "All pairs of records have different model numbers or product types, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f0a0689a-eb58-49c7-a919-acf7f84dfe93",
+    "violations": [
+      {
+        "records": [
+          2,
+          9,
+          10
+        ],
+        "description": "Records 2 and 9 do not match despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e9a8d02d-8cb6-47d6-8bba-034874fd1566",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          6
+        ],
+        "description": "Records 4, 5, and 6 do not match each other due to different brands and product categories"
+      },
+      {
+        "records": [
+          4,
+          9,
+          5
+        ],
+        "description": "Record 4 matches record 9 but does not match record 5"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "47de18f8-2d43-46a2-810f-03dcd895352b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different product types despite brand match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2592e165-d703-4b1b-b303-c7f6680a311e",
+    "violations": [
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "These records violate transitivity because although both were initially selected as matching the anchor record, they do not match each other due to differences in model numbers and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d9c809ac-4a2e-4e5c-9a56-f9792a603920",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          5
+        ],
+        "description": "Records 1 and 3 have different product types, but both match the anchor. Record 5 has a different product type than records 1 and 3."
+      },
+      {
+        "records": [
+          4,
+          7,
+          10
+        ],
+        "description": "Records 4 and 7 have different product types, but both match the anchor. Record 10 has a different product type than records 4 and 7."
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "aa5b438b-6d8e-482e-b8a3-00eea1039857",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          8
+        ],
+        "description": "Records 2 and 3 do not match due to different brands and prices, but record 3 matches with record 8 due to same brand and similar prices."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "39701de7-909d-4a12-a536-9e6555c1f52f",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          7
+        ],
+        "description": "Different prices and titles among these records"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "f34dd629-ebcf-41a1-8f79-57854f1c77b3",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different model numbers and product descriptions"
+      },
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Different model numbers and product descriptions"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d16a6b1e-e5bf-4bd3-86f1-6aa3caca2743",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "All three records have different model numbers and product types, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2799037c-b3fd-4e15-94d7-2f2df60f87d1",
+    "violations": [
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Brand matches but different product types"
+      },
+      {
+        "records": [
+          4,
+          5
+        ],
+        "description": "Brand matches but different product types"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "13081fc5-a18b-4bc8-8d00-523e345299b1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          7
+        ],
+        "description": "All three records have different model numbers and/or prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6eba29c6-bd5e-48cd-943f-fe13ab25f98b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 violate transitivity because they both match the anchor record but have different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1471ee1c-c0a4-4a6f-ba14-40d816037359",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Although both match the anchor record, they do not match each other due to different model numbers and prices"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d86f0f49-ab3b-4c23-87ee-e28659517cf4",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Records 1 and 5 do not match each other despite both being selected in the primary selection stage."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c15b7161-0121-4aa6-951a-4855c3ce3bdb",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "All three records match the anchor record but not each other due to different model numbers and titles"
+      },
+      {
+        "records": [
+          1,
+          3,
+          8
+        ],
+        "description": "All three records match the anchor record but not each other due to different model numbers and titles"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "384f68eb-dde5-4f6a-beae-d9953a62fa90",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different brands and distinct model numbers violate transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f1d4107b-3bdd-43f1-b76c-877c20e18ef8",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "They both match the anchor record but not each other due to brand and model differences."
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Similar reason as above; they are considered matches to the anchor but not to each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3546e9af-5f5f-411a-8e5a-0b3eabd2b022",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "No clear connection between the two records"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a7832e46-58b5-4eae-bde5-74309ae99a2a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 2 does not match the anchor record's price and has a different title"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3c7bba90-cec4-4227-8805-38dc87936565",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 do not match, but both match the anchor record. Similarly, records 1 and 3 do not match, but both match the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1d5b6cf2-ed10-4770-9790-975a7ec58101",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Both records match the anchor but not each other due to different model numbers and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "17ac79d6-7c21-478c-afd3-cd06e18a2245",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different model numbers and prices indicate they are not the same product."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d081a4de-30d8-473a-8690-135136464b72",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "These records violate transitivity because they both match the anchor record but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6efc3c36-01aa-4e72-9bbd-f7fb9b73c5a8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          7
+        ],
+        "description": "All pairs violate transitivity due to different product types or brands"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9e0f1f14-4cbb-429b-9f0a-d26e6d8cc3d0",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          6,
+          9
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          9,
+          10
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "3aa9ff50-f929-402e-b66c-80e5eb7993e8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "description": "All these records have different product descriptions and do not match each other"
+      },
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "Although they match each other, they don't match any of the other selected records"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f8d00952-03f3-4716-b25c-ec4a28ab0957",
+    "violations": [
+      {
+        "records": [
+          3,
+          8,
+          9
+        ],
+        "description": "Although 3 and 8 match, and 8 and 9 match, 3 and 9 don't match due to different brands and models"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5956ed26-1a12-4ff5-96b5-54291a1c95d1",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different model numbers despite similar brand"
+      },
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Different model numbers despite similar brand"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a3522676-1956-4925-9b9b-7d02628acd66",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          5,
+          10
+        ],
+        "description": "Multiple records have different prices and/or model numbers"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "931aacdc-9a74-4c42-a45c-91b76d73570e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "A≈Anchor (1), B≈Anchor (2), but A≉B; also C≈Anchor (3) and C≈B"
+      },
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "A≈Anchor (1), B≈Anchor (4), but A≉B; also C≈Anchor (5) and C≉B"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "17496b6e-b37a-4c53-a63d-3bc289c97d39",
+    "violations": [
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          5,
+          8
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "467ff63a-4349-4ec6-bc78-cdd383381397",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Candidate 1 matches candidate 2 but not candidate 3, violating transitivity."
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Candidate 1 does not match candidate 7 despite both matching the anchor record, violating transitivity."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "29ac090d-063b-4d2f-8e5d-edf6a3af06f2",
+    "violations": [
+      {
+        "records": [
+          3,
+          6
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          6,
+          8
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "3f7ce02b-014b-4ac5-b79c-5cbc0ca64229",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          8
+        ],
+        "description": "Records 2 and 4 do not match each other, violating transitivity with record 8 which matches record 4 but not record 2."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5185864a-addb-4b48-98c1-3b7b1dc07823",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "description": "All records except for record 1 have different products but the same brand. Record 1 has a different brand but similar product name."
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c6590d36-0558-4c6a-b923-892659b7fe5b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Brand mismatch between the two records"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f77a7093-94c1-4579-b926-4e3eefc744eb",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          5
+        ],
+        "description": "Transitivity violation: 3 and 4 match, 4 and 5 match, but 3 and 5 do not match"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c23fe58a-1a38-4fc4-a47b-d9491d00ba9a",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          9
+        ],
+        "description": "Transitivity is violated because record 1 matches the anchor but not records 3 and 9, which match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a9a7b716-04d2-4e12-843e-57d22fda22f4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different model numbers and significant price differences"
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Transitivity violation due to different model numbers and product descriptions"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "311781e7-4f70-426d-a67b-ee123abbff70",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Modelno mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "ae324907-53d6-4d85-82be-6e56f9954cee",
+    "violations": [
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "Different model numbers and prices"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "15204558-bede-4dd7-963a-486d0562753e",
+    "violations": [
+      {
+        "records": [
+          2,
+          1
+        ],
+        "description": "Record 2 has a different model number than Record 1, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3189b5a3-d23c-45cf-b377-605249449b51",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5,
+          10
+        ],
+        "description": "All pairs have different model numbers and prices, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a584a760-2d5d-4e70-bd0e-2b3404068704",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          6
+        ],
+        "description": "All pairs do not match each other despite matching the anchor record due to different model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6cbdb8b5-6762-4548-81ef-29d3918540af",
+    "violations": [
+      {
+        "records": [
+          8,
+          10
+        ],
+        "description": "No transitive match between the two records as they do not share any common attributes with each other or the anchor record beyond brand for one of them."
+      },
+      {
+        "records": [
+          6,
+          9
+        ],
+        "description": "Although both have a price attribute, it does not match and no other attributes are shared."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "55656ef5-9d62-4491-8665-9aecdf53e63b",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different model numbers and prices violate transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "3777087a-d15e-4602-aead-a156170fa541",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "26209f7a-c3d0-4e25-a92d-a0f68cb7fd1e",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Records 1 and 10 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0966b659-5530-4b53-b68f-2d2c0e52d9f8",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 matches anchor but record 3 does not; however, both were selected in primary selection"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Record 2 matches anchor but record 3 does not; however, both were selected in primary selection"
+      }
+    ],
+    "primary_count": 9,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6333b6df-8a9c-4d41-a0e9-70f2ef55df49",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d61d3e3d-caa6-46d0-81c2-b98b87a04f97",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          10
+        ],
+        "description": "Records 1 and 6 do not match due to different model numbers, but both are matched with the anchor record. Similarly, records 1 and 10 do not match due to different model numbers and prices."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b381ac6c-3584-4af6-8611-249bf869f001",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "No clear connection between the two records despite both being similar to the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b0f34e98-4efb-4f1b-b2ea-46b31d1fd532",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All pairs of records have significant differences in model number or price, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "111b7260-83fd-406b-9380-6f589f9c30ce",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9475af15-cde0-4a3e-b8f6-1556adb24121",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "description": "All pairs of records have different titles, prices, or product types, violating transitivity"
+      },
+      {
+        "records": [
+          10
+        ],
+        "description": "Record 10 has a different brand and product category than the other selected records"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4ed14c47-f044-49bf-b029-1c19ebfa774f",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Transitivity violation due to different products with different model numbers"
+      },
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Transitivity violation due to different products with different model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a30af848-291c-4c9a-bb85-94177fb797ca",
+    "violations": [
+      {
+        "records": [
+          1,
+          8,
+          10
+        ],
+        "description": "A≈Anchor and B≈Anchor but A≉B due to different products"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "46326d4f-edf1-49cf-9860-4723a920fb15",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          7,
+          8
+        ],
+        "description": "All pairs of records do not match each other, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "904eb68b-cad8-422d-86b7-5d6292c24528",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          7
+        ],
+        "description": "Records 1 and 4 do not match, records 1 and 7 do not match, but records 4 and 7 match. This is a transitivity violation because if A≈Anchor and B≈Anchor then A should ≈B"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "66261e0a-58f5-4f65-b36e-0bb7f33a74d3",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          9
+        ],
+        "description": "Records 1 and 5 do not match each other, but both were selected as matching the anchor record. Similarly, records 1 and 9 do not match each other."
+      },
+      {
+        "records": [
+          5,
+          7,
+          9
+        ],
+        "description": "Records 5 and 7 do not match each other, but both were selected as matching the anchor record. Similarly, records 5 and 9 do not match each other."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7c438335-1115-4ae4-9293-71c6fcabfb7b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "These records have different Modelnos and are unlikely to be the same product."
+      },
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "These records have different Modelnos and Prices, indicating they are not the same product."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e9465e2c-e87d-4233-8ce7-27b28311dd71",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity is violated because record 1 matches with record 3 but not with record 2, and record 2 does not match with record 3"
+      },
+      {
+        "records": [
+          1,
+          4,
+          6
+        ],
+        "description": "Transitivity is violated because record 1 does not match with records 4 and 6"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dc9f157e-450f-44e1-adc7-b0237dc29cfb",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          10
+        ],
+        "description": "All records have different product categories except for records 5 and 8 which are accessories for cameras, and records 6 and 10 which are the same product"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "ae1aa88a-760a-43a5-9488-7daba6b0cf80",
+    "violations": [
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "Model type mismatch."
+      },
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "Model type mismatch."
+      },
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "Model type mismatch."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "22895dba-05d3-4ec4-b425-dede7dcf020e",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          10
+        ],
+        "description": "All pairs do not match each other due to different brands or model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9cdfb70f-f6ac-4585-8619-e324be88a4bc",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different product categories"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Transitivity violation due to different product categories"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "b6e21e5c-739a-494d-8e6c-e9325453a8c2",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 have the same brand but different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ae0c90bf-ba12-4798-bd9b-2d564f8c543b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Brand mismatch"
+      },
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Brand mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "2588dbf8-4966-43bb-a944-63a78c95dca1",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "Records 1 and 4/5 have different product types but are matched to the anchor record"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Record 1 and 6 have different product types but are matched to the anchor record"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1d7f8f59-16e1-46df-94c5-7373fb0e1b43",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          10
+        ],
+        "description": "Records 2, 6, and 10 do not match each other due to different brands and model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3a48c91f-b66d-405e-8dd5-5bf98e4c18f1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "description": "All pairs of selected records do not match each other due to different model numbers and product types"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3b55bc75-a4fd-4193-9f1a-ba6ebfff4f72",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Transitivity violation due to different product categories"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Transitivity violation due to different product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c05f4090-a849-4318-a619-50ab226f9f3f",
+    "violations": [
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "Different brands and model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6d5c6f85-5c23-4905-be34-8db29ffb391b",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Anchor record matches both, but they don't match each other due to different product types"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6f576d91-3f86-4a6a-989e-a5f23f98b3b8",
+    "violations": [
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "Prices are significantly different and titles do not match, violating transitivity with the anchor record."
+      },
+      {
+        "records": [
+          4,
+          8
+        ],
+        "description": "Titles do not match closely, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "07c3f161-aedc-4c50-8d20-0e5171ce8b78",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          8
+        ],
+        "description": "All three records match the anchor record but not each other due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b36cd5d1-615b-4e2a-997b-76920ce63866",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Transitivity violation due to brand and price mismatch"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c87d0322-ccdc-46e6-ab65-3b1190d26eb8",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "73614304-6e66-4bcf-8fb5-f3fe78e1c9b6",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Model numbers are different despite having the same brand"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "585491ea-6d2f-4174-858f-b45abdfcc92f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "description": "All selected records have different brands or no matching keywords with each other."
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "56de1398-87e3-483c-995a-fbbcfedc76b7",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          10
+        ],
+        "description": "All three records have different brands, model numbers, or prices, indicating that none of them match each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e1dcc6b1-35e5-44e3-9453-2dc440c6c116",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "58adad49-81cd-4875-ae8d-c2d45bd2e65c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "description": "All records have different model numbers or brands"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "45fff627-0502-4939-a455-a3d9a523df89",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          10
+        ],
+        "description": "Records 2 and 5 have different model numbers and prices, violating transitivity with record 10"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e2273f6a-ec85-49ab-bb0c-5df8a00b9c01",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 4 do not match despite both matching the anchor record"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Record 6 does not match any other selected records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "717f3534-bdfa-42c3-af72-c5bf5294a221",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different model numbers"
+      },
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "Different brands and model numbers"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7ecdb244-d0e6-407b-99f2-9e8b1224e053",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          10
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f492763c-6373-48d8-a372-986ec303b014",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "They have different brands"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a8369563-8c2c-4b9a-a7e9-8a0078d5ec49",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ab0c8e30-7baa-4bfb-83eb-3309db93c4e8",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          8
+        ],
+        "description": "Records 4 and 5 do not match each other, but both were selected in the primary selection. Record 8 matches record 5, but not record 4."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7260a8aa-37c8-43d4-b677-8a1dd68226e3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 (and also 1 and 3) do not match each other, but both are matched to the anchor record; however, records 2 and 3 match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "65c829de-95f2-4eeb-9b4a-6f614ab92ab2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records have different model numbers, prices, and product descriptions, violating transitivity"
+      },
+      {
+        "records": [
+          4,
+          5,
+          6
+        ],
+        "description": "All three records have different product categories, violating transitivity"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe75da60-9e4e-4237-889f-65c261bdc5b4",
+    "violations": [
+      {
+        "records": [
+          8,
+          9
+        ],
+        "description": "Records 8 and 9 have Dell as the brand but their titles do not match"
+      },
+      {
+        "records": [
+          9,
+          10
+        ],
+        "description": "Record 9's title does not seem to match record 10 or the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ae7312e6-78b9-4365-8711-9ae66bf1213a",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "All pairs do not match each other due to different brands and model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d3334a0c-1543-406f-9dc5-af39bd943445",
+    "violations": [
+      {
+        "records": [
+          7,
+          10
+        ],
+        "description": "Records 7 and 10 were selected in the primary stage but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fb49cf79-b666-470f-8814-86aa1519dec9",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Although both records have the same brand, they are different products with different model numbers, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8b40efd9-509c-4210-abe3-f9b9f8b3eb35",
+    "violations": [
+      {
+        "records": [
+          4,
+          5
+        ],
+        "description": "Different model numbers and prices indicate they might not be the same product"
+      },
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Different model numbers and prices indicate they might not be the same product"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ee3cf1c4-89cb-4f1e-b45c-e8140aad982e",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different products with no clear connection"
+      },
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Different product types with no clear connection"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0a8ff185-4e9a-4dd2-ba70-9aabe9b8f5b7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Significant differences in title and price"
+      }
+    ],
+    "primary_count": 8,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "67b88e5d-8c27-4726-a392-01d47d7ea218",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "The primary selection records do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bc6a7916-5c96-4d80-8927-77f163018c65",
+    "violations": [
+      {
+        "records": [
+          2,
+          8,
+          10
+        ],
+        "description": "Transitivity is violated because record 2 matches the anchor but not records 8 or 10, which match each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "73ba95b4-7aba-42ef-8be2-4ea9fd859c38",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          8
+        ],
+        "description": "All pairs of selected records do not match each other due to different brands and unrelated products."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "757154e9-b908-4c9b-934e-866be578357c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "description": "Different product types and/or model numbers"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2dbf061d-c443-4d26-9d53-611b30e756a4",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "They don't match each other due to different brands"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bf26adc9-d29e-4efa-92c4-9dcec10082e3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "Records 1 and 2 match each other, but not with record 6."
+      },
+      {
+        "records": [
+          1,
+          2,
+          10
+        ],
+        "description": "Records 1 and 2 match each other, but not with record 10."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6f0896a9-9b56-4d30-b9d6-0c7b7ed46f56",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "description": "All these records have different model numbers and prices, violating transitivity with the anchor record"
+      },
+      {
+        "records": [
+          9
+        ],
+        "description": "Although it has a matching brand, its price and model number do not match the anchor record"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b2e2c47d-01ed-4282-b588-b1ac7ec1917f",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "description": "All selected records have different model numbers and/or prices, violating transitivity"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "486bc40c-2d07-4680-b180-cf245e1b4c6a",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Records 1 and 9 do not match each other despite both being selected in the primary selection. This is a transitivity violation because they were both matched to the anchor record but not to each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d373e992-b7df-4b47-9e7f-6b430c6cdcf6",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          8
+        ],
+        "description": "All three records do not match each other due to different model numbers and prices."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c78bb3ca-5eb9-4a52-9334-af9b23d4d9b4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          7,
+          8
+        ],
+        "description": "All pairs have different model numbers and/or prices, except for records 7 and 8 which are both Casio Exilim cameras."
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "aee376d2-cfe5-46d8-a513-01b11cb75417",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 violate transitivity because they both match the anchor record but do not match each other due to different brands and unclear connections in their titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dd68e5b2-eabf-4fca-b485-f79475ae67cc",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6
+        ],
+        "description": "All three records do not match each other due to different brands or model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "66dadafc-065e-4b56-9971-35bca7aa3d27",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          7
+        ],
+        "description": "Inconsistent matches due to different camera models"
+      },
+      {
+        "records": [
+          3,
+          5,
+          8
+        ],
+        "description": "Inconsistent matches due to different camera models and prices"
+      },
+      {
+        "records": [
+          5,
+          7,
+          8
+        ],
+        "description": "Inconsistent matches due to different camera models"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "63d024ba-5aca-4dc6-83ad-2bdbcfd79454",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "Inconsistent matches due to different titles and prices"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "3fa1dcaa-2143-475b-9d47-c4f255dc8373",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "No transitive match between the two selected records."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e0ecccc4-e349-45b5-9f45-8e233c7dd5f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          9
+        ],
+        "description": "All pairs violate transitivity due to mismatched attributes"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "25b36c1f-de3c-4b49-be6c-fb02f9a1ef84",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "All pairs of records have different model numbers or prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ebbf523c-409f-4d73-8514-b23769d01915",
+    "violations": [
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "Brand mismatch between lexar and verbatim"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d5f6dcc7-3fba-45db-a286-398bbb1a8e61",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Significant price difference between the two records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c394bf2f-035b-4649-a0f5-07a55814f0ea",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          9
+        ],
+        "description": "Records 2, 5, and 9 form a transitivity violation as record 2 does not match records 5 or 9, but records 5 and 9 match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e40145e4-ada2-4f17-b6bd-7b5cd636f61a",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          9
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation among all three records."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cb75ea41-9352-4c96-a9c7-9b0dcf363b0e",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "description": "All records except record 1 have different product categories"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c0b54b3d-68ae-47db-b397-18f3ea6727c4",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0ed4db79-e9be-415b-a65a-00fc0d40722b",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "They do not match each other despite both matching the anchor record due to differences in model numbers and product types."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "729caf73-8aba-4642-bc3b-8daef579c259",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d53c831c-2a87-43ea-83cc-ffb56950ac30",
+    "violations": [
+      {
+        "records": [
+          4,
+          6
+        ],
+        "description": "Records 4 and 6 do not match each other due to different brands and model numbers, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d37e6090-74d6-4ea0-bf11-04e97fb932f2",
+    "violations": [
+      {
+        "records": [
+          4,
+          10
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d65212c2-ab4b-465e-9b89-9cbf37d864ab",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8e6629a4-ca60-475d-aef9-9b1327ab907c",
+    "violations": [
+      {
+        "records": [
+          9,
+          10
+        ],
+        "description": "Anchor record matches both but they don't match each other"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7ab1b8f0-af82-4401-bf8e-2b1b3ab1750a",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          8
+        ],
+        "description": "Records 2 and 6 do not match, violating transitivity since both were matched to the anchor record and record 8 was matched to record 2 but not to record 6."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f5df65a6-874e-4108-8f50-665ccdeec57a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Modelno mismatch between records"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Modelno mismatch between records"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2b68e93d-4a66-4781-a45a-244353b9327e",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "They have the same brand but different model numbers and titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a4e44678-5e0e-47be-8250-5c9dac8ea7c6",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Transitivity violation due to different product types"
+      },
+      {
+        "records": [
+          5,
+          6
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c1a8d072-44c9-4277-87e6-d7ea57d08015",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "114db923-aeb2-42a2-9e30-b1903380b2e4",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "They have the same functionality but different brands, which violates transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f36eafe9-4a51-4239-805e-89b10710bba1",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          6
+        ],
+        "description": "All three records do not match each other due to different model numbers and product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "46d26b91-8275-42f0-836f-d9d7b368bb47",
+    "violations": [
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Significant price difference and different model numbers"
+      },
+      {
+        "records": [
+          6,
+          7
+        ],
+        "description": "Different model numbers and price ranges"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "331a65bd-0c0d-456c-a82d-77095e537f99",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          6
+        ],
+        "description": "All selected records do not match each other due to different brands and model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2facc933-5bb3-42b0-94be-f5c8966eab31",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Inland pro wireless mouse (2) does not match Inland pro tripod (3)"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "32ad7821-2442-4ffb-bbcd-22efea568f7d",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Transitivity violation due to different brands (swann and night owl)"
+      },
+      {
+        "records": [
+          7,
+          3
+        ],
+        "description": "No transitivity violation as they have the same brand (night owl) and modelno (apollo 45)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b9389af0-7ebb-4332-bdda-d0e93bacb5b3",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8e257ea2-ddf2-41c3-8d23-1cccfb080bf6",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "description": "All pairs have different brands or features"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "496325f6-0002-4ea5-8b2b-3dffe5bc7ccd",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          10
+        ],
+        "description": "All pairs violate transitivity due to different brand, model number or price"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "acaa5d8c-6d41-4f02-9774-ec5020c4dc2b",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          7
+        ],
+        "description": "Records 3, 5, and 7 form a transitivity violation because record 3 matches with record 5 but not with record 7, and record 5 does not match with record 7."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a6dee46d-4f1a-4f28-822c-150bac22d635",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          8
+        ],
+        "description": "All three records have different attributes (model number or product type) that prevent transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a9c3c1a4-6b00-4c49-be73-9e4bfbe2a7d0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 match the anchor record but not each other due to different model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "527510ca-e3fe-4e64-aa3f-088abb19fc44",
+    "violations": [
+      {
+        "records": [
+          5,
+          9,
+          10
+        ],
+        "description": "All pairs do not match each other due to different products or unknown brand."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4ac1a08e-ea70-4eec-a2f5-6b7e59501e29",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Transitivity violation due to different product categories"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "84c446a7-7aad-4d4a-ab69-3613001d77ad",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4,
+          6
+        ],
+        "description": "All pairs of selected records have different model numbers and titles, indicating a transitivity violation"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "27e94bfd-a7fe-4f04-aeb5-6f3699fd1197",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "They do not match each other despite both being selected in the primary selection."
+      },
+      {
+        "records": [
+          3,
+          5,
+          10
+        ],
+        "description": "Transitivity violation due to different product types and prices among these records."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f21c5d2d-e65b-4eb8-b26b-499bde582c75",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different brands"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different brands"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "42ee9311-e86d-4e2e-9b47-c2cb7a668853",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          8,
+          10
+        ],
+        "description": "Records with different brands ('rolodex' vs 'hon') cannot be transitive matches."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5d28eb15-c96c-4a48-abf2-acec2fe52b54",
+    "violations": [
+      {
+        "records": [
+          4,
+          5
+        ],
+        "description": "Record 4 does not match the anchor record's model number or price closely enough to be considered a match with record 5"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "9228b9eb-8966-4a97-a0e2-5d69b5a6c8f5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers are different, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "5b0aedfe-63ed-4979-91c6-33556da5e064",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All three records have different model numbers and/or product types, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5c6836be-ecfb-4ae8-9ec5-e8ff6964d268",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Violate transitivity because they were initially selected but don't match each other"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6b4ec8b5-b74d-4b6a-964d-e8afaa77c05a",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different model numbers despite matching anchor in brand"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "22a958f3-7a2d-4dc7-a5ff-127d699f49f7",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Record 1 matches anchor in brand and modelno, but record 2 only matches in brand"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "14cd91b1-177e-4854-b927-34d728ef9604",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different product types and model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c68528da-bc97-48ca-8c3d-e22eeacf6df2",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity because they both match the anchor record but have conflicting model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a9a8988d-7127-4a8a-a402-065781f7202d",
+    "violations": [
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Although both match the anchor, they don't match each other due to differences in model number and title, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f2795fa9-c0d0-4183-81ca-6772a2b6a64c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cfc4c644-67e6-479c-95f3-1dffd64adbb4",
+    "violations": [
+      {
+        "records": [
+          4,
+          10
+        ],
+        "description": "Record 4 is matched to the anchor but not to record 10, which also matches the anchor"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "969b05ac-0626-4256-8a26-6945c8494638",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers are different"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "e2fe127a-88b8-4e22-9367-ff129bbaf69b",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "They have different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9baad26c-431e-4b10-bf2a-3e15c9b0d78d",
+    "violations": [
+      {
+        "records": [
+          4,
+          8,
+          10
+        ],
+        "description": "All pairs of records do not match each other, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "dca4ad8d-f9bb-4fef-a987-93624dc345e0",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "All pairs do not match each other due to differences in brand or model number"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "71bd854b-ff80-4357-810b-c82d5deefe7c",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6
+        ],
+        "description": "All pairs do not match each other due to differences in brand, model number, or price."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "89049662-9b04-427d-96ca-6944d0e5a08d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "aae50d54-fe70-4b84-9072-3ea0cbdbf2d8",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          8
+        ],
+        "description": "All pairs do not match each other due to different brands, model numbers, or product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9994297c-09b0-4eaa-b397-0eff6aac3c30",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Brand matches but model numbers are different"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f5c86995-f7ac-40b0-9f33-3c56f8b20f61",
+    "violations": [
+      {
+        "records": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "description": "Transitivity is violated because record 5 matches record 6, but neither 5 nor 6 match records 7 or 9, which in turn match each other."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "47334c8a-4139-4a75-b485-181e1dada073",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          9
+        ],
+        "description": "All pairs have different model numbers or product types, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c5c9be20-6d4f-4c62-ba93-e6e27391b6b6",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          6
+        ],
+        "description": "All pairs do not match each other due to different brands, model numbers, or titles."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b837c5a7-ae28-4ace-b8e7-a0c7c2970c6a",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          6
+        ],
+        "description": "All pairs of selected records do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "18635e15-639f-4792-bf80-6f68eb3e4089",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "description": "All pairs except [3, 5] have different product types or model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "92e8517f-d5b3-4dbf-9e02-b90c684d020e",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          7,
+          9
+        ],
+        "description": "All pairs of records have different product categories or model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d665746e-b154-4a83-b511-42c86c94ba09",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          7,
+          8
+        ],
+        "description": "All pairs of records have different model numbers and titles, indicating that none of them match each other."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "72dd49b9-77da-496a-a551-a99d95a396cf",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both being selected in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1795fedb-085e-498a-990e-0474915fb7de",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          7,
+          9
+        ],
+        "description": "All pairs of records have different model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4fccb6f8-fb50-4012-835d-519e6cf1612f",
+    "violations": [
+      {
+        "records": [
+          8,
+          1
+        ],
+        "description": "Although both records were selected in the primary selection, they do not match each other due to different brands and slightly different product types."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "bb113206-0d2d-4487-840f-31ce46be2b8f",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different model numbers"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Different model numbers and prices"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "2d02820c-84ae-44d1-9908-6c70331ad4b3",
+    "violations": [
+      {
+        "records": [
+          4,
+          7,
+          10
+        ],
+        "description": "All three records have different model numbers and/or product types, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "72e414ef-9715-479a-94a0-b994cb417809",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Transitivity violation due to model number mismatch"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "54eb32dc-748d-4145-90e6-7d2c75c1d419",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records have different model numbers and prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "df46a098-1194-48e0-97b8-d76de260dbff",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "40dd4cdc-5475-4d03-8c4e-607feee7ad2c",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "description": "All records violate transitivity due to different model numbers or prices"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cd904da2-74be-4ef1-bc69-36e97fae42c1",
+    "violations": [
+      {
+        "records": [
+          1,
+          9,
+          10
+        ],
+        "description": "Records 1, 9, and 10 cannot all match each other due to differences in model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ad9f0a5f-40b4-4c30-bef6-6ff51dbe7be9",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different product categories"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "92d4a88f-2dc7-4d37-8cd4-2c075bfd257c",
+    "violations": [
+      {
+        "records": [
+          6,
+          8,
+          9
+        ],
+        "description": "All pairs do not match each other due to different model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4273b2eb-93bb-4d4c-902a-9056e565681f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 do not match, but both were selected in the primary selection"
+      },
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 3 do not match, but both were selected in the primary selection"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "877677a3-a13a-4768-8939-78dc9216252a",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Record 1 is similar to record 4, but record 5 has a significantly different price"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Record 2 is similar to record 4, but record 5 has a significantly different price"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "01ad1b02-64c9-4886-b0ca-3ac1f3386447",
+    "violations": [
+      {
+        "records": [
+          10,
+          6
+        ],
+        "description": "These records do not match each other despite both being selected in the primary stage."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1e39f73a-dd79-4aa6-b6f4-0b3889e96b84",
+    "violations": [
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Both records were selected in primary selection but do not match each other"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "57ce6f74-e1a3-4ebc-b563-d592bcf109ec",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different brands and titles"
+      },
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Different titles and prices"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "b6d94e4a-c1ad-422c-af04-1834a5e39a8a",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          9
+        ],
+        "description": "Records 3 and 4 match each other but not record 9, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a54aee34-eb69-4961-a7cf-6f43a90e6b94",
+    "violations": [
+      {
+        "records": [
+          6,
+          10,
+          3
+        ],
+        "description": "Records 6 and 10 do not match each other, but both match the anchor record. Record 3 matches record 10 but does not match record 6 or the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "758eea3d-d4c4-47dc-aa72-bfaded4ab53c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 violate transitivity because they do not match each other despite both being initially selected."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "83e47f55-9594-4317-bed6-22b46e07f76c",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "description": "All pairs of records have different model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e2bcfbe5-4bb4-4ff5-9602-b289f6640988",
+    "violations": [
+      {
+        "records": [
+          5,
+          2
+        ],
+        "description": "These records were selected in the primary stage but do not match each other, violating transitivity."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cdaf10ec-8ad5-404b-8fe1-d2689a62398f",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All pairs do not match each other due to different desk models or product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5a76bd13-8874-45e7-b7c6-9a0858dafb6c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "All three records have different model numbers and titles, violating transitivity"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Records 1 and 5 have different brands, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "35626340-7e4c-4171-a12a-f42acb260d38",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records have different model numbers and prices, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "96f1afbc-a6c2-4cf1-a979-34341c9c0f2e",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "The primary selection records do not match each other due to differences in product type."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b4195495-c7fa-4e3b-9c10-ad0eab1a78f1",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Transitivity violation due to non-matching model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b06a4e34-d18e-4218-8c14-76e039009228",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Although both match the anchor record, they do not match each other due to different titles"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9648f6be-041c-4d0f-87d1-74dc4cf0db59",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          10
+        ],
+        "description": "All pairs don't match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f34a06af-09b5-4810-b2fa-95f584bd72e4",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different model numbers and product categories"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different model numbers and product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9f47ea1e-613d-44cf-97e0-0f8341489020",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "All pairs do not match each other due to different model numbers and prices."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ddf1c89d-760f-4836-8557-50a19a2785e0",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fa17ea73-07f0-47e5-a8c9-a8d08798a3ab",
+    "violations": [
+      {
+        "records": [
+          4,
+          9
+        ],
+        "description": "These records do not match each other despite both being similar to the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ed1051f5-acaa-48c0-8585-d5d2149cd764",
+    "violations": [
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "Brand mismatch between 'tops' and 'five star'."
+      },
+      {
+        "records": [
+          4,
+          9
+        ],
+        "description": "Brand mismatch between 'tops' and 'five star', and price difference."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cbcf786e-0259-4204-bb2f-6303af441052",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          10
+        ],
+        "description": "All pairs of records have different titles and do not match each other"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f1d8bbf2-5d93-4e66-8f91-65c32b58e38c",
+    "violations": [
+      {
+        "records": [
+          4,
+          9,
+          10
+        ],
+        "description": "Records 4 and 9/10 do not match each other due to different product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6721e0a0-8397-454b-8cf0-dd219238d211",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6
+        ],
+        "description": "Records 1 and 5 have different model numbers, records 1 and 6 have different product types, but records 5 and 6 have the same brand"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d591d02c-f902-4f1d-aefd-6a6db3f48744",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Record 1 matches the anchor record, but Record 3 does not match Record 1 due to differences in product line and price"
+      },
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Records 2 and 3 do not match each other due to differences in product line and price"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0f720cc0-89ac-4f22-8a3f-a6274f6ead41",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          8,
+          9
+        ],
+        "description": "Transitivity violation due to different screen sizes and formats among the selected records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9d39966d-feda-4afd-95b5-ce5292cdcca5",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ca0af194-d7f1-4729-b1f9-26439e22186d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Brand mismatch despite similar product category"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ea063f23-6f96-4b1d-87f0-433e5c52607a",
+    "violations": [
+      {
+        "records": [
+          3,
+          7,
+          9
+        ],
+        "description": "Records 3 and 7 match each other but not with record 9, violating transitivity"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fadaab77-b3bd-4d4f-921e-a7ac1da6f55e",
+    "violations": [
+      {
+        "records": [
+          1,
+          8,
+          3
+        ],
+        "description": "Records 1 and 8 do not match, but records 8 and 3 match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c90a17a7-0e91-43d6-b67b-3adf0682f99c",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "They do not match each other despite both being selected initially."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "610ca8e9-e01d-4153-ae14-7ef04573e4a9",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Model number mismatch"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Model number mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc2d75d4-a87d-4417-b256-6073e102b267",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8477a18e-749f-4b07-b677-168367e3375c",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "They do not match each other despite both being selected in primary selection"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ceb59fdc-46f1-4d19-b4ff-c077850841af",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Model numbers are slightly different"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ab223c3d-2c7b-4e2a-a01e-6da551284334",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          10
+        ],
+        "description": "Inconsistent model numbers and product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "45ed3b10-d6a0-4da7-a163-a51b117fdd35",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different model numbers and speeds"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2616b4b6-a72d-4be7-a85e-ba796f5701df",
+    "violations": [
+      {
+        "records": [
+          2,
+          8,
+          10
+        ],
+        "description": "These records violate transitivity because record 2 matches with record 10 but not with record 8, and record 8 does not match with record 10."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "63274af4-a497-4858-9654-b036ce69344c",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          6,
+          9,
+          10
+        ],
+        "description": "Multiple records with different product types violate transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e60a0ab0-25c9-46db-92d1-9655b476dc14",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "description": "Records 1 and 2 do not match despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b6af14e5-c8a7-45cb-8684-2fece0fc8533",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5
+        ],
+        "description": "All three records have different model numbers and/or brands, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2ec2a856-8cde-4c0c-9e9f-3ee27bfafc02",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different product types (Xerox vs Lexmark)"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different product types (toner cartridge vs ink cartridge)"
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different product types (toner cartridge vs ink cartridge)"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different product types (Xerox toner cartridge vs Epson ink cartridge)"
+      },
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Different product types (Xerox toner cartridge vs Epson ink cartridge)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ff486338-2ee6-4c4c-93e1-d9d20ce3c123",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Non-matching pair with anchor record match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3a8653a0-7f86-422c-8829-a325c2e6b751",
+    "violations": [
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Different brands and prices."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7b4b26d6-438b-43dc-aae6-5f197ba2f01c",
+    "violations": [
+      {
+        "records": [
+          2,
+          5,
+          8
+        ],
+        "description": "Records 2 and 5 do not match despite both being similar to the anchor record. Record 8 matches with 2 but not with 5, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3921327f-d1b4-4674-90ab-23caced5c4c0",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4,
+          5,
+          8
+        ],
+        "description": "All records have different model numbers and/or prices except for record 7 which has no model number"
+      },
+      {
+        "records": [
+          3,
+          4,
+          5,
+          8
+        ],
+        "description": "Different model numbers and prices"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "82a24544-cad6-4005-a74d-06efb133a02b",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Records 1 and 8 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2f6fc3a2-2efa-4677-ad05-5bf7d9e0ef22",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fa0c700b-3da2-45ea-90f0-3d385e2abfea",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All three records violate transitivity due to differences in product categories or model numbers despite sharing the same brand."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4c116ed1-6e36-4205-a2a3-09544bd31c62",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Different brands and models make them not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "49498ba6-64c2-4e31-9f11-cbb236143a0d",
+    "violations": [
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different product types (camera vs lens)"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d2dbb954-1754-4f1c-a2ce-b75234255806",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 do not match despite both matching the anchor record"
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Record 1 and 8 have significant price difference and different product types"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "58e1a7da-f49e-4f1d-94d6-d6bad7343477",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers are different (DMC-TS3 vs DMC-FP7)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6ef0e2f5-5c1f-4313-9709-237d2acf989e",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Records 1 and 7 do not match each other despite both being selected in primary selection due to different brands and model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0f4c4336-c488-44df-9a78-84cfa4f583f0",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          8
+        ],
+        "description": "All three records cannot match each other due to differences in model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "00c604e3-d102-4ad5-ae41-1872693c6887",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 violate transitivity because they both match the anchor but not each other due to differences in their titles and models."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a76cbc5b-7b99-4759-ba3d-3b93a5fd1b7b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "Different model numbers and prices"
+      },
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Different product types"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc2764db-d342-4d1c-b5ad-6816f658813c",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different model numbers suggest they are not the same product"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different model numbers suggest they are not the same product"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9e70f94b-5567-4092-b710-832944196491",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor but not each other due to different model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "259f8509-dfed-4ce0-bfbd-23e551bab043",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 have different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c0190695-7727-4488-9cf9-226a34a095f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Model numbers do not match"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "03dfb32b-3f70-4e52-82cb-d8a045ec0231",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Both match anchor but not each other due to different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1f78081a-1723-40a1-b8b6-3109695dced9",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers despite both matching anchor record in brand"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "380a7904-0f91-4d21-bbf4-bb2adc41089d",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Brand and model number do not match despite both being selected in primary selection"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8ef57e48-d940-4a84-872a-161cfa268f9c",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different product types and prices"
+      },
+      {
+        "records": [
+          4,
+          5,
+          6
+        ],
+        "description": "Transitivity violation due to unrelated products with similar brand but significantly different titles and prices"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1e171757-ec1f-4277-8534-b00cf249324d",
+    "violations": [
+      {
+        "records": [
+          2,
+          8
+        ],
+        "description": "Records 2 and 8 violate transitivity because they do not match each other despite both being matched to the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9a1f864d-43db-4365-9b5c-0ab204cc00d2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers make them not match each other despite matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "a68e5af9-63ab-4d7e-814c-74e7d7637744",
+    "violations": [
+      {
+        "records": [
+          7,
+          9
+        ],
+        "description": "They do not match each other despite both being similar to the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "45464861-5a6a-477e-bee6-dd8cd94a3e47",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different brands"
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different brands"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5dfc6b4e-a1b3-40e7-93b6-1a58345d60be",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          10
+        ],
+        "description": "All pairs do not match each other, indicating a transitivity violation"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1bd37662-dd7e-4bcb-ba2c-92e0ab4823a0",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "Records 1 and 4 do not match, records 1 and 5 do not match, but records 4 and 7 match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9bc66b7a-3b58-4e54-9429-76964fff4c7a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "Records 1 and 2 do not match each other, despite both being selected. Record 6 matches record 2 but not record 1, causing a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f8fe3ab6-a97c-495f-8864-76a756041449",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          9
+        ],
+        "description": "All three records cannot be matched to each other due to differences in model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e1b644e5-2876-4fb6-9b98-9068c15c0036",
+    "violations": [
+      {
+        "records": [
+          6,
+          3
+        ],
+        "description": "The pair (6, 3) violates transitivity since they don't match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f377a291-303a-4e92-998d-c65ef559b5f0",
+    "violations": [
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Both records match the anchor but not each other due to different product titles."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "abdbcf4f-0d03-477d-8782-1bfe69fc08bd",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "description": "Multiple records with different model numbers and titles match the anchor record but not each other"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c7796cc8-a4c6-4560-a0f2-2088a55f3660",
+    "violations": [
+      {
+        "records": [
+          3,
+          5,
+          7
+        ],
+        "description": "All three records have different product types and do not match each other"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5f77ad7a-736e-41ec-b8e4-7d27f76dc8f2",
+    "violations": [
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different brands and product types make them not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7fbb6a99-f2f5-40ac-ac6a-c6d905b09728",
+    "violations": [
+      {
+        "records": [
+          10,
+          4
+        ],
+        "description": "No transitivity violation found for these records as they were not matched in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe196fbe-3ddc-4b27-8243-985aa5b81142",
+    "violations": [
+      {
+        "records": [
+          7,
+          3
+        ],
+        "description": "Records 7 and 3 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e0e9d894-1118-4383-94f5-c6f1e0eae6d0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different product lines and prices"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different product lines and prices"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different product lines and prices"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "a4adeca5-e3cb-440a-95f3-c1b84111e164",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "Transitivity violation due to different model numbers and brands"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "401a6e1b-70bb-4d84-9d37-4302f652f636",
+    "violations": [
+      {
+        "records": [
+          4,
+          10
+        ],
+        "description": "Brand and model number do not match between the two records."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c05f5a42-d10d-46ec-a3ec-94355d922401",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Transitivity violation due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "6e1b847a-1482-45df-8ae9-3f7918485b18",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "83f628ce-468f-4b33-a91b-818342da2125",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "Inconsistent brand matching"
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Inconsistent product type and brand matching"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9792d473-dd56-4d7e-bdb2-999c7ec4c243",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 match the anchor but not each other; records 2 and 3 match each other but not record 1"
+      },
+      {
+        "records": [
+          4,
+          5,
+          6
+        ],
+        "description": "No direct matches between these records"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "0ed7f960-00a1-4f5d-9041-0d46347e83d6",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          7
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "164b77c3-43ea-4921-acc8-26b85d2346ad",
+    "violations": [
+      {
+        "records": [
+          6,
+          8
+        ],
+        "description": "Records 6 and 8 both match the anchor but have different brands and model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4a17a6ce-1518-406a-9826-68c8077c2ee2",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Brand mismatch between floortex and fellowes"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "67a122f6-4a99-4071-9537-8ab57e991aab",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records have different model numbers and titles, violating transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c2f294b0-cbd0-4d4f-86a7-1cfb16ccb686",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Model numbers do not match exactly"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "86ee28dc-408b-43c2-8a15-b09ba311aaaa",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6,
+          9
+        ],
+        "description": "All pairs have different model numbers or product types, violating transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7991dd4f-c8b8-4771-99f9-6c307319ec3c",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "All three records have different model numbers and prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "28a4ae79-a855-427c-8456-6e3893b0fbd5",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Inconsistent matches due to different model numbers, memory types, and capacities"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Inconsistent matches due to different brands and memory speeds"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "544d11a7-f8bc-4c2d-98c4-10f2719c49a8",
+    "violations": [
+      {
+        "records": [
+          8,
+          10
+        ],
+        "description": "These records do not match each other despite both matching the anchor record due to different product types and model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "adf6e600-0879-477b-a61c-0b323bfcdd4b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All pairs of selected records do not match each other, indicating a transitivity violation among all initially selected candidates."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "56fd5039-3f80-4d40-8048-b877cf4e0034",
+    "violations": [
+      {
+        "records": [
+          2,
+          6,
+          8
+        ],
+        "description": "All pairs do not match each other, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "63854ef9-e4b3-44d8-a444-7b49db070aea",
+    "violations": [
+      {
+        "records": [
+          8,
+          1
+        ],
+        "description": "Both records match the anchor but not each other due to different product categories."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "49e6ba4f-1678-4ff9-97ce-e02209e47382",
+    "violations": [
+      {
+        "records": [
+          6,
+          9
+        ],
+        "description": "These records violate transitivity because they match the anchor but not each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "738602b3-073f-4a15-8bc2-da69c12699c0",
+    "violations": [
+      {
+        "records": [
+          2,
+          8
+        ],
+        "description": "These records were selected in the primary stage but do not match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c546cfec-621b-42c7-8d5c-aef1f6f08aa3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Although both records match the anchor record, they do not match each other due to different model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a9e401d9-88fd-4753-8ba3-aa927c2b09f2",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different brands and model numbers"
+      },
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different brands and model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "30c15fcb-6de3-4b6e-a1a7-8c923564ef95",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          7,
+          8,
+          10
+        ],
+        "description": "All records have different model numbers or product types, violating transitivity"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "90ac662e-5b95-4b68-9219-5fd045e2aec8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Prices are significantly different and titles do not contain similar keywords"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "11f83f04-bbea-437c-bb38-866d4dfbed1b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Brand mismatch between storm and pelican"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fcef8511-422a-4c2e-ac6d-5f2fbc078d8d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Incompatible products and model numbers"
+      },
+      {
+        "records": [
+          3,
+          6
+        ],
+        "description": "Different product types (adapter vs. charger)"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Different product types (adapter vs. charger)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "2940f3a8-bcc9-4118-a937-200837044b8c",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different brands and model numbers"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different brands and product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "52ac1b09-47d9-4c7b-bf34-deeba58e5bd9",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          6
+        ],
+        "description": "All pairs do not match each other due to differences in model numbers, prices, and product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c2dda4d2-6e71-4c78-9c7e-263ce451c2fc",
+    "violations": [
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Both records were selected in the primary selection but do not match each other based on transitivity verification."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4e0c5936-ee38-4394-ac9e-c33c1a4d26c6",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different product types (binder vs sheet protectors)"
+      },
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Different product types (sheet protectors vs binder inserts)"
+      },
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "Different product types (sheet protectors vs cd/dvd inserts)"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Different product types (sheet protectors vs markers)"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 4
+  },
+  {
+    "anchor_id": "426094f4-271c-4f67-891e-57c13f0beecb",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but have different model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b9e14e8d-9356-4fe7-a970-a753c1078118",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Transitivity is violated because record 1 matches record 5, but not records 2 or 4, which also don't match each other"
+      },
+      {
+        "records": [
+          2,
+          4,
+          5
+        ],
+        "description": "Transitivity is violated because record 5 matches records 1 and 4, but not record 2"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "09e00af8-4610-45d1-8acf-1665edae2534",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          10
+        ],
+        "description": "All pairs of selected records have different model numbers and titles that do not contain similar keywords, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "aad0a325-caab-4699-a5a1-2f8142133b95",
+    "violations": [
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "These records do not match each other despite both being selected in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "12c2eed8-0019-47b7-b0fc-24680c4cbc9d",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Model number mismatch"
+      },
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Product type mismatch"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "62c3cdae-f365-4b91-8bdc-d67c03037fca",
+    "violations": [
+      {
+        "records": [
+          3,
+          6,
+          7,
+          9
+        ],
+        "description": "All pairs do not match each other despite matching the anchor record by brand."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc87f0ea-6732-477d-ada9-93a0b9bdf301",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "All three records have different model numbers and prices, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7b21c4c1-dd5a-4deb-a01d-2d2b4af3c53b",
+    "violations": [
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          6,
+          7
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different product types"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c095f195-6a76-485c-92cd-a4bb8cc3f74d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          7,
+          8,
+          10
+        ],
+        "description": "All selected records have different characteristics and do not match each other"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e7140cf4-7ba0-4d03-ab51-8a4c7f820a1b",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          2,
+          4
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          3,
+          4
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          3,
+          9
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          4,
+          5
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      },
+      {
+        "records": [
+          4,
+          9
+        ],
+        "description": "Different product types despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9a7901d7-1510-4a61-941b-412593e24ea9",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Anchor record matches with both records but they do not match each other due to different brands and model numbers."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "757779bd-9748-4bc6-9d50-5f0f3c4f5310",
+    "violations": [
+      {
+        "records": [
+          8,
+          5
+        ],
+        "description": "Different product types (CD case vs mouse)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "c99f0304-c7ec-4cf7-868d-9545e28ff49c",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          9
+        ],
+        "description": "Records 1 and 7 do not match, despite both matching the anchor. Record 9 also does not match records 1 or 4."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "14f1812c-1f9d-44d4-a484-580f660e6ec2",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          10
+        ],
+        "description": "All selected records have different product types"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "25470ab6-ea30-4eaa-9569-42f9fb79824e",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          7
+        ],
+        "description": "Records 2 and 4 do not match each other, but both match the anchor record. Record 7 matches record 2 but not record 4, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "346b6f77-ade0-449f-b50f-b87c3a7a1aef",
+    "violations": [
+      {
+        "records": [
+          10
+        ],
+        "description": "No match with any other record, including the anchor"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "a2c82002-9760-4076-99ac-003e8e9f245a",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          7,
+          8
+        ],
+        "description": "All pairs of records do not match each other due to different model numbers"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fe76a6e9-41c4-48ac-bf19-7d3c16307df4",
+    "violations": [
+      {
+        "records": [
+          5,
+          7,
+          3
+        ],
+        "description": "All three records have different model numbers and prices, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3fa4359b-5cae-4951-965f-8db9153bc606",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          8
+        ],
+        "description": "All pairs do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d383d991-9d95-4031-bf43-81ca1d6e6e62",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          8
+        ],
+        "description": "All three records do not match each other due to different model numbers and product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d87221b7-5266-4b2e-817f-7e84507268e8",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6
+        ],
+        "description": "Records 1, 5, and 6 form a transitivity violation because record 1 does not match records 5 or 6, but records 5 and 6 match each other."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "21c6d04a-3919-4aa6-a8c7-9394eb15440d",
+    "violations": [
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "These records do not match each other despite both being selected in the primary selection phase. Record 2 has a matching model number with the anchor but record 10 does not have any direct matches with either the anchor or record 2."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e6861bb1-4cb2-42e6-92be-02768f9adec5",
+    "violations": [
+      {
+        "records": [
+          2,
+          8
+        ],
+        "description": "Different brands and modelnos"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "48cf2fda-95af-437a-99ec-d6052f77c870",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different product types among the three records"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 2
+  },
+  {
+    "anchor_id": "89188917-e49c-45df-9133-f3726e282b86",
+    "violations": [
+      {
+        "records": [
+          3,
+          4,
+          9
+        ],
+        "description": "All pairs do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ac367398-7197-442e-80fd-5f088716ba05",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "description": "Record 1 does not match records 5, 6, and 7 despite all being selected in the primary selection."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5103f25a-a992-41b3-be83-728830f5747c",
+    "violations": [
+      {
+        "records": [
+          3,
+          6
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      },
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1355e2d3-2da4-4568-92b2-75128f950ce0",
+    "violations": [
+      {
+        "records": [
+          5,
+          8
+        ],
+        "description": "These records violate transitivity as they do not match each other despite both being selected in the primary stage."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "67a8ad84-327b-4cb7-80f2-904e08074b8a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All pairs do not match each other due to differences in model numbers or missing information"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e4744cd8-f89f-4210-a0d0-b5763f6d74e6",
+    "violations": [
+      {
+        "records": [
+          5,
+          2
+        ],
+        "description": "Record 5 matches the anchor record, but not candidate 2, which has a different price and title despite having the same model number as record 8."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9efb643c-c30f-45ce-ba80-a43e77ea393c",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "They do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ddedb6b1-bdfc-4fd3-9372-1d43d67e5520",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Incompatible brands and features"
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Incompatible brands and features"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "810db179-adb8-498b-9b2d-c9258aa1fd5b",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          9
+        ],
+        "description": "All pairs do not match each other due to differences in model numbers and product types."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9b885e30-2565-4d79-84a0-fca4265dfffd",
+    "violations": [
+      {
+        "records": [
+          1,
+          8,
+          9
+        ],
+        "description": "Records 1, 8, and 9 violate transitivity due to differences in model numbers"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "0275b28d-9dba-4f65-bb5b-a7745652cf05",
+    "violations": [
+      {
+        "records": [
+          5,
+          9,
+          10
+        ],
+        "description": "Records 5 and 9 match the anchor record, but not each other due to differences in model numbers. Record 10 does not match either record 5 or 9 due to significant differences in model number, price, and title."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1a4a1e8b-a2de-4340-92af-95d7cea13ed9",
+    "violations": [
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Record 2 has a significantly different model number and title compared to record 9."
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Record 2 has a significantly different model number and title compared to record 10."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3acc7090-94ea-4e32-85e0-499fed42b5e6",
+    "violations": [
+      {
+        "records": [
+          4,
+          6,
+          9
+        ],
+        "description": "Candidates 4 and 6 do not match each other, but both are matched with the anchor record. Candidate 9 matches with 4 but not with 6, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "367c945b-5c73-451c-b2e2-a7c733cf5084",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          6
+        ],
+        "description": "All three records have different model numbers and product types, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6f138588-0ffe-4f0f-be63-9372381e56e9",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          7
+        ],
+        "description": "Records 1 and 4 do not match, but records 4 and 7 match. This creates a transitivity violation with record 1."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7e5ccc6a-62f1-4df0-8e10-2edc301bb95e",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Brand match but different model numbers and product categories"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different brands and product categories"
+      },
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Brand match but different model numbers and product categories"
+      },
+      {
+        "records": [
+          3,
+          7
+        ],
+        "description": "Brand match but different model numbers and product categories"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Different brands and product categories"
+      },
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Different brands and product categories"
+      },
+      {
+        "records": [
+          7,
+          10
+        ],
+        "description": "Different brands and product categories"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "41f66510-bfe1-4ca1-9075-22f5db8197c5",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Records 1 and 6 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f58c91d9-81f3-4064-b87e-c1544fa6f132",
+    "violations": [
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Initially selected record 8 does not match the anchor or other selected records due to different product categories."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "de851b98-ce55-46b0-8d05-538a727dc4a3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a4bff42c-f8c8-44ad-bc16-c6347761e3a2",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          10
+        ],
+        "description": "Records 1 and 6 (and also 1 and 10) do not match each other despite both matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5f8beea6-46eb-40c3-a15f-f92c8cab47c8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "These records violate transitivity because they both match the anchor record but do not match each other due to different titles and lack of similarities."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9027d053-840b-4dbf-9aed-1cb072a81a97",
+    "violations": [
+      {
+        "records": [
+          8,
+          7
+        ],
+        "description": "These records do not match each other despite both being selected initially. This indicates a transitivity violation since they cannot both be correct matches to the anchor record if they don't match each other."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "08c15343-fada-4802-b0eb-39b657cb7b5b",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Anchor record matches with both records, but they don't match each other due to different brands and product types."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a4298d7f-07a8-4adc-b81b-f42601b0d8e1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Transitivity violation due to different product types and inconsistent matching"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "2d8d7851-9744-41fe-b278-55d9d2aee39d",
+    "violations": [
+      {
+        "records": [
+          7,
+          9
+        ],
+        "description": "Records 7 and 9 do not match each other despite both being selected in the primary selection. This is a transitivity violation because A≈Anchor (record 7) and B≈Anchor (record 9), but A≉B."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f4c61c9d-2717-4bbf-8284-cbc9a6f21619",
+    "violations": [
+      {
+        "records": [
+          6,
+          5
+        ],
+        "description": "These records do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "9402ba18-dc8e-43ff-91c1-17f23e024eb3",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "They do not match each other despite both being selected in the primary stage due to differences in brand and product codes."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a6904b31-29cb-49b8-8268-95781fd4e312",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5,
+          6,
+          10
+        ],
+        "description": "All selected records have different model numbers and do not match each other"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fa49b539-4afb-40b4-a14a-df82eea09cc4",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "All three records are not mutually consistent due to differences in model numbers, prices, and product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "215b10ba-ed48-404e-80bb-33dd680d8682",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          5,
+          10
+        ],
+        "description": "All pairs of records have different model numbers and/or prices, indicating that they are not the same entity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f43f1de9-86bb-408f-b7ca-0337fa7bd069",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5,
+          7
+        ],
+        "description": "All pairs of selected records do not match each other"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fbf8e597-e175-4a74-b218-392fe167d37a",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          8
+        ],
+        "description": "All three records do not match each other due to different brands and model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "fc0c9c55-a007-4538-88c1-98d9a065e80e",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          8,
+          9
+        ],
+        "description": "Multiple records with different model numbers and product types violate transitivity"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "59b3b4c5-c3ff-440a-b943-a8eb21975ad0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 have different model numbers and product types, while records 2 and 3 have the same model number but are not similar to record 1"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4d669573-3244-4bad-9f17-5455858177d1",
+    "violations": [
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Brand matches but model numbers are different"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "96a7c8f9-9f6a-4f8a-8a43-c59f957b8c1e",
+    "violations": [
+      {
+        "records": [
+          7,
+          9
+        ],
+        "description": "They do not match each other despite both being selected in the primary selection"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "21d9c1ea-d61d-4041-b526-ae88e7495f56",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Records 1 and 3 do not match each other despite both being selected in the primary selection."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a0028972-23c8-475c-ad5d-19f31a6350b1",
+    "violations": [
+      {
+        "records": [
+          1,
+          6,
+          8
+        ],
+        "description": "All three records do not match each other due to differences in product type or model."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6385ec1e-7682-4897-a013-15b9bfa28502",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "They have different product types and prices despite both matching the anchor record's brand."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "5ef287d6-6afc-4d50-8d0c-be7333638c14",
+    "violations": [
+      {
+        "records": [
+          1,
+          7,
+          8,
+          10
+        ],
+        "description": "All selected records have different model numbers or product categories, which creates transitivity violations among all pairs."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a3eb5c70-7a77-413e-9b5f-21f6afc2ce21",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Model numbers are different, indicating distinct products, violating transitivity with the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a51e9217-2ccc-4a8b-9b18-2708d722c25e",
+    "violations": [
+      {
+        "records": [
+          5,
+          7,
+          10
+        ],
+        "description": "Records 5 and 7 match each other, but neither matches record 10. This creates a transitivity violation since the anchor record is matched by records 5 and 7, but not by record 10."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "68a90f20-feb3-47d4-a4be-3d9021adc1f3",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Transitivity violation due to non-matching model numbers"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "cdb2e56f-d4f9-4d07-9de5-ac8318a58a6a",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different model numbers and product types"
+      },
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Different product types (charger vs travel adapter)"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different model numbers and product types"
+      },
+      {
+        "records": [
+          2,
+          10
+        ],
+        "description": "Different brand names and product types"
+      },
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Different product types (travel adapter vs travel charger)"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d0f05380-5596-444a-927e-52316d20bdf8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          8
+        ],
+        "description": "All three records violate transitivity as they don't match each other despite matching the anchor record."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ff3cbd2e-2b91-40e1-a3e5-b07132a4328d",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5
+        ],
+        "description": "All three records do not match each other due to different products or model numbers"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "71c6884f-787c-4698-98a9-22d8c124817f",
+    "violations": [
+      {
+        "records": [
+          1,
+          5
+        ],
+        "description": "Records 1 and 5 both match the anchor but not each other due to differences in brand and model number."
+      },
+      {
+        "records": [
+          3,
+          5
+        ],
+        "description": "Record 3 does not match either record 1 or 5 due to significant differences in specifications."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8c714e03-b75a-40ca-8d3d-61f26fd8f8ed",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records violate transitivity due to different product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b1471dde-f58f-419e-8948-ed23f138d9dd",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Inland u click ps/2 style optical mouse (1) does not match inland pro 15.6 black notebook bag (3)"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "41d634e6-d5bd-4858-89cc-053728142bac",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          7
+        ],
+        "description": "All pairs do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "792050ef-87d3-483c-8fde-f980d79d6467",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "Records 1 and 2 do not match, despite both matching the anchor record. Record 6 also does not match records 1 or 2."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "1e79b749-632b-4d46-8a80-28100d77232f",
+    "violations": [
+      {
+        "records": [
+          6,
+          7,
+          9
+        ],
+        "description": "All three records do not match each other due to different brands and model numbers."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "847a0192-34e3-45ad-833c-4d1f90369e13",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          6
+        ],
+        "description": "All three records have different brand, model number, or capacity, violating transitivity"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a3c9c74c-fc68-43a5-8aff-b97f843e77a8",
+    "violations": [
+      {
+        "records": [
+          1,
+          9
+        ],
+        "description": "Model numbers do not match despite both being similar to the anchor record"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "723e5977-de62-44d4-972f-86a0e7b77c6b",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 both match the anchor record but not each other due to different brands and prices."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "d0bd8bf9-95d2-4817-a086-e7832aa213f1",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          10
+        ],
+        "description": "All three records have different model numbers and titles that don't match closely, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "186687b4-df77-4eb3-819a-a13931fb24cc",
+    "violations": [
+      {
+        "records": [
+          4,
+          6,
+          10
+        ],
+        "description": "All pairs do not match each other due to different model numbers and prices"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "56941ad2-3a4d-4f7e-ad30-58024e886c6b",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          5
+        ],
+        "description": "Records 2 and 5 match but records 2 and 4 do not match"
+      },
+      {
+        "records": [
+          4,
+          7
+        ],
+        "description": "Records 4 and 5 match but records 4 and 7 do not match"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "704031e2-cf3f-44a7-bf3c-51a182194af3",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          6
+        ],
+        "description": "Candidate 4 does not match candidates 5 and 6 due to different model numbers"
+      },
+      {
+        "records": [
+          4,
+          7
+        ],
+        "description": "Candidate 4 does not match candidate 7 due to different model numbers and prices"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "be8d99bd-f6f4-49d8-9378-d3a10874661a",
+    "violations": [
+      {
+        "records": [
+          4,
+          5,
+          7
+        ],
+        "description": "All pairs of selected records do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "146ce44e-434e-4962-bf9b-b85264aeaaee",
+    "violations": [
+      {
+        "records": [
+          1,
+          5,
+          7,
+          10
+        ],
+        "description": "All pairs of selected records have different modelnos and titles, indicating a transitivity violation"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "4a8dc293-83bb-4f95-9a5f-70f916d7b581",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          4
+        ],
+        "description": "All pairs of selected records do not match each other due to different product types or categories."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "110e6447-ea96-4d09-ba03-f96556cb8165",
+    "violations": [
+      {
+        "records": [
+          1,
+          3
+        ],
+        "description": "Different product types"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b78b1fb4-9d88-4364-819f-f7277d145809",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          7
+        ],
+        "description": "Records 1 and 3 have different model numbers, and records 3 and 7 have different brands and model numbers, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a7fdf120-cd1b-4036-a194-23a5db2304d8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          5
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          6
+        ],
+        "description": "Different product types"
+      },
+      {
+        "records": [
+          2,
+          7
+        ],
+        "description": "Different product types"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7cf0a3a1-9545-4318-80a2-82ef1e418dc9",
+    "violations": [
+      {
+        "records": [
+          1,
+          6
+        ],
+        "description": "Different product categories"
+      },
+      {
+        "records": [
+          1,
+          8
+        ],
+        "description": "Different product categories"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "339bab92-1bc6-4e49-959f-a83b3cdfc7a1",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          5
+        ],
+        "description": "All pairs do not match each other due to different attributes."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "8922e0ab-876e-4bd3-b71f-d26b05b1f5cd",
+    "violations": [
+      {
+        "records": [
+          6,
+          10
+        ],
+        "description": "Different product categories"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7b9a2999-cce1-494a-a0cd-bdf5dbe91935",
+    "violations": [
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Modelno is different"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "59fbc65d-edd5-4769-aaf8-bbc783de7b7a",
+    "violations": [
+      {
+        "records": [
+          1,
+          3,
+          4
+        ],
+        "description": "Records 1 and 4 are similar, but record 3 is different from both"
+      }
+    ],
+    "primary_count": 6,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "ed25777f-789d-4cc2-a005-a839985db8e5",
+    "violations": [
+      {
+        "records": [
+          1,
+          8,
+          10
+        ],
+        "description": "All pairs have transitivity violations due to brand or model mismatches"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "70b8853c-3ab8-4e40-8b7f-ecd6bb34207f",
+    "violations": [
+      {
+        "records": [
+          2,
+          9
+        ],
+        "description": "Different brands and model numbers, violating transitivity"
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "672bc4be-985e-414d-825d-036d96fd1e00",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 do not match, but records 2 and 4 match. Records 1 and 4 also do not match."
+      },
+      {
+        "records": [
+          1,
+          9,
+          2
+        ],
+        "description": "Records 1 and 9 do not match, but records 2 and 9 match. Records 1 and 2 also do not match."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "a2fa74fc-ec3b-461d-9b95-31f06612bad3",
+    "violations": [
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "They do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "b5c16042-6bb6-42f6-b47e-4f1705c40fba",
+    "violations": [
+      {
+        "records": [
+          2,
+          4,
+          6
+        ],
+        "description": "Records 2 and 6 are considered matches, but record 4 does not match either of them. This creates a transitivity violation since we cannot be certain that all three records refer to the same entity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "99f778b1-81f5-41e2-a3e7-eab38447aa20",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          5
+        ],
+        "description": "Model numbers and prices do not match across all records"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "57512220-1641-4505-8895-0ab73e0bb9be",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Different titles and product descriptions"
+      },
+      {
+        "records": [
+          1,
+          4
+        ],
+        "description": "Different titles and product types"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "6cfc71e2-974e-4798-8728-a760a06ea177",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "All pairs have mismatches, indicating transitivity violations"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f47f8ce0-883e-40cc-b7e9-1b122c476a36",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          5
+        ],
+        "description": "All three records have different model numbers and titles, but were initially selected due to brand or title similarities. This creates a transitivity violation."
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 1
+  },
+  {
+    "anchor_id": "c2d9a264-3469-4a3c-8422-f033fe532bc8",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 4 were initially selected but do not match each other. Record 2 was not selected due to brand variation but would also not match records 1 or 4 if it were selected."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "24e64a07-e65c-4ebb-bc9c-f12b0e6d5e63",
+    "violations": [
+      {
+        "records": [
+          2,
+          3
+        ],
+        "description": "Brand and model number mismatch"
+      },
+      {
+        "records": [
+          3,
+          8
+        ],
+        "description": "Brand and model number mismatch"
+      },
+      {
+        "records": [
+          3,
+          10
+        ],
+        "description": "Product category mismatch"
+      }
+    ],
+    "primary_count": 4,
+    "final_count": 3
+  },
+  {
+    "anchor_id": "9a16c956-7f21-40c5-87a8-d249dc62cf00",
+    "violations": [
+      {
+        "records": [
+          5,
+          10
+        ],
+        "description": "Both match the anchor but not each other due to different products."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "85d9aa64-60e7-459f-8cc4-43ded2c65d91",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "All three records have different model numbers and/or product types, violating transitivity."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "7c6d1166-3f1b-4e01-9ba2-c53b8499f30d",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          6
+        ],
+        "description": "All pairs of selected records do not match each other"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f95c2fe1-4d0f-4e58-b345-b0ff70c2eec4",
+    "violations": [
+      {
+        "records": [
+          2,
+          3,
+          10
+        ],
+        "description": "All three records match the anchor record but do not match each other, indicating a transitivity violation."
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "3612ad9a-cd30-4a77-9383-c4f108d189b6",
+    "violations": [
+      {
+        "records": [
+          1,
+          2
+        ],
+        "description": "Records 1 and 2 do not match each other despite both matching the anchor record."
+      }
+    ],
+    "primary_count": 2,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "81987905-54f3-4b93-9e56-262af487db13",
+    "violations": [
+      {
+        "records": [
+          1,
+          7
+        ],
+        "description": "Different model numbers and capacities"
+      },
+      {
+        "records": [
+          1,
+          10
+        ],
+        "description": "Different model numbers and capacities"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "f2457ebd-a431-4711-a76c-a11a743694a1",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          3
+        ],
+        "description": "Records 1 and 2 do not match, but both match the anchor. Record 3 matches records 1 and 2, creating a transitivity violation"
+      },
+      {
+        "records": [
+          3,
+          4,
+          6
+        ],
+        "description": "Records 3 and 4 match, but record 6 does not match either of them, creating a transitivity violation"
+      }
+    ],
+    "primary_count": 7,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "21fd991e-7c06-47e4-af7b-3e557b9978c0",
+    "violations": [
+      {
+        "records": [
+          1,
+          2,
+          4
+        ],
+        "description": "Records 1 and 2 do not match, but both match the anchor record; however, record 4 matches both records 1 and 2"
+      },
+      {
+        "records": [
+          8,
+          10,
+          1
+        ],
+        "description": "Records 8 and 10 match each other, but neither matches record 1"
+      }
+    ],
+    "primary_count": 5,
+    "final_count": 0
+  },
+  {
+    "anchor_id": "e5c5934a-91aa-4600-93b3-d89a2c43bf05",
+    "violations": [
+      {
+        "records": [
+          1,
+          4,
+          8
+        ],
+        "description": "All pairs do not match each other despite matching the anchor record"
+      }
+    ],
+    "primary_count": 3,
+    "final_count": 0
+  }
+]

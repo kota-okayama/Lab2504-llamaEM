@@ -1,0 +1,3673 @@
+summary:
+  creation_date: '2025-09-03 08:40:53.500'
+  update_date: '2025-09-03 08:40:53.500'
+  num_of_records: 501
+  num_of_pairs:
+    2: 62
+    3: 26
+    4: 23
+    5: 9
+    6: 8
+    7: 5
+    8: 4
+    9: 1
+    10: 1
+    12: 1
+    16: 1
+  config_match: null
+  config_mismatch: null
+inf_attr:
+  bib1_title: TEXT
+  bib1_author: COMPLEMENT_JA
+  bib1_publisher: COMPLEMENT_JA
+  bib1_pubdate: COMPLEMENT_DATE
+records:
+  '4393363604':
+  - id: 741da1f3-1c04-42df-acfb-c3a5fc7d60af
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V・E・フランクル/著
+      bib1_publisher: 東京:春秋社
+      bib1_pubdate: '1993.12'
+  - id: e0b253bc-4b09-4150-aa5a-773e09fce578
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V・E・フランクル/著
+      bib1_publisher: 春秋社
+      bib1_pubdate: '1993.12'
+  - id: 530c7d1f-eccc-47a5-a38a-94f47e425ed0
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V・E・フランクル/著
+      bib1_publisher: 春秋社
+      bib1_pubdate: '1993.12'
+  - id: 96bdc158-a65e-41c2-a4a6-fac56a99e4ce
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V.E.フランクル/著
+      bib1_publisher: 春秋社
+      bib1_pubdate: '1998'
+  - id: 9d17a014-338f-4bd6-8512-513918108cd5
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V.E.フランクル/著
+      bib1_publisher: 春秋社
+      bib1_pubdate: '1993'
+  - id: 8cf4976e-3b6f-4b5d-9c47-fccd0a6f510f
+    cluster_id: '4393363604'
+    data:
+      bib1_title: それでも人生にイエスと言う
+      bib1_author: V.E.フランクル
+      bib1_publisher: 春秋社
+      bib1_pubdate: '1993'
+  '4622007304':
+  - id: 838dcf81-150b-469a-a554-bee1a77ab78e
+    cluster_id: '4622007304'
+    data:
+      bib1_title: ロマン・ロラン全集 10
+      bib1_author: ロマン・ロラン/著
+      bib1_publisher: みすず書房
+      bib1_pubdate: '1981.12'
+  - id: ed8bfe2c-be12-4f0a-82d4-7fbf8e1e6f68
+    cluster_id: '4622007304'
+    data:
+      bib1_title: ロマン・ロラン全集10 戯曲 2
+      bib1_author: ロマン・ロラン/著
+      bib1_publisher: みすず書房
+      bib1_pubdate: '1985'
+  484561832X:
+  - id: f9ff7baf-0fd1-46c8-a2f0-bbafdc9fc469
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ 知ってトクする効果的な練習法&ヒント集
+      bib1_author: 唯野 奈津実/著
+      bib1_publisher: 東京:リットーミュージック
+      bib1_pubdate: '2010.07'
+  - id: 4b45d6b2-11da-44ad-9d13-2ab2e46ed25e
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ 知ってトクする効果的な練習法&ヒント集
+      bib1_author: 唯野 奈津実
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '201007'
+  - id: a83a8074-4533-46a1-aa33-055ea1a5eaad
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ 知ってトクする効果的な練習法&ヒント集
+      bib1_author: 唯野/奈津実∥著
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '2010.7'
+  - id: 4e68e16d-9ca3-4ede-ac4d-c491a950fad5
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ-知ってトクする効果的な練習法&ヒント集
+      bib1_author: 唯野 奈津実/著
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '2010'
+  - id: f9c7c2e3-d8eb-45b2-91c3-64cc11257327
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ
+      bib1_author: 唯野 奈津実/著
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '2010.7'
+  - id: 45aa7d64-1e37-4d70-a1d3-7d1f53b2b632
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ
+      bib1_author: 唯野 奈津実/著
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '2010.7'
+  - id: ecfe82c2-95b3-4f45-81b0-3d2a93671f7a
+    cluster_id: 484561832X
+    data:
+      bib1_title: カラオケ上達100の裏ワザ 知ってトクする効果的な練習法&ヒント集
+      bib1_author: 唯野 奈津実
+      bib1_publisher: リットーミュージック
+      bib1_pubdate: '201007'
+  '4022515120':
+  - id: 0b070b1e-f863-41b9-a6b9-573cade601b9
+    cluster_id: '4022515120'
+    data:
+      bib1_title: ギガタウン
+      bib1_author: こうの 史代/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2018.1'
+  - id: 0d000ed7-429a-4664-99bc-1a544ad1f705
+    cluster_id: '4022515120'
+    data:
+      bib1_title: ギガタウン  漫符図譜
+      bib1_author: こうの 史代/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2018.01'
+  - id: 47eb0cdc-6e44-40c8-aa26-88aafeec3f78
+    cluster_id: '4022515120'
+    data:
+      bib1_title: ギガタウン
+      bib1_author: こうの 史代/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2018.1'
+  - id: 2f839622-0d15-4205-8a41-5182a5ac31ce
+    cluster_id: '4022515120'
+    data:
+      bib1_title: ギガタウン 漫符図譜
+      bib1_author: こうの 史代/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2018.01'
+  '4811324498':
+  - id: fec2b98b-cc62-42fc-8f9e-7b19cf710c13
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 3
+      bib1_author: 黒崎 惠津子/文
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2018.11'
+  - id: 07f34cd2-177f-4138-b578-6f7317c24666
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 3 点字とくらす
+      bib1_author: 黒崎 惠津子/文
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2018.11'
+  - id: 497d4cda-c45c-478d-b8e1-e076f103ef2f
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 点字とくらす 3
+      bib1_author: 黒崎/惠津子∥文
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2018.11'
+  - id: b2a01b83-caa3-45d8-b384-20eb0f54e8ad
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 3 点字とくらす
+      bib1_author: 黒崎 惠津子/文
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2018.11'
+  - id: 2381550b-3924-4d77-9dac-19305eaa975d
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 3
+      bib1_author: 黒崎 惠津子/文
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2018.11'
+  - id: 5b4bfb2a-9431-4578-b38a-e706519e6fde
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 点字とくらす 3
+      bib1_author: 黒崎/惠津子∥文
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2018.11'
+  - id: 28756d62-d5ee-458b-b26b-7ebb11b796f7
+    cluster_id: '4811324498'
+    data:
+      bib1_title: 点字はじめの一歩 3 点字とくらす
+      bib1_author: 黒崎 惠津子/文
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2018.11'
+  '4539725904':
+  - id: 88c310d1-b34b-42f0-99b4-cbf86347a8a3
+    cluster_id: '4539725904'
+    data:
+      bib1_title: 発達障害のある方と働くための教科書
+      bib1_author: 石井 京子/著
+      bib1_publisher: 東京:日本法令
+      bib1_pubdate: '2018.03'
+  - id: 688306ac-cc85-4916-adf1-26d5dd9d10e8
+    cluster_id: '4539725904'
+    data:
+      bib1_title: 発達障害のある方と働くための教科書
+      bib1_author: 石井京子/著
+      bib1_publisher: 日本法令
+      bib1_pubdate: '2018.3'
+  - id: 74ce7340-7284-45ab-95a0-ac8f167c0459
+    cluster_id: '4539725904'
+    data:
+      bib1_title: 発達障害のある方と働くための教科書
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4083214716':
+  - id: 0963e01a-952d-42c1-82df-67b43c4a490e
+    cluster_id: '4083214716'
+    data:
+      bib1_title: ラストサバイバル 〔5〕 生き残りゲーム
+      bib1_author: 大久保 開/作
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2018.11'
+  - id: 2137ebc8-41f6-40e8-baab-cacea75d59d7
+    cluster_id: '4083214716'
+    data:
+      bib1_title: ラストサバイバル [5]
+      bib1_author: 大久保 開/作
+      bib1_publisher: 集英社
+      bib1_pubdate: '2018.11'
+  - id: b1626782-08cd-4ab7-8057-ab3b3612a7ae
+    cluster_id: '4083214716'
+    data:
+      bib1_title: ラストサバイバル 〔5〕 生き残りゲーム
+      bib1_author: 大久保 開/作
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2018.11'
+  - id: f3d3ffdd-ec96-487f-8314-94619133cd36
+    cluster_id: '4083214716'
+    data:
+      bib1_title: ラストサバイバル [5]
+      bib1_author: 大久保 開/作
+      bib1_publisher: 集英社
+      bib1_pubdate: '2018.11'
+  '4591154394':
+  - id: 33833a3a-113c-44b1-b19c-2d0a0159a75e
+    cluster_id: '4591154394'
+    data:
+      bib1_title: 毎日新聞・校閲グループのミスがなくなるすごい文章術
+      bib1_author: 岩佐 義樹
+      bib1_publisher: ポプラ社
+      bib1_pubdate: '201703'
+  - id: 38825b67-2fc5-47db-b199-fb4e34fb2587
+    cluster_id: '4591154394'
+    data:
+      bib1_title: 毎日新聞・校閲グループのミスがなくなるすごい文章術
+      bib1_author: 岩佐 義樹/著
+      bib1_publisher: 東京:ポプラ社
+      bib1_pubdate: '2017.03'
+  - id: db99c725-5c7a-429f-9e8a-871edb32a696
+    cluster_id: '4591154394'
+    data:
+      bib1_title: 毎日新聞・校閲グループのミスがなくなるすごい文章術
+      bib1_author: 岩佐 義樹/著
+      bib1_publisher: 東京:ポプラ社
+      bib1_pubdate: '2017.03'
+  '4591149641':
+  - id: a2bef96c-68e4-4115-aa2c-d9cbf981212b
+    cluster_id: '4591149641'
+    data:
+      bib1_title: コーランの読み方 イスラーム思想の謎に迫る (ポプラ新書 ふ 7-1)
+      bib1_author: ブルース・ローレンス
+      bib1_publisher: ポプラ社
+      bib1_pubdate: '2016'
+  - id: 42c44f1d-5561-4b91-a102-4c7d176877db
+    cluster_id: '4591149641'
+    data:
+      bib1_title: コーランの読み方 イスラーム思想の謎に迫る
+      bib1_author: ブルース・ローレンス/著
+      bib1_publisher: 東京:ポプラ社
+      bib1_pubdate: '2016.02'
+  '4434187007':
+  - id: 5fbb4e53-091e-4b11-992a-dcb1176a859f
+    cluster_id: '4434187007'
+    data:
+      bib1_title: ダルクの日々 薬物依存者
+      bib1_author: ダルク研究会/編著
+      bib1_publisher: 知玄舎
+      bib1_pubdate: '2013.12'
+  - id: b2404e85-eeeb-423b-aa4d-45c442c427f7
+    cluster_id: '4434187007'
+    data:
+      bib1_title: ダルクの日々
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4834080056':
+  - id: d4389c00-e975-4acb-8579-4aedee8898be
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし 福音館の幼児絵本
+      bib1_author: 石津 ちひろ/文
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2013.05'
+  - id: f315020c-a72a-4127-b825-1741d3223dcd
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし-幼児絵本シリーズ
+      bib1_author: 石津 ちひろ/著
+      bib1_publisher: 福音館書店
+      bib1_pubdate: '2013.05'
+  - id: 9e6d7e9d-df35-49dd-b274-56030add90b2
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし  福音館の幼児絵本
+      bib1_author: 石津 ちひろ/文
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2013.05'
+  - id: 0fb7e6d9-6713-46b0-a980-b02135df5705
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし 福音館の幼児絵本
+      bib1_author: 石津 ちひろ/文
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2013.05'
+  - id: 1bc098d5-951b-430a-9776-d301960c3bf5
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: 43e62a9a-f6cc-4218-8116-24e31bc29666
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし 幼児絵本シリーズ
+      bib1_author: 石津 ちひろ/著
+      bib1_publisher: ''
+      bib1_pubdate: '2013'
+  - id: 31421d22-d0f1-4c87-b0d1-547bbd1e77eb
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし 福音館の幼児絵本
+      bib1_author: 石津 ちひろ/文
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2013.05'
+  - id: f251d6ad-fa2d-4ea0-a565-efd69336071b
+    cluster_id: '4834080056'
+    data:
+      bib1_title: おかしなおかし 福音館の幼児絵本
+      bib1_author: 石津 ちひろ/文
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2013.05'
+  '4062127385':
+  - id: 71a8ce29-0051-4052-a709-83ac5fcc284e
+    cluster_id: '4062127385'
+    data:
+      bib1_title: 傷口にはウオッカ
+      bib1_author: 大道 珠貴/著
+      bib1_publisher: ''
+      bib1_pubdate: '2005.1'
+  - id: e0bcf86c-64d5-44d1-9dce-176bff2762ec
+    cluster_id: '4062127385'
+    data:
+      bib1_title: 傷口にはウオッカ
+      bib1_author: 大道 珠貴/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2005.01'
+  - id: e2d74881-4182-435c-90f0-44978ebc9eba
+    cluster_id: '4062127385'
+    data:
+      bib1_title: 傷口にはウオッカ
+      bib1_author: 大道 珠貴/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2005.01'
+  '4130842021':
+  - id: 52980895-d08c-47e4-acee-fdbd30a9b8cb
+    cluster_id: '4130842021'
+    data:
+      bib1_title: 中國繪畫總合圖録 3編第2卷
+      bib1_author: ''
+      bib1_publisher: 東京大学出版会
+      bib1_pubdate: '2014.6'
+  - id: 2deaccf0-87a3-41b0-93cf-767cfe6c26ca
+    cluster_id: '4130842021'
+    data:
+      bib1_title: 中國繪畫總合圖録 3編第2卷
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4254500289':
+  - id: b7bcb311-b62d-49d3-9aad-1d13210636ff
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3
+      bib1_author: 竹内勉/編著
+      bib1_publisher: 朝倉書店
+      bib1_pubdate: '2018.5'
+  - id: 258c79d6-f594-4a55-abf9-7daa7bf99b34
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3 関西・中国・四国・九州
+      bib1_author: 竹内 勉/編著
+      bib1_publisher: 東京:朝倉書店
+      bib1_pubdate: '2018.05'
+  - id: f408bad7-4554-49e4-9730-7200a89c93a7
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3
+      bib1_author: 竹内 勉/編著
+      bib1_publisher: 朝倉書店
+      bib1_pubdate: '2018.5'
+  - id: 47d80e18-ac76-481c-a279-889fe943dc2d
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3
+      bib1_author: 竹内 勉/編著
+      bib1_publisher: 朝倉書店
+      bib1_pubdate: '2018.5'
+  - id: 18c8b37e-a144-4034-950f-d995a3be7a7e
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3 関西・中国・四国・九州
+      bib1_author: 竹内 勉/編著
+      bib1_publisher: 東京:朝倉書店
+      bib1_pubdate: '2018.05'
+  - id: 319a3ffe-8b92-4d6f-96e4-f686aacfbc5b
+    cluster_id: '4254500289'
+    data:
+      bib1_title: 日本民謡事典 3 関西・中国・四国・九州
+      bib1_author: 竹内 勉/編著
+      bib1_publisher: 東京:朝倉書店
+      bib1_pubdate: '2018.05'
+  '4396316763':
+  - id: c94db262-9cc3-4075-b1ac-245719ecc637
+    cluster_id: '4396316763'
+    data:
+      bib1_title: 西郷の貌 新発見の古写真が暴いた明治政府の偽造史 (「禁断の歴史」シリーズ 祥伝社文庫 か 23-7)
+      bib1_author: 加治 将一
+      bib1_publisher: 祥伝社
+      bib1_pubdate: '2015'
+  - id: 9c747766-15d9-4078-9c64-24c5108beacf
+    cluster_id: '4396316763'
+    data:
+      bib1_title: 西郷の貌 新発見の古写真が暴いた明治政府の偽造史 (「禁断の歴史」シリーズ 祥伝社文庫 か 23-7)
+      bib1_author: 加治 将一
+      bib1_publisher: 祥伝社
+      bib1_pubdate: '2015'
+  489308755X:
+  - id: 7e28f8d7-ba12-4159-920f-1885f5910a4f
+    cluster_id: 489308755X
+    data:
+      bib1_title: えっ!?パンダは肉が大好きだった!! いきものたちの不思議な生態
+      bib1_author: 吉村 卓三/著
+      bib1_publisher: 東京:ブックマン社
+      bib1_pubdate: '2011.08'
+  - id: a1e599fd-a164-4f78-b793-2f5744fd31f7
+    cluster_id: 489308755X
+    data:
+      bib1_title: えっ!?パンダは肉が大好きだった!! いきものたちの不思議な生態
+      bib1_author: 吉村 卓三/著
+      bib1_publisher: 東京:ブックマン社
+      bib1_pubdate: '2011.08'
+  '4391131803':
+  - id: cfc78290-0b57-4851-ba32-2532bbfb990d
+    cluster_id: '4391131803'
+    data:
+      bib1_title: 女性の心の病気を治す本
+      bib1_author: 山田 和男(1967~
+      bib1_publisher: 主婦と生活社
+      bib1_pubdate: '200604'
+  - id: 6e379616-d33e-46c2-af1d-1e59e9edac79
+    cluster_id: '4391131803'
+    data:
+      bib1_title: 女性の心の病気を治す本
+      bib1_author: 山田 和男/著
+      bib1_publisher: 東京:主婦と生活社
+      bib1_pubdate: '2006.04'
+  '4484002043':
+  - id: f21ebddc-6b78-44d3-b732-26ebdb29961f
+    cluster_id: '4484002043'
+    data:
+      bib1_title: 樽とオークに魅せられて 森の王の恵
+      bib1_author: 加藤 定彦/著
+      bib1_publisher: TBSブリタニカ
+      bib1_pubdate: '2000.3'
+  - id: 9edb183e-aed9-42f1-82a4-ed41157c1240
+    cluster_id: '4484002043'
+    data:
+      bib1_title: '樽とオークに魅せられて '
+      bib1_author: 加藤 定彦/著
+      bib1_publisher: ''
+      bib1_pubdate: '2002'
+  - id: 6466d545-858a-424e-a239-69a223ad87f3
+    cluster_id: '4484002043'
+    data:
+      bib1_title: 樽とオークに魅せられて
+      bib1_author: 加藤 定彦/著
+      bib1_publisher: TBSブリタニカ
+      bib1_pubdate: '2000.3'
+  '4473031292':
+  - id: a523442b-908e-467a-97b7-bd3ae4af44cd
+    cluster_id: '4473031292'
+    data:
+      bib1_title: 能にアクセス (劇場に行こう)
+      bib1_author: 井上 由理子
+      bib1_publisher: 淡交社
+      bib1_pubdate: '200312'
+  - id: 833090ea-9729-46fb-b9bc-673f7ce3a119
+    cluster_id: '4473031292'
+    data:
+      bib1_title: 能にアクセス [劇場に行こ]
+      bib1_author: 井上 由理子/著
+      bib1_publisher: 淡交社
+      bib1_pubdate: '2003.12'
+  - id: 953c0e3a-e547-492d-b3f7-e79a44e02bf9
+    cluster_id: '4473031292'
+    data:
+      bib1_title: 能にアクセス 劇場に行こう
+      bib1_author: 井上 由理子/著
+      bib1_publisher: 京都:淡交社
+      bib1_pubdate: '2003.12'
+  '4022736313':
+  - id: d4b30bea-e872-43bd-a24a-35a15e248e09
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい 朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.09'
+  - id: c65fa4bf-0733-4401-b8e2-4c35af3d0606
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい (朝日新書)
+      bib1_author: 井上 章一
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '201509'
+  - id: db3cd6c9-bd42-49e9-8a7c-f286daafbf88
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい [朝日新書] (531)
+      bib1_author: 井上 章一/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.9'
+  - id: a6c87cca-977e-4be0-bda8-d7075db627f9
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい (朝日新書 531)
+      bib1_author: 井上 章一
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015'
+  - id: b58213d9-df02-4352-bde0-6c6c7d6703f4
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい
+      bib1_author: 井上/章一∥著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.9'
+  - id: 23865258-dded-4b98-8624-b6617d699cf0
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい (朝日新書)
+      bib1_author: 井上 章一
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '201509'
+  - id: 934396ed-686b-4fec-915e-515693f618d2
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい
+      bib1_author: 井上/章一∥著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.9'
+  - id: 65588e71-84cf-4554-b292-2b5395559d34
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい  朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.09'
+  - id: aea7fe87-9b3b-42bb-8e4b-c0456782a6a0
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい (朝日新書 531)
+      bib1_author: 井上 章一
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015'
+  - id: 1b3e3157-882e-409a-b5e9-c8b38c6c75b2
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい 朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.09'
+  - id: 6fe49f80-0f57-4da2-b5eb-b9580c7c86d0
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい 朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.09'
+  - id: 9e6d529f-683d-4c72-9226-216fc0575b8c
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい 朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.09'
+  - id: dbef3efc-2321-4ba0-89c5-a25e18fad39b
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい 朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015'
+  - id: fda9f023-0a65-48c2-a82a-4c8a5340e313
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい
+      bib1_author: 井上 章一/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.9'
+  - id: 0907d877-0e40-4758-bd7b-e73f11d488b8
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい
+      bib1_author: 井上 章一/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.9'
+  - id: 9a0f306e-81b7-423b-9013-167c192a82e7
+    cluster_id: '4022736313'
+    data:
+      bib1_title: 京都ぎらい-朝日新書 531
+      bib1_author: 井上 章一/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2015.09'
+  '4062121182':
+  - id: 231b58b9-d84e-4583-8bb3-0c0d86e00efd
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2003.10'
+  - id: c2a39638-fd52-4f31-b703-c824ca183df4
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: ''
+      bib1_pubdate: '2003'
+  - id: 7ffe30bc-e207-4ad1-9b9e-5feb9fe123f1
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子
+      bib1_publisher: 講談社
+      bib1_pubdate: '200310'
+  - id: c671635b-f6e5-4e1c-842c-9d5e6f943623
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2003.10'
+  - id: 2cb72352-0851-4854-aace-4ba9490f4ec8
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2003'
+  - id: 4bbdbece-e29c-4a50-8eb7-658b0e9f9b04
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2003.10'
+  - id: 7abd3903-89df-4d8e-ac5e-84058ab3e901
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2003.10'
+  - id: 80645d0b-96b3-42e9-a0af-deb7334242e2
+    cluster_id: '4062121182'
+    data:
+      bib1_title: 負け犬の遠吠え
+      bib1_author: 酒井 順子/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2003.10'
+  '4413009541':
+  - id: b0f0c679-0d74-4723-85b4-f94e1dcd89c6
+    cluster_id: '4413009541'
+    data:
+      bib1_title: 「2°Cの違い」を知る絵本 身近な「温暖化」も、地球の「温暖化」も
+      bib1_author: 佐伯 平二/文
+      bib1_publisher: 東京:青春出版社
+      bib1_pubdate: '2008.06'
+  - id: 2440f41d-33d1-46e0-bb46-f4748dee9103
+    cluster_id: '4413009541'
+    data:
+      bib1_title: 「2°Cの違い」を知る絵本 身近な「温暖化」も、地球の「温暖化」も
+      bib1_author: 佐伯 平二/文
+      bib1_publisher: 東京:青春出版社
+      bib1_pubdate: '2008.06'
+  - id: 99a4164e-501d-41e3-9d1b-60e516c9a902
+    cluster_id: '4413009541'
+    data:
+      bib1_title: 「2°Cの違い」を知る絵本  身近な「温暖化」も、地球の「温暖化」も
+      bib1_author: 佐伯 平二/文
+      bib1_publisher: 東京:青春出版社
+      bib1_pubdate: '2008.06'
+  - id: 5317c7c8-c939-44cd-a718-f7e201dae304
+    cluster_id: '4413009541'
+    data:
+      bib1_title: 「2°Cの違い」を知る絵本 身近な「温暖化」も、地球の「温暖化」も
+      bib1_author: 佐伯 平二/文
+      bib1_publisher: 東京:青春出版社
+      bib1_pubdate: '2008.06'
+  '4062185946':
+  - id: b2af2a51-20e8-4a6f-8dd4-f2aaa20c1674
+    cluster_id: '4062185946'
+    data:
+      bib1_title: 尾根を渡る風 駐在刑事
+      bib1_author: 笹本 稜平/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2013.11'
+  - id: 108343d6-661a-4907-af26-6b6480044f63
+    cluster_id: '4062185946'
+    data:
+      bib1_title: 尾根を渡る風 駐在刑事
+      bib1_author: 笹本 稜平/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2013.11'
+  - id: ac8096fe-93fc-4856-b409-88f2a61082de
+    cluster_id: '4062185946'
+    data:
+      bib1_title: 尾根を渡る風 駐在刑事
+      bib1_author: 笹本 稜平/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2013.11'
+  - id: 40b59498-79b4-40b4-a303-305c36bb851b
+    cluster_id: '4062185946'
+    data:
+      bib1_title: 尾根を渡る風  駐在刑事
+      bib1_author: 笹本 稜平/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2013.11'
+  - id: d6667330-18bf-418a-bd9e-77e63f096e18
+    cluster_id: '4062185946'
+    data:
+      bib1_title: 尾根を渡る風 駐在刑事
+      bib1_author: 笹本 稜平/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2013.11'
+  458283759X:
+  - id: 6657bc84-d729-48cf-ba65-d124742fd132
+    cluster_id: 458283759X
+    data:
+      bib1_title: 結婚
+      bib1_author: 末井 昭/著
+      bib1_publisher: 東京:平凡社
+      bib1_pubdate: '2017.05'
+  - id: f39a7af2-c486-4aeb-a33d-962ddfbaa359
+    cluster_id: 458283759X
+    data:
+      bib1_title: 結婚
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4044146047':
+  - id: 19dd4966-14e6-414d-9b37-ebadb83723ff
+    cluster_id: '4044146047'
+    data:
+      bib1_title: '間違いだらけの仲裁人 '
+      bib1_author: 神坂 一/著
+      bib1_publisher: 角川書店
+      bib1_pubdate: '1995'
+  - id: 59d9c12d-91c0-44ca-bd0a-c09115257e8e
+    cluster_id: '4044146047'
+    data:
+      bib1_title: 間違いだらけの仲裁人(メディエター) 日帰りクエ [角川文庫]
+      bib1_author: 神坂 一/[著]
+      bib1_publisher: 角川書店
+      bib1_pubdate: '1995.4'
+  - id: f348ca93-5caf-456e-8933-eeb78279bc69
+    cluster_id: '4044146047'
+    data:
+      bib1_title: 間違いだらけの仲裁人(メディエター) 日帰りクエスト 4
+      bib1_author: 神坂 一/〔著〕
+      bib1_publisher: 東京:角川書店
+      bib1_pubdate: '1995.04'
+  '4487714850':
+  - id: 91812804-3a15-4f96-a657-41cdfd76c59c
+    cluster_id: '4487714850'
+    data:
+      bib1_title: 新現代図書館学講座 15 コミュニケーション論
+      bib1_author: 中森 強/編著
+      bib1_publisher: 東京:東京書籍
+      bib1_pubdate: '1998.02'
+  - id: d2f2f639-a06a-44e3-97b3-84b96fb6e1e6
+    cluster_id: '4487714850'
+    data:
+      bib1_title: 新現代図書館学講座 15 コミュニケーション論
+      bib1_author: ''
+      bib1_publisher: 東京:東京書籍
+      bib1_pubdate: '1998.02'
+  - id: 066cf379-da55-4bdf-a142-cd9ab9c83307
+    cluster_id: '4487714850'
+    data:
+      bib1_title: 新現代図書館学講座 15
+      bib1_author: ''
+      bib1_publisher: 東京書籍
+      bib1_pubdate: '1998.2'
+  '4582490018':
+  - id: 4f581593-b589-43c9-a616-45d5b2548a7c
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1
+      bib1_author: ''
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2003.10'
+  - id: 0eb1c5c7-f019-41bc-997d-a653663a803d
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1 北海道の地名
+      bib1_author: ''
+      bib1_publisher: 東京:平凡社
+      bib1_pubdate: '2003.10'
+  - id: 11a9240e-3c12-4d3c-a9b1-2a4bbb5d47be
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1 北海道の地名
+      bib1_author: ''
+      bib1_publisher: 東京:平凡社
+      bib1_pubdate: '2003.10'
+  - id: 4957818d-1c1a-4643-a22b-7edd67c907f2
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1
+      bib1_author: ''
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2003'
+  - id: 6999c921-ee3b-4c89-9503-89bb8be0ddaf
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系
+      bib1_author: ''
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2003.10'
+  - id: 0391a880-dc6e-4ea6-8f49-b1b147b6b7cd
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1
+      bib1_author: ''
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2003'
+  - id: a100df06-d888-4b5a-81a8-f3cba7a94a26
+    cluster_id: '4582490018'
+    data:
+      bib1_title: 日本歴史地名大系 1 北海道の地名
+      bib1_author: ''
+      bib1_publisher: 東京:平凡社
+      bib1_pubdate: '2003.10'
+  '4396338953':
+  - id: b1a7a219-4a34-4228-970f-e2ca89266023
+    cluster_id: '4396338953'
+    data:
+      bib1_title: 青不動 風烈廻り与力・青柳剣一郎 26
+      bib1_author: 小杉 健治/著
+      bib1_publisher: 東京:祥伝社
+      bib1_pubdate: '2013.12'
+  - id: 7f389789-eb90-47ee-8b63-42ba6a2d690e
+    cluster_id: '4396338953'
+    data:
+      bib1_title: 青不動  長編時代小説
+      bib1_author: 小杉 健治/著
+      bib1_publisher: 東京:祥伝社
+      bib1_pubdate: '2013.12'
+  '4344009029':
+  - id: ee316e82-5a82-417a-bbb4-7a9590731a3e
+    cluster_id: '4344009029'
+    data:
+      bib1_title: 闇が呼んでいる Gentosha novels
+      bib1_author: 赤川 次郎/著
+      bib1_publisher: 東京:幻冬舎
+      bib1_pubdate: '2001.10'
+  - id: 89d123ea-8224-40ca-875c-73b59b17eea4
+    cluster_id: '4344009029'
+    data:
+      bib1_title: 闇が呼んでいる Gentosha novels
+      bib1_author: 赤川 次郎/著
+      bib1_publisher: 東京:幻冬舎
+      bib1_pubdate: '2001.10'
+  - id: 3a974ba2-051f-4487-8030-18d9ab459aec
+    cluster_id: '4344009029'
+    data:
+      bib1_title: 闇が呼んでいる
+      bib1_author: 赤川/次郎∥著
+      bib1_publisher: 幻冬舎
+      bib1_pubdate: '2001.10'
+  - id: 54fb0a9b-5659-40e2-b39b-e34935c01b23
+    cluster_id: '4344009029'
+    data:
+      bib1_title: 闇が呼んでいる Gentosha novels
+      bib1_author: 赤川 次郎/著
+      bib1_publisher: 東京:幻冬舎
+      bib1_pubdate: '2001.10'
+  '4864910901':
+  - id: 0e16f836-d7a5-4992-82fd-85d97dbb4bab
+    cluster_id: '4864910901'
+    data:
+      bib1_title: 翡翠のクローザー
+      bib1_author: アリソン・ノエル/著
+      bib1_publisher: ヴィレッジブックス
+      bib1_pubdate: '2013.10'
+  - id: 4e1b3719-9884-41c3-8345-a4dad8fc5b06
+    cluster_id: '4864910901'
+    data:
+      bib1_title: 翡翠のクローザー
+      bib1_author: アリソン・ノエル/著
+      bib1_publisher: ヴィレッジブックス
+      bib1_pubdate: '2013.10'
+  '4894283662':
+  - id: 906d7460-c496-4a36-b628-f377e132caba
+    cluster_id: '4894283662'
+    data:
+      bib1_title: 子どもが楽しむ読み聞かせ 絵本 はとも
+      bib1_author: 徳永 満理/著
+      bib1_publisher: フォーラム・A
+      bib1_pubdate: '2004.8'
+  - id: e2d8fb53-1caf-4e9e-8590-2b72afad52b4
+    cluster_id: '4894283662'
+    data:
+      bib1_title: 子どもが楽しむ読み聞かせ 絵本はともだち
+      bib1_author: 徳永 満理/著
+      bib1_publisher: 大阪:フォーラム・A
+      bib1_pubdate: '2004.08'
+  '4295001538':
+  - id: 6c056da7-671a-42e3-b7a5-c3ed9c1e4616
+    cluster_id: '4295001538'
+    data:
+      bib1_title: マンガでわかる人工知能
+      bib1_author: 藤木 俊明/著
+      bib1_publisher: インプレス
+      bib1_pubdate: '2017.7'
+  - id: b2a6e550-4922-449e-b583-b3e92409a5b9
+    cluster_id: '4295001538'
+    data:
+      bib1_title: マンガでわかる人工知能
+      bib1_author: 藤木 俊明/著
+      bib1_publisher: インプレス
+      bib1_pubdate: '2017.7'
+  '4041007011':
+  - id: 7256107a-0dae-49e9-9372-096e12392926
+    cluster_id: '4041007011'
+    data:
+      bib1_title: たけくらべ・にごりえ [角川文庫]
+      bib1_author: 樋口 一葉/[著]
+      bib1_publisher: 角川書店
+      bib1_pubdate: '1968.7'
+  - id: ff5c2d36-1c2b-4cca-b54a-2aa657651529
+    cluster_id: '4041007011'
+    data:
+      bib1_title: たけくらべ・にごりえ 改版
+      bib1_author: 樋口 一葉/〔著〕
+      bib1_publisher: 東京:角川書店
+      bib1_pubdate: '1992'
+  '4811322118':
+  - id: 88c7fd8e-412f-4d2e-ba59-20aefb3bf7c8
+    cluster_id: '4811322118'
+    data:
+      bib1_title: ぼくが5歳の子ども兵士だったとき 内戦のコンゴで
+      bib1_author: ジェシカ・ディー・ハンフリーズ/作
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2015.07'
+  - id: d5c7f737-f7ed-4b68-b3e0-9b8798bf9289
+    cluster_id: '4811322118'
+    data:
+      bib1_title: ぼくが5歳の子ども兵士だったとき 内戦のコンゴで
+      bib1_author: ジェシカ・ディー・ハンフリーズ/作
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2015.07'
+  - id: a9392576-a293-400f-8bfc-81aa1102029b
+    cluster_id: '4811322118'
+    data:
+      bib1_title: ぼくが5歳の子ども兵士だったとき 内戦のコンゴで
+      bib1_author: ジェシカ・ディー・ハンフリーズ/著
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2015'
+  - id: 1904c16f-7f17-49a8-995a-b8054d9ce292
+    cluster_id: '4811322118'
+    data:
+      bib1_title: ぼくが5歳の子ども兵士だったとき 内戦のコンゴで
+      bib1_author: ジェシカ・ディー・ハンフリーズ∥作
+      bib1_publisher: 汐文社
+      bib1_pubdate: '2015.7'
+  - id: 306e7411-aed2-4f40-a827-cae452916a7d
+    cluster_id: '4811322118'
+    data:
+      bib1_title: ぼくが5歳の子ども兵士だったとき 内戦のコンゴで
+      bib1_author: ジェシカ・ディー・ハンフリーズ/作
+      bib1_publisher: 東京:汐文社
+      bib1_pubdate: '2015.07'
+  '4001105837':
+  - id: 77decec3-3094-445e-b0f8-502eae0e89be
+    cluster_id: '4001105837'
+    data:
+      bib1_title: アラネア あるクモのぼうけん
+      bib1_author: J.ワグナー/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '1979'
+  - id: 215a634f-7029-4a5d-80b6-38002ee07bbb
+    cluster_id: '4001105837'
+    data:
+      bib1_title: アラネア あるクモのぼうけん
+      bib1_author: J.ワグナー/文
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '1979.02'
+  '4000253522':
+  - id: 778f29de-70a5-40ef-bd71-759bf3e47c86
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る老いてこそ始まる
+      bib1_author: 日野原 重明/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2002.10'
+  - id: 9e42d779-6a1b-467a-b79b-4f46a9d37d0e
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る 老いてこそ始まる
+      bib1_author: 日野原 重明
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2002'
+  - id: 9aefa68e-8a95-44b5-a733-7f0ddf6a14d0
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る老いてこそ始まる
+      bib1_author: 日野原 重明/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2002'
+  - id: 43ce7b97-95fa-4c2e-8bfc-aa44b9fe5b18
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る老いてこそ始まる
+      bib1_author: 日野原/重明∥著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2002.10'
+  - id: 4c3d99e2-7b73-4150-8d08-67c46252e565
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る老いてこそ始まる
+      bib1_author: 日野原 重明/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2002.10'
+  - id: 62e45f00-3991-4d85-8fbb-f9beaa3d15f4
+    cluster_id: '4000253522'
+    data:
+      bib1_title: 病んでこそ知る老いてこそ始まる
+      bib1_author: 日野原 重明/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2002.10'
+  '4480068937':
+  - id: 22c15778-330b-40b0-82bb-e8d0d85db827
+    cluster_id: '4480068937'
+    data:
+      bib1_title: 鴨長明 自由のここ [ ちくま 新書] (1187)
+      bib1_author: 鈴木貞美/著
+      bib1_publisher: 筑摩書房
+      bib1_pubdate: '2016.5'
+  - id: 1fae7696-9f44-4d60-a533-8d590340f769
+    cluster_id: '4480068937'
+    data:
+      bib1_title: 鴨長明 自由のこころ
+      bib1_author: 鈴木 貞美/著
+      bib1_publisher: 東京:筑摩書房
+      bib1_pubdate: '2016.05'
+  - id: 68de6682-a6ef-4f50-bde5-62964fe93b69
+    cluster_id: '4480068937'
+    data:
+      bib1_title: 鴨長明 自由のこころ (ちくま新書 1187)
+      bib1_author: 鈴木 貞美
+      bib1_publisher: 筑摩書房
+      bib1_pubdate: '2016'
+  '4944113277':
+  - id: 76ff99ba-4949-4cf9-8c05-9929e6bdb12d
+    cluster_id: '4944113277'
+    data:
+      bib1_title: 君が代と万歳 新版
+      bib1_author: 和田 信二郎/著
+      bib1_publisher: 東京:ミュージアム図書
+      bib1_pubdate: '1998.07'
+  - id: 0732dd8f-f1e9-47e3-b953-1d2d83e3c349
+    cluster_id: '4944113277'
+    data:
+      bib1_title: 君が代と万歳
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4816708324':
+  - id: 2e00d575-3067-4f9d-a77b-e68bfdd8b421
+    cluster_id: '4816708324'
+    data:
+      bib1_title: いのちをいただく 紙しばい
+      bib1_author: 内田 美智子/文
+      bib1_publisher: 福岡:西日本新聞社
+      bib1_pubdate: '2011'
+  - id: 50be3086-7d37-47ef-b393-df3841dc5a7a
+    cluster_id: '4816708324'
+    data:
+      bib1_title: いのちをいただく 紙しばい
+      bib1_author: 内田 美智子/文
+      bib1_publisher: 福岡:西日本新聞社
+      bib1_pubdate: '2011'
+  - id: 52a05163-6e2a-4a76-80d8-35fe97131c3f
+    cluster_id: '4816708324'
+    data:
+      bib1_title: いのちをいただく 紙しばい
+      bib1_author: 内田 美智子/文
+      bib1_publisher: 福岡:西日本新聞社
+      bib1_pubdate: '2011'
+  - id: 61507e8a-8da9-4e82-88b6-e36934bf8a15
+    cluster_id: '4816708324'
+    data:
+      bib1_title: いのちをいただく
+      bib1_author: 内田 美智子/文
+      bib1_publisher: 西日本新聞社
+      bib1_pubdate: c2011
+  '4883818314':
+  - id: 0db31332-c721-4fe6-a69a-3bc519c5a7c4
+    cluster_id: '4883818314'
+    data:
+      bib1_title: さくら色 好きです、先輩
+      bib1_author: 桜 ひなた/著
+      bib1_publisher: 東京:スターツ出版
+      bib1_pubdate: '2014.03'
+  - id: 4de5b423-9846-49af-9f3c-682e78e0ef6b
+    cluster_id: '4883818314'
+    data:
+      bib1_title: さくら色 好きです、先輩
+      bib1_author: 桜 ひなた/著
+      bib1_publisher: 東京:スターツ出版
+      bib1_pubdate: '2014.03'
+  '4120040976':
+  - id: 0ce751a4-7921-4b12-a35d-db163db839ef
+    cluster_id: '4120040976'
+    data:
+      bib1_title: 深重の橋 上
+      bib1_author: 澤田 ふじ子/著
+      bib1_publisher: 中央公論新社
+      bib1_pubdate: '2010.2'
+  - id: 5a0c986b-0a0e-405b-adbd-1a5a3d8f1f5c
+    cluster_id: '4120040976'
+    data:
+      bib1_title: 深重の橋 上
+      bib1_author: 澤田 ふじ子/著
+      bib1_publisher: 東京:中央公論新社
+      bib1_pubdate: '2010.02'
+  - id: 516dc7ab-f6c7-41de-951c-93f3c3aca6b1
+    cluster_id: '4120040976'
+    data:
+      bib1_title: 深重の橋 上
+      bib1_author: 澤田 ふじ子/著
+      bib1_publisher: 東京:中央公論新社
+      bib1_pubdate: '2010.02'
+  - id: d5de1352-2020-41b8-9fd8-128ec1dafcfe
+    cluster_id: '4120040976'
+    data:
+      bib1_title: 深重の橋 上
+      bib1_author: 澤田 ふじ子/著
+      bib1_publisher: 東京:中央公論新社
+      bib1_pubdate: '2010.02'
+  '4140885416':
+  - id: 6e7c8b57-d50d-488f-b9c2-7f1ffed1b2a8
+    cluster_id: '4140885416'
+    data:
+      bib1_title: 絶滅の人類史 なぜ「私たち」が生き延びたのか (NHK出版新書 541)
+      bib1_author: 更科 功
+      bib1_publisher: NHK出版
+      bib1_pubdate: '2018'
+  - id: 198252c4-3f84-4c39-b416-6a9b70dbd76b
+    cluster_id: '4140885416'
+    data:
+      bib1_title: 絶滅の人類史 なぜ「私たち」が生き延びたのか
+      bib1_author: 更科 功/著
+      bib1_publisher: NHK出版
+      bib1_pubdate: '2018.01'
+  - id: a207fc2f-4f50-4ca2-920e-bc436622840a
+    cluster_id: '4140885416'
+    data:
+      bib1_title: 絶滅の人類史 なぜ「私たち」が生き延びたのか
+      bib1_author: 更科/功∥著
+      bib1_publisher: NHK出版
+      bib1_pubdate: '2018.1'
+  '4582858473':
+  - id: e1810ddf-ca83-4235-9887-9dafa59ebb0f
+    cluster_id: '4582858473'
+    data:
+      bib1_title: 暮らしのなかのニセ科学 平凡社新書 847
+      bib1_author: 左巻 健男/著
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2017.06'
+  - id: 7b4e0215-a9fd-4975-9f24-0e7bce009e48
+    cluster_id: '4582858473'
+    data:
+      bib1_title: 暮らしのなかのニセ科学
+      bib1_author: 左巻/健男∥著
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2017.6'
+  - id: 1ea97b4e-7265-4218-94bf-9f3c1dadb5ae
+    cluster_id: '4582858473'
+    data:
+      bib1_title: 暮らしのなかのニセ科学 [平凡社新書] (847)
+      bib1_author: 左巻健男/著
+      bib1_publisher: 平凡社
+      bib1_pubdate: '2017.6'
+  - id: af7822f8-cd6b-4eee-b639-dcc5056a5b22
+    cluster_id: '4582858473'
+    data:
+      bib1_title: 暮らしのなかのニセ科学
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  415207924X:
+  - id: 40d6dfa4-5ee6-4870-bdf0-aa5453a40eaa
+    cluster_id: 415207924X
+    data:
+      bib1_title: 殺害者のK
+      bib1_author: スー・グラフトン/著
+      bib1_publisher: ''
+      bib1_pubdate: '1995.06'
+  - id: 5c4dd7b8-df27-485b-8654-42f7231fa43e
+    cluster_id: 415207924X
+    data:
+      bib1_title: 殺害者のK
+      bib1_author: スー・グラフトン/著
+      bib1_publisher: ''
+      bib1_pubdate: '1995.06'
+  - id: 3b012165-3f5e-47e9-81ea-713366f7bdb6
+    cluster_id: 415207924X
+    data:
+      bib1_title: 殺害者のK
+      bib1_author: スー・グラフトン/著
+      bib1_publisher: ''
+      bib1_pubdate: '1995.06'
+  - id: 1d2e8e46-5b59-4970-924b-4c94ab060881
+    cluster_id: 415207924X
+    data:
+      bib1_title: 殺害者のK
+      bib1_author: スー・グラフトン/著
+      bib1_publisher: ''
+      bib1_pubdate: '1995.06'
+  '4810409805':
+  - id: fd7c2a09-3ae8-4e6b-876a-4d7f7e3f4ba9
+    cluster_id: '4810409805'
+    data:
+      bib1_title: ビジュアル博物館 第22巻 航空機
+      bib1_author: リリーフ・システムズ/訳
+      bib1_publisher: 京都:同朋舎出版
+      bib1_pubdate: '1991.11'
+  - id: e92d7b81-19b0-4b8a-a0be-914b887af929
+    cluster_id: '4810409805'
+    data:
+      bib1_title: ビジュアル博物館 第22巻
+      bib1_author: アンドリュー・ナハム/著
+      bib1_publisher: 京都:同朋舎出版
+      bib1_pubdate: '1993'
+  '4791761316':
+  - id: 7496685d-0229-495c-9a2c-2335be1d94e6
+    cluster_id: '4791761316'
+    data:
+      bib1_title: 国家と祭祀 国家神道の
+      bib1_author: 子安 宣邦/著
+      bib1_publisher: 青土社
+      bib1_pubdate: '2004.7'
+  - id: e58acaf4-8276-4588-b232-e06c51671017
+    cluster_id: '4791761316'
+    data:
+      bib1_title: 国家と祭祀 国家神道の現在
+      bib1_author: 子安 宣邦/著
+      bib1_publisher: 東京:青土社
+      bib1_pubdate: '2004.07'
+  '4816366865':
+  - id: b4506633-d573-4b94-a42d-8a767b1947a0
+    cluster_id: '4816366865'
+    data:
+      bib1_title: これならできる!DIYでリフォーム&メンテナンス
+      bib1_author: 山田 芳照/著
+      bib1_publisher: 東京:ナツメ社
+      bib1_pubdate: '2019.08'
+  - id: b419d9fc-b2fb-4dec-91f4-4ff3e2f916ff
+    cluster_id: '4816366865'
+    data:
+      bib1_title: これならできる!DIYでリフォーム&メンテナンス
+      bib1_author: 山田/芳照∥著
+      bib1_publisher: ナツメ社
+      bib1_pubdate: '2019.8'
+  - id: a1aa342c-131f-4926-9c75-4b9c7b61f380
+    cluster_id: '4816366865'
+    data:
+      bib1_title: これならできる!DIYでリフォーム&メンテナンス
+      bib1_author: 山田 芳照/著
+      bib1_publisher: 東京:ナツメ社
+      bib1_pubdate: '2019.08'
+  - id: 457fbabb-bbc8-49db-be14-6f5cc1925239
+    cluster_id: '4816366865'
+    data:
+      bib1_title: これならできる!DIYでリフォーム&メンテナンス
+      bib1_author: 山田 芳照/著
+      bib1_publisher: ナツメ社
+      bib1_pubdate: '2019.8'
+  - id: 65a0a405-c20a-4ac6-aa49-1cf63968e36a
+    cluster_id: '4816366865'
+    data:
+      bib1_title: これならできる!DIYでリフォーム&メンテナンス
+      bib1_author: 山田 芳照/著
+      bib1_publisher: ナツメ社
+      bib1_pubdate: '2019.8'
+  '4074270811':
+  - id: 107db449-ada0-4752-bb40-a131bfa55e49
+    cluster_id: '4074270811'
+    data:
+      bib1_title: 赤ちゃんが必ずかかる病気&ケア 写真とイラストでよくわかる
+      bib1_author: ''
+      bib1_publisher: 東京:主婦の友社
+      bib1_pubdate: '2017.11'
+  - id: 50d5bef1-ec76-4c29-9bd5-4c7b94e4cb21
+    cluster_id: '4074270811'
+    data:
+      bib1_title: 赤ちゃんが必ずかかる病気&ケア 写真とイラストでよくわかる (主婦の友生活シリーズ)
+      bib1_author: ''
+      bib1_publisher: 主婦の友社
+      bib1_pubdate: '2017'
+  438532171X:
+  - id: ac11651a-7fd9-46f3-bc0b-69130842f6d5
+    cluster_id: 438532171X
+    data:
+      bib1_title: Q&Aドメスティック・バイオレンス法児童虐待防止法解説 第2-SanseidoLawCapsule
+      bib1_author: 山田 秀雄/編著
+      bib1_publisher: 三省堂
+      bib1_pubdate: '2004'
+  - id: 1094aff1-2cf6-484d-90cd-6821106879f0
+    cluster_id: 438532171X
+    data:
+      bib1_title: Q&Aドメスティック・バイオレンス法児童虐待防止法解説 第2版
+      bib1_author: 山田 秀雄/編著
+      bib1_publisher: 東京:三省堂
+      bib1_pubdate: '2004.11'
+  '4413006534':
+  - id: 37e8a9ec-e194-4199-b4f5-4e793bcb6d64
+    cluster_id: '4413006534'
+    data:
+      bib1_title: きれいなカラダに変わるリンパマッサージダイエット 気持ちよくできて、効果が上がる1日10分
+      bib1_author: 渡辺 佳子
+      bib1_publisher: 青春出版社
+      bib1_pubdate: '200310'
+  - id: c55887ab-825c-4951-8ca1-d82a3c98f5f9
+    cluster_id: '4413006534'
+    data:
+      bib1_title: きれいなカラダに変わるリンパマッサージダイエット 気持ちよくできて、効果が上がる1日10分 --
+      bib1_author: 渡辺/佳子∥著
+      bib1_publisher: 青春出版社
+      bib1_pubdate: '2003.10'
+  - id: 1f14fe88-c5b6-4ffb-bd5c-dc06e4e44aba
+    cluster_id: '4413006534'
+    data:
+      bib1_title: 'きれいなカラダに変わるリンパマッサージダイエット '
+      bib1_author: 渡辺 佳子/著
+      bib1_publisher: 東京:青春出版社
+      bib1_pubdate: '2003.10'
+  - id: a0d85fe3-e3f9-4909-9f67-77b39a4058a7
+    cluster_id: '4413006534'
+    data:
+      bib1_title: 'きれいなカラダに変わる「リンパマッサージ」ダイエット '
+      bib1_author: 渡辺 佳子/著
+      bib1_publisher: 青春出版社
+      bib1_pubdate: '2003'
+  '4488800793':
+  - id: 34486761-e796-4f34-8b77-1ebe777001d6
+    cluster_id: '4488800793'
+    data:
+      bib1_title: 亡霊の帰還 [創元ノヴェ]
+      bib1_author: ダン・ギルロイ/著
+      bib1_publisher: 東京創元社
+      bib1_pubdate: '1993.3'
+  - id: b1ac1113-787b-4cb1-9290-896f42c77254
+    cluster_id: '4488800793'
+    data:
+      bib1_title: 亡霊の帰還 創元ノベルズ
+      bib1_author: ダン・ギルロイ/著
+      bib1_publisher: 東京:東京創元社
+      bib1_pubdate: '1993.03'
+  '4062694921':
+  - id: d4777edf-248d-486a-92f7-41970d94a8e9
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 YA!ENTERTAINMENT
+      bib1_author: 石川 宏千花/〔著〕
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2015.03'
+  - id: b8ff12ce-11ab-4a40-b8c3-3b6bab35e079
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: fc7a537e-8967-4a98-9b65-07005ca3a0d4
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 YA!ENTERTAINMENT
+      bib1_author: 石川 宏千花/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2015'
+  - id: 59cd8edb-b02c-494b-80e6-cb85f48f6f8a
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 YA!ENTERTAINMENT
+      bib1_author: 石川 宏千花/〔著〕
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2015.03'
+  - id: cfbef395-3926-420e-821c-5e68f2c8dc9f
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 (YA!ENTERTAINMENT)
+      bib1_author: 石川 宏千花
+      bib1_publisher: 講談社
+      bib1_pubdate: '201503'
+  - id: 2c11c2d6-9a55-4eab-bbeb-65f245265a66
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 YA!ENTERTAINMENT
+      bib1_author: 石川 宏千花/〔著〕
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2015.03'
+  - id: d850953a-1eed-4f7c-a36c-141147ad41a1
+    cluster_id: '4062694921'
+    data:
+      bib1_title: 死神うどんカフェ1号店 4杯目 YA!ENTERTAINMENT
+      bib1_author: 石川 宏千花/〔著〕
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2015.03'
+  '4001156733':
+  - id: af18ee8f-764d-487d-ac44-27defc636b20
+    cluster_id: '4001156733'
+    data:
+      bib1_title: 不思議の国のアリス 愛蔵版
+      bib1_author: ルイス キャロル/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '1998'
+  - id: 44e0fd79-7506-40ec-97c5-220e2ff8b648
+    cluster_id: '4001156733'
+    data:
+      bib1_title: 不思議の国のアリス 愛蔵版
+      bib1_author: ルイス・キャロル/作
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '1998.11'
+  - id: b06578cc-0840-4870-b170-ca07e7ba4904
+    cluster_id: '4001156733'
+    data:
+      bib1_title: 不思議の国のアリス 愛蔵版
+      bib1_author: ルイス・キャロル
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '1998'
+  - id: 80e98340-3f33-4873-8286-c4206a257c92
+    cluster_id: '4001156733'
+    data:
+      bib1_title: 不思議の国のアリス
+      bib1_author: ルイス・キャロル∥作
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '1998.11'
+  '4065142628':
+  - id: f7a94e42-9fea-435e-b65b-483da988765b
+    cluster_id: '4065142628'
+    data:
+      bib1_title: 漂巽紀畧 全現代語訳 [講談社学術] (2536)
+      bib1_author: ジョン万次郎/述
+      bib1_publisher: 講談社
+      bib1_pubdate: '2018.12'
+  - id: 0760388f-4109-41e5-afd9-a1bce7e28c97
+    cluster_id: '4065142628'
+    data:
+      bib1_title: 漂巽紀畧
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: e4968327-b9c9-4e52-828b-4a934a764410
+    cluster_id: '4065142628'
+    data:
+      bib1_title: 漂巽紀畧 全現代語訳
+      bib1_author: ジョン万次郎/述
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2018.12'
+  '4005009018':
+  - id: cdc0ae73-5b09-4914-8e64-678d0895ae3b
+    cluster_id: '4005009018'
+    data:
+      bib1_title: カガク力を強くする! 岩波ジュニア新書 901
+      bib1_author: 元村 有希子/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2019.07'
+  - id: b3684147-66e2-42e6-85e4-5ab15a9789b8
+    cluster_id: '4005009018'
+    data:
+      bib1_title: カガク力を強くする! 岩波ジュニア新書 901
+      bib1_author: 元村 有希子/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2019.07'
+  - id: 5135a3cc-05da-4a19-ad6f-81270a3772e5
+    cluster_id: '4005009018'
+    data:
+      bib1_title: カガク力を強くする!
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: baa3d362-1edb-4329-97ae-e3ea27ed62a5
+    cluster_id: '4005009018'
+    data:
+      bib1_title: カガク力を強くする! 岩波ジュニア新書 901
+      bib1_author: 元村 有希子/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2019.07'
+  - id: 1e8a9cfb-eb7e-4787-b5e3-8e674d8e2752
+    cluster_id: '4005009018'
+    data:
+      bib1_title: カガク力を強くする! [岩波ジュニ] (901)
+      bib1_author: 元村有希子/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2019.7'
+  '4488070744':
+  - id: d9933516-e251-4a34-9593-f7bdb8745a1d
+    cluster_id: '4488070744'
+    data:
+      bib1_title: 書物愛 日本篇
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: cc558f33-b66a-48e0-be87-37903ae4ce81
+    cluster_id: '4488070744'
+    data:
+      bib1_title: 書物愛 日本篇 (創元ライブラリ L き 1-3)
+      bib1_author: 紀田 順一郎
+      bib1_publisher: 東京創元社
+      bib1_pubdate: '2014'
+  '4052033361':
+  - id: a40d2f8f-8139-446d-88ec-3d97650d0e61
+    cluster_id: '4052033361'
+    data:
+      bib1_title: 知ってびっくり!ことばのはじまり物語
+      bib1_author: 汐見 稔幸
+      bib1_publisher: 学研教育出版
+      bib1_pubdate: '201010'
+  - id: 4d7d5fc6-17d5-4b6f-8024-ca092c10ebb3
+    cluster_id: '4052033361'
+    data:
+      bib1_title: 知ってびっくり!ことばのはじまり物語
+      bib1_author: 汐見 稔幸/監修
+      bib1_publisher: 東京:学研教育出版
+      bib1_pubdate: '2010.10'
+  '4072444464':
+  - id: eea37c35-4b4d-43b5-a451-32bc37a5b4a2
+    cluster_id: '4072444464'
+    data:
+      bib1_title: 'はじめての太極拳 '
+      bib1_author: 地曳 寛子/〔監修〕
+      bib1_publisher: 東京:主婦の友社
+      bib1_pubdate: '2004.11'
+  - id: 591005c6-f482-4283-b7ff-e933aca1e91f
+    cluster_id: '4072444464'
+    data:
+      bib1_title: はじめての太極拳 1日10分、基本の14型だけで全身が美しく健康になる
+      bib1_author: 地曳 寛子/〔監修〕
+      bib1_publisher: 東京:主婦の友社
+      bib1_pubdate: '2004.11'
+  '4591045978':
+  - id: 0bff5558-6b98-4077-816c-f030cf0695f4
+    cluster_id: '4591045978'
+    data:
+      bib1_title: 母さん、ぼくに光をください 津軽三味線にかけた盲目の少年の夢 (ポプラ社いきいきノンフィクション)
+      bib1_author: 緑川 崇久
+      bib1_publisher: ポプラ社
+      bib1_pubdate: '199409'
+  - id: b08ea854-224e-4be2-a4e7-4775a913c967
+    cluster_id: '4591045978'
+    data:
+      bib1_title: 母さん、ぼくに光をください 津軽三味線にかけた盲目の少年の夢
+      bib1_author: 緑川 崇久/著
+      bib1_publisher: ''
+      bib1_pubdate: '1994.09'
+  - id: c359d674-0cca-4cf8-b170-3d7465c4b704
+    cluster_id: '4591045978'
+    data:
+      bib1_title: 母さん、ぼくに光をください 津軽三味線 [ポプラ社い] (5)
+      bib1_author: 緑川崇久/著
+      bib1_publisher: ポプラ社
+      bib1_pubdate: '1994.9'
+  - id: 2f8d6fa3-400d-4208-a5ed-8174c028bd2b
+    cluster_id: '4591045978'
+    data:
+      bib1_title: 母さん、ぼくに光をください 津軽三味線にかけた盲目の少年の夢
+      bib1_author: 緑川 崇久/著
+      bib1_publisher: ''
+      bib1_pubdate: '1994.09'
+  - id: de77e443-6251-4536-b747-c0b6e2efad19
+    cluster_id: '4591045978'
+    data:
+      bib1_title: 母さん、ぼくに光をください 津軽三味線にかけた盲目の少年の夢
+      bib1_author: 緑川 崇久/著
+      bib1_publisher: ''
+      bib1_pubdate: '1994'
+  '4163731903':
+  - id: 39ced9ab-17aa-4049-ac9b-0284d9e8dfa5
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010.10'
+  - id: d8827902-76a6-4e41-8d76-0d60954994bc
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010'
+  - id: 1939e6a1-b2de-4384-a57b-105cb27d7f29
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010.10'
+  - id: ef629c06-64e7-447a-ba29-3b5d1f4e7ef9
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010.10'
+  - id: eedf5239-7fab-4972-8e53-5cb0f3502570
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '201010'
+  - id: 9e22548f-7271-46cb-a56f-eeaac5c2fc18
+    cluster_id: '4163731903'
+    data:
+      bib1_title: 祖父・渋沢栄一に学んだこと
+      bib1_author: 鮫島 純子/著
+      bib1_publisher: 東京:文藝春秋
+      bib1_pubdate: '2010.10'
+  '4141876283':
+  - id: 428c2fc1-6731-4164-ae05-6056852e915b
+    cluster_id: '4141876283'
+    data:
+      bib1_title: 楽しもう!ワードとエクセル 生活実用シリーズ
+      bib1_author: NHK出版/編
+      bib1_publisher: 東京:日本放送出版協会
+      bib1_pubdate: '2005.09'
+  - id: 127f87ca-56c1-4c4b-a1bf-618ac5db9409
+    cluster_id: '4141876283'
+    data:
+      bib1_title: 楽しもう!ワードとエクセル 生活実用シリーズ
+      bib1_author: NHK出版/編
+      bib1_publisher: 東京:日本放送出版協会
+      bib1_pubdate: '2005.09'
+  479990082X:
+  - id: 7304ac4a-de67-4f80-ade8-bf52981c0fe7
+    cluster_id: 479990082X
+    data:
+      bib1_title: こわ~いオバケ5つのお話 ぞくぞく☆びっくり箱 2
+      bib1_author: 日本児童文学者協会/編
+      bib1_publisher: 東京:文溪堂
+      bib1_pubdate: '2014.07'
+  - id: 1265fa4b-8bbe-4699-a50b-c2be1d1b74a2
+    cluster_id: 479990082X
+    data:
+      bib1_title: こわ~いオバケ5つのお話 ぞくぞく☆びっくり箱 2
+      bib1_author: 日本児童文学者協会/編
+      bib1_publisher: 東京:文溪堂
+      bib1_pubdate: '2014.07'
+  - id: c017dc55-1535-40c3-bee4-9b504b0f2975
+    cluster_id: 479990082X
+    data:
+      bib1_title: こわ~いオバケ5つのお話  ぞくぞく☆びっくり箱 2
+      bib1_author: 日本児童文学者協会/編
+      bib1_publisher: 東京:文溪堂
+      bib1_pubdate: '2014.07'
+  '4620606642':
+  - id: be95813c-562d-45d3-83c5-e0c253b0e151
+    cluster_id: '4620606642'
+    data:
+      bib1_title: 小川晴暘の仏像
+      bib1_author: 小川 晴暘/[撮影]
+      bib1_publisher: 毎日新聞社
+      bib1_pubdate: '2012.10'
+  - id: e157e21d-1657-4327-aae8-cc760d1b1aa1
+    cluster_id: '4620606642'
+    data:
+      bib1_title: 小川晴暘の仏像
+      bib1_author: 小川 晴暘/〔撮影〕
+      bib1_publisher: 東京:毎日新聞社
+      bib1_pubdate: '2012.10'
+  '4787961683':
+  - id: 0a41567e-ea78-47f0-b4e0-536fe95d7c0f
+    cluster_id: '4787961683'
+    data:
+      bib1_title: 宮廷の御神楽 王朝びとの [新典社新書] (68)
+      bib1_author: 中本真人/著
+      bib1_publisher: 新典社
+      bib1_pubdate: '2016.7'
+  - id: 2ca48032-3e55-47c6-89c2-60f2a3e3c51f
+    cluster_id: '4787961683'
+    data:
+      bib1_title: 宮廷の御神楽 王朝びとの芸能 (新典社新書 68)
+      bib1_author: 中本 真人
+      bib1_publisher: 新典社
+      bib1_pubdate: '2016'
+  '4623039463':
+  - id: 9020620d-60a6-471a-926e-73891ab850e0
+    cluster_id: '4623039463'
+    data:
+      bib1_title: 'ノーマライゼーションが生まれた国・デンマーク '
+      bib1_author: 野村 武夫/著
+      bib1_publisher: 京都:ミネルヴァ書房
+      bib1_pubdate: '2004.02'
+  - id: 6d09a4f1-2b89-4c94-849b-64a44f9aa147
+    cluster_id: '4623039463'
+    data:
+      bib1_title: ノーマライゼーションが生まれた国・デンマーク (MINERVA21世紀福祉ライブラリー)
+      bib1_author: 野村 武夫(1943~
+      bib1_publisher: ミネルヴァ書房
+      bib1_pubdate: '200402'
+  '4863364687':
+  - id: e87f4b7c-08a9-45a1-a35a-fd6264eb9234
+    cluster_id: '4863364687'
+    data:
+      bib1_title: 友だちはいらない。
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: d40e051f-f99a-4633-8f77-9d7ca2b0a68f
+    cluster_id: '4863364687'
+    data:
+      bib1_title: '友だちはいらない。 '
+      bib1_author: 押井 守/著
+      bib1_publisher: 東京:東京ニュース通信社
+      bib1_pubdate: '2015.05'
+  - id: e44342e6-5c41-4fc2-a1e6-6cf14b5bd6d6
+    cluster_id: '4863364687'
+    data:
+      bib1_title: '友だちはいらない。 '
+      bib1_author: 押井 守/著
+      bib1_publisher: 東京:東京ニュース通信社
+      bib1_pubdate: '2015.05'
+  '4625684838':
+  - id: cba0a7a9-5b18-4a99-a791-bd3f47f83f97
+    cluster_id: '4625684838'
+    data:
+      bib1_title: 相関図つき源氏物語 学びやぶっく 73
+      bib1_author: 北川 真理/著
+      bib1_publisher: 東京:明治書院
+      bib1_pubdate: '2013.09'
+  - id: 624d8571-f0f9-464b-b885-d4b91c029fcd
+    cluster_id: '4625684838'
+    data:
+      bib1_title: 相関図つき源氏物語 [学びやぶっ] (73)
+      bib1_author: 北川 真理/著
+      bib1_publisher: 明治書院
+      bib1_pubdate: '2013.9'
+  '4152096357':
+  - id: ca1cf740-a9cf-4c38-b0de-e32453b191a3
+    cluster_id: '4152096357'
+    data:
+      bib1_title: 現代ゲーム全史 文明の遊戯
+      bib1_author: 中川大地/著
+      bib1_publisher: 早川書房
+      bib1_pubdate: '2016.8'
+  - id: 4b0a9aed-9caf-45ec-bc96-0dd5046a5205
+    cluster_id: '4152096357'
+    data:
+      bib1_title: 現代ゲーム全史
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: aaeb351f-46bb-4ae1-8b75-6ae1086dedd1
+    cluster_id: '4152096357'
+    data:
+      bib1_title: 現代ゲーム全史 文明の遊戯史観から
+      bib1_author: 中川 大地
+      bib1_publisher: 早川書房
+      bib1_pubdate: '201608'
+  - id: 713cb3a6-659a-4aac-aefd-3660ce704f1f
+    cluster_id: '4152096357'
+    data:
+      bib1_title: 現代ゲーム全史 文明の遊戯史観から
+      bib1_author: 中川 大地
+      bib1_publisher: 早川書房
+      bib1_pubdate: '2016'
+  '4198632561':
+  - id: 1b7fbaf2-8c5a-49c2-b300-a485242664ee
+    cluster_id: '4198632561'
+    data:
+      bib1_title: 京都恋めぐり
+      bib1_author: 杉本 彩
+      bib1_publisher: 徳間書店
+      bib1_pubdate: '2011'
+  - id: 444fd458-553f-4595-b0e5-f1c50516f627
+    cluster_id: '4198632561'
+    data:
+      bib1_title: 京都恋めぐり
+      bib1_author: 杉本 彩/著
+      bib1_publisher: 東京:徳間書店
+      bib1_pubdate: '2011.09'
+  - id: 68ddad54-f855-4d56-945c-85044ddd5d6c
+    cluster_id: '4198632561'
+    data:
+      bib1_title: 京都恋めぐり
+      bib1_author: 杉本 彩/著
+      bib1_publisher: 徳間書店
+      bib1_pubdate: '2011.9'
+  '4789719065':
+  - id: 7779b6f1-a631-4835-a5c8-32a3618a47a1
+    cluster_id: '4789719065'
+    data:
+      bib1_title: あかいこいぬのクリフォード
+      bib1_author: ノーマン・ブリッドウェル/作
+      bib1_publisher: ''
+      bib1_pubdate: '2002.08'
+  - id: 8022d02e-a726-4d5a-a1ff-11d97bce706f
+    cluster_id: '4789719065'
+    data:
+      bib1_title: あかいこいぬのクリフォード
+      bib1_author: ノーマン・ブリッドウェル/作
+      bib1_publisher: 東京:ソニー・マガジンズ
+      bib1_pubdate: '2002.08'
+  '4778313216':
+  - id: 26ddb70e-ded1-4837-be14-9b36e7af9d62
+    cluster_id: '4778313216'
+    data:
+      bib1_title: アマゾン契約と電子書籍の課題
+      bib1_author: 北村 行夫/著
+      bib1_publisher: 太田出版
+      bib1_pubdate: '2012.4'
+  - id: c24fbf64-b513-4f07-beae-08c3037ec55e
+    cluster_id: '4778313216'
+    data:
+      bib1_title: アマゾン契約と電子書籍の課題
+      bib1_author: 北村 行夫/著
+      bib1_publisher: 太田出版
+      bib1_pubdate: '2012.4'
+  '4592831209':
+  - id: 2fea50cc-a406-4261-b212-5035d51d1f69
+    cluster_id: '4592831209'
+    data:
+      bib1_title: ぷらっと黄表紙 夜涼の顔 白泉社招き猫文庫 ふ1-2
+      bib1_author: 深沢 美潮/著
+      bib1_publisher: 東京:白泉社
+      bib1_pubdate: '2015.07'
+  - id: aac02b53-ea49-4aa3-ac3b-11a77d6526ae
+    cluster_id: '4592831209'
+    data:
+      bib1_title: ぷらっと黄表紙 夜涼の顔 白泉社招き猫文庫 ふ1-2
+      bib1_author: 深沢 美潮/著
+      bib1_publisher: 東京:白泉社
+      bib1_pubdate: '2015.07'
+  '4871540111':
+  - id: b1ef7e84-4c0b-4bac-9fb9-9f3dea55483f
+    cluster_id: '4871540111'
+    data:
+      bib1_title: 真の公的介護保障めざして 福祉現場か
+      bib1_author: 日本福祉大学社会福祉学会/編
+      bib1_publisher: あけび書房
+      bib1_pubdate: '1998.6'
+  - id: 95f3c1f6-2be6-4480-8c11-c43de896ab46
+    cluster_id: '4871540111'
+    data:
+      bib1_title: 真の公的介護保障めざして 福祉現場から具体的に考える
+      bib1_author: 日本福祉大学社会福祉学会
+      bib1_publisher: あけび書房
+      bib1_pubdate: '199806'
+  '4534053371':
+  - id: 57506410-10ca-490c-a4b9-7516157bc8c8
+    cluster_id: '4534053371'
+    data:
+      bib1_title: 賢者の投資、愚者の投資
+      bib1_author: 山崎 和邦/著
+      bib1_publisher: 日本実業出版社
+      bib1_pubdate: '2015.12'
+  - id: 82aaa2a4-a66d-4aaa-b88f-a77caacb20b9
+    cluster_id: '4534053371'
+    data:
+      bib1_title: 賢者の投資、愚者の投資 50年超の投資実践でつかんだ「最後に勝つ」相場の哲学
+      bib1_author: 山崎 和邦
+      bib1_publisher: 日本実業出版社
+      bib1_pubdate: '2015'
+  '4845708124':
+  - id: fbbf1ec8-ebb6-479e-88e2-be088c2a1cad
+    cluster_id: '4845708124'
+    data:
+      bib1_title: ヒッポちゃんのママ、どこにいるの?
+      bib1_author: ハリエット・ジーファート/作
+      bib1_publisher: 東京:リブロポート
+      bib1_pubdate: '1993.03'
+  - id: 8aed88f3-31dc-4dfc-88f3-3ca9bc2a8933
+    cluster_id: '4845708124'
+    data:
+      bib1_title: ヒッポちゃんのママ、どこにいるの?
+      bib1_author: ハリエット・ジーファート/作
+      bib1_publisher: 東京:リブロポート
+      bib1_pubdate: '1993.03'
+  '4062189178':
+  - id: 57054e7c-cb6e-4a33-b917-f2d4604f5295
+    cluster_id: '4062189178'
+    data:
+      bib1_title: こどもたちへ まどさんからの手紙
+      bib1_author: まど みちお/文
+      bib1_publisher: ''
+      bib1_pubdate: '2014.03'
+  - id: 9faee6b1-da03-4817-9dba-3f89e1f26daa
+    cluster_id: '4062189178'
+    data:
+      bib1_title: こどもたちへ まどさんからの手紙
+      bib1_author: まど みちお/文
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2014.03'
+  - id: 7a13e410-7a31-4f0f-9a4c-3fa96c57a00e
+    cluster_id: '4062189178'
+    data:
+      bib1_title: こどもたちへ まどさんからの手紙
+      bib1_author: まど みちお/文
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2014.03'
+  - id: 64c03cce-6d57-43c7-a51a-482275430350
+    cluster_id: '4062189178'
+    data:
+      bib1_title: こどもたちへ まどさんからの手紙
+      bib1_author: まど みちお
+      bib1_publisher: 講談社
+      bib1_pubdate: '201403'
+  - id: 4e9f2838-10e4-4842-ba20-114c71aff51c
+    cluster_id: '4062189178'
+    data:
+      bib1_title: こどもたちへ まどさんからの手紙
+      bib1_author: まど みちお/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2014'
+  '4121007972':
+  - id: 9f1463f8-2fff-439d-bc91-67c34849a93a
+    cluster_id: '4121007972'
+    data:
+      bib1_title: 私のミュンヘン日記 シュタイナー学校を卒業して
+      bib1_author: 子安 文/著
+      bib1_publisher: 東京:中央公論社
+      bib1_pubdate: '1986.03'
+  - id: 27608da1-fee0-4b78-acd7-4e869612601a
+    cluster_id: '4121007972'
+    data:
+      bib1_title: 私のミュンヘン日記 シュタイナ [中公新書] (797)
+      bib1_author: 子安 文/著
+      bib1_publisher: 中央公論社
+      bib1_pubdate: '1986.3'
+  - id: e5f5d19a-f803-4f91-b734-0759abb37d4c
+    cluster_id: '4121007972'
+    data:
+      bib1_title: 私のミュンヘン日記 シュタイナー学校を卒業して
+      bib1_author: 子安 文/著
+      bib1_publisher: 中央公論新社
+      bib1_pubdate: '1997'
+  - id: c70ecb26-f926-4aa2-93ea-f732199acbbc
+    cluster_id: '4121007972'
+    data:
+      bib1_title: 私のミュンヘン日記 シュタイナー学校を卒業して
+      bib1_author: 子安 文/著
+      bib1_publisher: 東京:中央公論社
+      bib1_pubdate: '1986.03'
+  '4167834014':
+  - id: 0b48d7e8-5e19-4edd-97a9-2c2ddb4f593a
+    cluster_id: '4167834014'
+    data:
+      bib1_title: オブ・ザ・ベースボール
+      bib1_author: 円城 塔/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2012.4'
+  - id: 90f72b5e-4c8e-4e5d-a375-8f840b605623
+    cluster_id: '4167834014'
+    data:
+      bib1_title: オブ・ザ・ベースボール
+      bib1_author: 円城 塔/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2012.4'
+  '4990671333':
+  - id: 2e756d28-696f-49ef-ae45-20dafeb5142c
+    cluster_id: '4990671333'
+    data:
+      bib1_title: 外為白書 第4号(2012-13)
+      bib1_author: ''
+      bib1_publisher: 東京:外為どっとコム総合研究所
+      bib1_pubdate: '2013.10'
+  - id: 4615d7b6-d37c-4ccc-b7f7-74ab72e235d1
+    cluster_id: '4990671333'
+    data:
+      bib1_title: 外為白書 第4号(2
+      bib1_author: 外為どっとコム総合研究所/[編
+      bib1_publisher: 外為どっとコム総合研究所
+      bib1_pubdate: '2013.10'
+  - id: 8d9ac0d7-9de5-4bc7-9ec1-9c7f2a1b8f81
+    cluster_id: '4990671333'
+    data:
+      bib1_title: 外為白書 第4号(2012-13)
+      bib1_author: ''
+      bib1_publisher: 東京:外為どっとコム総合研究所
+      bib1_pubdate: '2013.10'
+  '4810521354':
+  - id: 31a52470-b9d0-424f-ab58-ce2bbe8aaca4
+    cluster_id: '4810521354'
+    data:
+      bib1_title: スポーツの歴史と文化
+      bib1_author: 新井 博/編著
+      bib1_publisher: 道和書院
+      bib1_pubdate: '2019.4'
+  - id: 24b1a5f7-d644-4e7c-a5c8-a1728dc940e8
+    cluster_id: '4810521354'
+    data:
+      bib1_title: スポーツの歴史と文化
+      bib1_author: 新井 博/編著
+      bib1_publisher: 道和書院
+      bib1_pubdate: '2019.4'
+  '4309025250':
+  - id: 441d3b79-0505-47f6-a8bb-22295ed0ffdf
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: cd94b26a-56ad-4b90-8f9b-1d202baaf616
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: 0457037d-cf52-4737-b5f8-b9d467e48ba8
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 東京:河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: bd99cb4b-bc42-47f9-9da3-aba84da199b2
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 東京:河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: ae8262de-0fc9-4199-bcb3-1875676e9e50
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 東京:河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: 4f1ef854-d92a-4a56-b39d-867292d327df
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 東京:河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: c575366a-bfa7-4a1a-bcfe-da4c68d939ee
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 東京:河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: 54fceb16-3ecc-435a-a2fb-012ffa1fe67a
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '201804'
+  - id: 0e2602d5-7d15-4d0d-b9cd-826361fe2694
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる --
+      bib1_author: 木皿/泉∥著
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '2018.4'
+  - id: b23ddc2d-0ef7-410e-a3e3-aeabbe0aec45
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '2018'
+  - id: 81e70b71-749c-42c9-aa50-94e057775b21
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿 泉/著
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '2018.04'
+  - id: e8a99a0b-451d-4e7d-932b-a2d448a0acf9
+    cluster_id: '4309025250'
+    data:
+      bib1_title: さざなみのよる
+      bib1_author: 木皿泉/著
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '2018.5'
+  475200738X:
+  - id: be9826e5-d8b0-4634-a98c-2d1d700c45d9
+    cluster_id: 475200738X
+    data:
+      bib1_title: しろもちくんとまめもちくん
+      bib1_author: 庄司 三智子/作
+      bib1_publisher: 東京:アリス館
+      bib1_pubdate: '2015.12'
+  - id: 5619d643-e5e6-44a4-8f0a-6fb3119924bc
+    cluster_id: 475200738X
+    data:
+      bib1_title: しろもちくんとまめもちくん
+      bib1_author: 庄司 三智子
+      bib1_publisher: アリス館
+      bib1_pubdate: '201512'
+  - id: b6b462d7-9e43-472d-b9f3-37da20275f48
+    cluster_id: 475200738X
+    data:
+      bib1_title: しろもちくんとまめもちくん
+      bib1_author: 庄司 三智子/著
+      bib1_publisher: アリス館
+      bib1_pubdate: '2015'
+  - id: 38a0748d-187c-408d-9d16-10c39e10fb7e
+    cluster_id: 475200738X
+    data:
+      bib1_title: しろもちくんとまめもちくん
+      bib1_author: 庄司/三智子∥作
+      bib1_publisher: アリス館
+      bib1_pubdate: '2015.12'
+  '4582527272':
+  - id: a7e6926a-d2a0-45b3-8b6b-7fe4c0ea8b33
+    cluster_id: '4582527272'
+    data:
+      bib1_title: 日本と世界の動物園ZOOガイド
+      bib1_author: 近藤 純夫/著
+      bib1_publisher: 平凡社
+      bib1_pubdate: '1998.9'
+  - id: f7929643-5864-4b0a-8836-1a9e891f429b
+    cluster_id: '4582527272'
+    data:
+      bib1_title: 日本と世界の動物園ZOOガイド
+      bib1_author: 近藤 純夫/著
+      bib1_publisher: 平凡社
+      bib1_pubdate: '1998.9'
+  '4062081652':
+  - id: b2baf31d-bede-4ae4-b844-4a6ebb4ee3a6
+    cluster_id: '4062081652'
+    data:
+      bib1_title: 風に吹かれて山頭火 池田遥邨小画集
+      bib1_author: 池田 遥邨
+      bib1_publisher: 講談社
+      bib1_pubdate: '199604'
+  - id: 042be2ba-d746-4837-a5da-aebde2cfe2d5
+    cluster_id: '4062081652'
+    data:
+      bib1_title: 風に吹かれて山頭火 池田遥邨小画集
+      bib1_author: 池田 遥邨/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '1996.04'
+  - id: 0f85dbaf-b47a-4d2a-9432-fc6e0d9836e0
+    cluster_id: '4062081652'
+    data:
+      bib1_title: 風に吹かれて山頭火 池田遥邨小
+      bib1_author: 池田 遥邨/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '1996.4'
+  - id: 9dbc121e-7300-4e3e-8db6-a8b761946ec6
+    cluster_id: '4062081652'
+    data:
+      bib1_title: 風に吹かれて山頭火
+      bib1_author: 池田 遥邨/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '1996'
+  '4865960074':
+  - id: e2ae7078-b177-4da4-ab57-b25b724cddfb
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士 2 (大活字本シリーズ)
+      bib1_author: 司馬 遼太郎
+      bib1_publisher: 埼玉福祉会
+      bib1_pubdate: '201506'
+  - id: 9020552d-7528-434f-ad9f-58465eb2edbb
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士 2 (大活字本シリーズ)
+      bib1_author: 司馬 遼太郎
+      bib1_publisher: 埼玉福祉会
+      bib1_pubdate: '2015'
+  - id: d9052a13-11b5-486f-aee0-6a1cae9c197f
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士 2 大活字本シリーズ
+      bib1_author: 司馬 遼太郎/著
+      bib1_publisher: 新座:埼玉福祉会
+      bib1_pubdate: '2015.06'
+  - id: 5c9fda59-b665-4726-a0b9-47494ca1a374
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士
+      bib1_author: 司馬 遼太郎/著
+      bib1_publisher: 埼玉福祉会
+      bib1_pubdate: '2015.6'
+  - id: 533fddbc-736a-44ca-9d04-d91d6caec6ea
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士 2  [大活字本シ]
+      bib1_author: 司馬 遼太郎/著
+      bib1_publisher: 埼玉福祉会
+      bib1_pubdate: '2015.6'
+  - id: 3d60e7ed-0436-4d7d-be0b-e216ad1d7c66
+    cluster_id: '4865960074'
+    data:
+      bib1_title: 十一番目の志士 2 大活字本シリーズ
+      bib1_author: 司馬 遼太郎/著
+      bib1_publisher: 新座:埼玉福祉会
+      bib1_pubdate: '2015.06'
+  '4488013082':
+  - id: 78165cb0-655e-4b16-940e-12b09675e779
+    cluster_id: '4488013082'
+    data:
+      bib1_title: 怒りのフローラ 下 一万一千の部屋を持つ屋敷と魔法の執事
+      bib1_author: イザボー S.ウィルス
+      bib1_publisher: 東京創元社
+      bib1_pubdate: '2013'
+  - id: df578996-210c-49ab-8eb3-37b392df3795
+    cluster_id: '4488013082'
+    data:
+      bib1_title: 怒りのフローラ 下 一万一千の部屋を持つ屋敷と魔法の執事
+      bib1_author: イザボー S.ウィルス/著
+      bib1_publisher: 東京創元社
+      bib1_pubdate: '2013'
+  '4338234075':
+  - id: d32e74fc-6fca-4582-babb-85447e8fe8e1
+    cluster_id: '4338234075'
+    data:
+      bib1_title: グラフで調べる日本の産業 7 貿易・運輸
+      bib1_author: 谷川 彰英/監修
+      bib1_publisher: 東京:小峰書店
+      bib1_pubdate: '2008.03'
+  - id: a2f2dae0-ffa1-46bd-b2a6-69f7c685ed0d
+    cluster_id: '4338234075'
+    data:
+      bib1_title: グラフで調べる日本の産業 7 貿易・運輸
+      bib1_author: 谷川 彰英
+      bib1_publisher: 小峰書店
+      bib1_pubdate: '200803'
+  '4822247643':
+  - id: 2719c71f-e995-4a5e-a532-f299bb9f9a84
+    cluster_id: '4822247643'
+    data:
+      bib1_title: 対話でわかる痛快明解経済学史
+      bib1_author: 松尾 匡/著
+      bib1_publisher: 日経BP社
+      bib1_pubdate: '2009.8'
+  - id: 96ec0ff6-82c4-4491-86dc-d8066819481a
+    cluster_id: '4822247643'
+    data:
+      bib1_title: 対話でわかる痛快明解経済学史
+      bib1_author: 松尾 匡/著
+      bib1_publisher: 日経BP社
+      bib1_pubdate: '2009.8'
+  - id: 6744d90f-020b-45f3-99a9-6fb51e5f424a
+    cluster_id: '4822247643'
+    data:
+      bib1_title: 対話でわかる痛快明解経済学史
+      bib1_author: 松尾 匡/著
+      bib1_publisher: 日経BP社
+      bib1_pubdate: '2009.8'
+  '4751518828':
+  - id: 971dce03-494d-45bc-9b63-f045f62ea3da
+    cluster_id: '4751518828'
+    data:
+      bib1_title: ソフィーのねがいごと
+      bib1_author: ウェンディー・オルー/文
+      bib1_publisher: ''
+      bib1_pubdate: '1996.12'
+  - id: 7df60b61-4f5c-46ad-9d37-10f21462dcfe
+    cluster_id: '4751518828'
+    data:
+      bib1_title: ソフィーのねがいごと
+      bib1_author: ウェンディー・オルー/文
+      bib1_publisher: あすなろ書房
+      bib1_pubdate: '1996.12'
+  '4048735772':
+  - id: 7d37ff68-4049-47b9-92e1-cb83869bf909
+    cluster_id: '4048735772'
+    data:
+      bib1_title: コイノカオリ
+      bib1_author: 角田 光代/〔ほか〕著
+      bib1_publisher: 東京:角川書店
+      bib1_pubdate: '2004.12'
+  - id: aed28d9c-115f-4817-afb3-1109d1d70069
+    cluster_id: '4048735772'
+    data:
+      bib1_title: コイノカオリ
+      bib1_author: 角田 光代
+      bib1_publisher: 角川書店
+      bib1_pubdate: '200412'
+  - id: de1eda36-0bf2-41e0-b500-75a22c665f51
+    cluster_id: '4048735772'
+    data:
+      bib1_title: コイノカオリ
+      bib1_author: 角田/光代∥[ほか]著
+      bib1_publisher: 角川書店
+      bib1_pubdate: '2004.12'
+  - id: d09d362d-29c0-424e-86a0-2560bb525e83
+    cluster_id: '4048735772'
+    data:
+      bib1_title: コイノカオリ 水曜日の恋人
+      bib1_author: 角田 光代/〔ほか〕著
+      bib1_publisher: 東京:角川書店
+      bib1_pubdate: '2004.12'
+  '4309707327':
+  - id: 016a920f-1158-4963-8967-c7075e5446d5
+    cluster_id: '4309707327'
+    data:
+      bib1_title: 澁澤龍彦翻訳全集 2
+      bib1_author: 澁澤 龍彦/訳
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '1996.12'
+  - id: b8171edc-b587-4a86-9fe3-db9ef1e032a0
+    cluster_id: '4309707327'
+    data:
+      bib1_title: 渋沢竜彦翻訳全集 2
+      bib1_author: 渋沢 竜彦/訳
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '1996.12'
+  - id: de03f5c1-7a4c-4de6-8ef1-281a73255649
+    cluster_id: '4309707327'
+    data:
+      bib1_title: 澁澤龍彦翻訳全集 2
+      bib1_author: 澁澤 龍彦/訳
+      bib1_publisher: 河出書房新社
+      bib1_pubdate: '1996.12'
+  '4566012999':
+  - id: 511fab97-91b4-46e8-892f-69556d965f34
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国 評論社の児童図書館・文学の部屋
+      bib1_author: マイケル・モーパーゴ/著
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '2002.09'
+  - id: 0ceab0d8-3bdd-462e-a6dd-48495604c215
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国 評論社の児童図書館・文学の部屋
+      bib1_author: マイケル・モーパーゴ/著
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '2002.09'
+  - id: 940c67db-e648-4b77-9453-bf5d0a18deff
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国 評論社の児童図書館・文学の部屋
+      bib1_author: マイケル・モーパーゴ/著
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '2002.09'
+  - id: 1f9b8772-9f32-4bcf-9aa0-43f8cfe1b6a9
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国
+      bib1_author: マイケル・モーパーゴ∥著
+      bib1_publisher: 評論社
+      bib1_pubdate: '2002.9'
+  - id: 3212a2f8-840c-4566-bed5-0ddda6e89a6c
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国 (評論社の児童図書館・文学の部屋)
+      bib1_author: マイケル・モーパーゴ
+      bib1_publisher: 評論社
+      bib1_pubdate: '200209'
+  - id: d9661f76-44f8-4714-a843-5c5396114fbb
+    cluster_id: '4566012999'
+    data:
+      bib1_title: ケンスケの王国 評論社の児童図書館・文学の部屋
+      bib1_author: マイケル・モーパーゴ/著
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '2002.09'
+  '4580812204':
+  - id: 372a978f-38c8-48ed-b29d-8e0616b7c3be
+    cluster_id: '4580812204'
+    data:
+      bib1_title: 真夏のトナカイ  文研ブックランド
+      bib1_author: 宇佐見 興子/作
+      bib1_publisher: 東京:文研出版
+      bib1_pubdate: '1998.02'
+  - id: 7edf25de-e7c7-4d80-a3b3-f2434342e6d3
+    cluster_id: '4580812204'
+    data:
+      bib1_title: 真夏のトナカイ-文研ブックランド
+      bib1_author: 宇佐見 興子/著
+      bib1_publisher: 文研出版
+      bib1_pubdate: '1998'
+  - id: d06ace8c-f1cd-4879-942f-473a89d439b5
+    cluster_id: '4580812204'
+    data:
+      bib1_title: 真夏のトナカイ 文研ブックランド
+      bib1_author: 宇佐見 興子/著
+      bib1_publisher: 文研出版
+      bib1_pubdate: '1998'
+  '4022508558':
+  - id: 2143e0f5-7994-4fbe-82dc-ee278993c4a9
+    cluster_id: '4022508558'
+    data:
+      bib1_title: 阪神の女房
+      bib1_author: 矢野 燿大/著
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '2011'
+  - id: 18fecca1-cc44-4249-a82f-b15654b2e897
+    cluster_id: '4022508558'
+    data:
+      bib1_title: 阪神の女房
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: 46bfafb9-9462-4c35-8241-78aa5102e8c0
+    cluster_id: '4022508558'
+    data:
+      bib1_title: 阪神の女房
+      bib1_author: 矢野 燿大/著
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2011.06'
+  '4751526456':
+  - id: 4b53e086-9ed8-4a9e-95b3-2a5c033c65d1
+    cluster_id: '4751526456'
+    data:
+      bib1_title: 日本語を味わう名詩入門 5 立原道造
+      bib1_author: ''
+      bib1_publisher: 東京:あすなろ書房
+      bib1_pubdate: '2011.08'
+  - id: 1f8528af-4540-4073-8f6b-97200a3eea77
+    cluster_id: '4751526456'
+    data:
+      bib1_title: 日本語を味わう名詩入門 立原道造 5
+      bib1_author: 立原/道造∥[著]
+      bib1_publisher: あすなろ書房
+      bib1_pubdate: '2011.8'
+  - id: 48af62c5-c3e4-469c-8df0-24bbcc723f9c
+    cluster_id: '4751526456'
+    data:
+      bib1_title: 日本語を味わう名詩入門 5 立原道造
+      bib1_author: ''
+      bib1_publisher: 東京:あすなろ書房
+      bib1_pubdate: '2011.08'
+  - id: 9f5cbbbb-490f-4871-8ce2-d51251406ae0
+    cluster_id: '4751526456'
+    data:
+      bib1_title: 日本語を味わう名詩入門 5 立原道造
+      bib1_author: ''
+      bib1_publisher: 東京:あすなろ書房
+      bib1_pubdate: '2011.08'
+  '4587621102':
+  - id: de2fb6b0-aa38-43d4-a827-dca63ba35687
+    cluster_id: '4587621102'
+    data:
+      bib1_title: 行政書士の仕事 市民と行政 [もっと知り] (3)
+      bib1_author: 岩上 義信/著
+      bib1_publisher: 法学書院
+      bib1_pubdate: '2010.3'
+  - id: 6a06ba36-43b4-4050-afa2-474c2cc4eefc
+    cluster_id: '4587621102'
+    data:
+      bib1_title: 行政書士の仕事 市民と行政をつなぐ街の法律家 (もっと知りたい)
+      bib1_author: 岩上 義信
+      bib1_publisher: 法学書院
+      bib1_pubdate: '201003'
+  - id: f8200fd2-8378-4a7d-8464-37f23fc24eaf
+    cluster_id: '4587621102'
+    data:
+      bib1_title: 行政書士の仕事
+      bib1_author: 岩上 義信/著
+      bib1_publisher: 法学書院
+      bib1_pubdate: '2010.3'
+  '4141884553':
+  - id: b38e1807-711d-44d0-9e5b-bc7aba0cda20
+    cluster_id: '4141884553'
+    data:
+      bib1_title: パソコンだからここまでできる!手作りカード・年賀状 NHK趣味悠々
+      bib1_author: 日本放送協会/編集
+      bib1_publisher: 東京:日本放送出版協会
+      bib1_pubdate: '2007.11'
+  - id: 9e3a1be3-a1f6-446d-b389-8918db103bf4
+    cluster_id: '4141884553'
+    data:
+      bib1_title: パソコンだからここまでできる!手作りカード・年賀状 NHK趣味悠々
+      bib1_author: 日本放送協会/編
+      bib1_publisher: 日本放送出版協会
+      bib1_pubdate: '2007'
+  '4062124335':
+  - id: b1b1416f-13b4-4d3c-bda9-7953a24c11ea
+    cluster_id: '4062124335'
+    data:
+      bib1_title: 小泉教授が選ぶ食の世界遺産 日本編
+      bib1_author: 小泉/武夫∥著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2004.6'
+  - id: 9f214877-23b1-45a1-9f2b-819a78004f3d
+    cluster_id: '4062124335'
+    data:
+      bib1_title: 小泉教授が選ぶ食の世界遺産 日本編
+      bib1_author: 小泉 武夫/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2004.06'
+  '4566003426':
+  - id: d71e7729-c18c-4e40-8850-3e1764346a03
+    cluster_id: '4566003426'
+    data:
+      bib1_title: サイレントナイト クリスマス [評論社の児]
+      bib1_author: ''
+      bib1_publisher: 評論社
+      bib1_pubdate: '1995.11'
+  - id: ad3ce8f9-512b-492a-a6c6-93f8dd5d60ef
+    cluster_id: '4566003426'
+    data:
+      bib1_title: サイレントナイト クリスマスソングブック
+      bib1_author: ベリンダ・ドウンズ/刺繍
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '1995.11'
+  '4816344861':
+  - id: e8a77c8b-ffb1-4dcc-b517-fb252dfa01cb
+    cluster_id: '4816344861'
+    data:
+      bib1_title: はじめてのレース編み&かぎ針編みレッスン 初歩の初歩からやさしくわかる
+      bib1_author: 岡 まり子/監修
+      bib1_publisher: 東京:ナツメ社
+      bib1_pubdate: '2008.04'
+  - id: f24d0364-95ba-463b-a4be-c9286f63cabf
+    cluster_id: '4816344861'
+    data:
+      bib1_title: はじめてのレース編み&かぎ針編みレッスン 初歩の初歩からやさしくわかる
+      bib1_author: 岡 まり子/監修
+      bib1_publisher: 東京:ナツメ社
+      bib1_pubdate: '2008.04'
+  '4876925496':
+  - id: bfd899bf-3f77-4bd1-954c-c58262942cd6
+    cluster_id: '4876925496'
+    data:
+      bib1_title: ふぐ星人の地球えんそく スピカみんなのえほん
+      bib1_author: 関屋 敏隆/著
+      bib1_publisher: 教育画劇
+      bib1_pubdate: '1995'
+  - id: 9d222761-9cf7-465a-b107-bad995ae255d
+    cluster_id: '4876925496'
+    data:
+      bib1_title: ふぐ星人の地球えんそく スピカみんなのえほん
+      bib1_author: 関屋 敏隆/さく・え
+      bib1_publisher: 東京:教育画劇
+      bib1_pubdate: '1995.11'
+  '4103753072':
+  - id: cc1cb032-ffdc-4cea-8057-ff3957da5cdf
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹
+      bib1_publisher: 新潮社
+      bib1_pubdate: '2009'
+  - id: 6b3e3887-8299-41f2-955f-d3fa18e1866b
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 東京:新潮社
+      bib1_pubdate: '2009.10'
+  - id: 13d69ec1-0ae6-4fc5-901a-6b538c7dba0f
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 東京:新潮社
+      bib1_pubdate: '2009.10'
+  - id: 9da034f9-8947-4bfd-b37f-1df78ce51b8c
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤/夏樹∥著
+      bib1_publisher: 新潮社
+      bib1_pubdate: '2009.10'
+  - id: 7271c97c-8657-4090-829b-b8e6adecd0de
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 新潮社
+      bib1_pubdate: '2009'
+  - id: 4fbbebc9-a3d1-47c0-8e68-f614d0b749b0
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 東京:新潮社
+      bib1_pubdate: '2009.10'
+  - id: 2f3cf442-fa7a-4ddd-98a4-61e05699e779
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 新潮社
+      bib1_pubdate: '2009.10'
+  - id: 427ecbcc-479d-4e89-ab2c-8b8b39d45416
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 東京:新潮社
+      bib1_pubdate: '2009.10'
+  - id: 3c1ab6ae-5b95-4145-a472-62f6e9f7739f
+    cluster_id: '4103753072'
+    data:
+      bib1_title: カデナ
+      bib1_author: 池澤 夏樹/著
+      bib1_publisher: 東京:新潮社
+      bib1_pubdate: '2009.10'
+  '4566004759':
+  - id: f18772c8-dc30-4ae8-b988-70db3c48ceaf
+    cluster_id: '4566004759'
+    data:
+      bib1_title: コロちゃんのこんにちはおじいちゃん コロちゃんのびっくり箱
+      bib1_author: エリック・ヒル/作
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '1997.09'
+  - id: 759b6331-fc22-43e9-8831-e377302acbe8
+    cluster_id: '4566004759'
+    data:
+      bib1_title: コロちゃんのこんにちはおじいちゃん 評論社の児童図書館・絵本の部屋
+      bib1_author: エリック・ヒル/作
+      bib1_publisher: 東京:評論社
+      bib1_pubdate: '1997.09'
+  '4594032885':
+  - id: a81eefe5-0f6e-46ec-909d-f4269275b4ab
+    cluster_id: '4594032885'
+    data:
+      bib1_title: どぶどろ (扶桑社文庫 S 12-1 昭和ミステリ秘宝)
+      bib1_author: 半村 良
+      bib1_publisher: 扶桑社
+      bib1_pubdate: '2005'
+  - id: 9710b7b8-58ca-48a2-9d6a-794e25fda801
+    cluster_id: '4594032885'
+    data:
+      bib1_title: どぶどろ-扶桑社文庫 S 12-1
+      bib1_author: 半村 良/著
+      bib1_publisher: 扶桑社
+      bib1_pubdate: '2005'
+  '4862491456':
+  - id: 19303802-4299-43fa-9917-de554e7863c8
+    cluster_id: '4862491456'
+    data:
+      bib1_title: 三輪山の大物主神さま
+      bib1_author: 寺川 真知夫/原作
+      bib1_publisher: 東方出版
+      bib1_pubdate: '2010.1'
+  - id: 55c3ff31-3ef9-49fe-b4fe-b47b098c5113
+    cluster_id: '4862491456'
+    data:
+      bib1_title: 三輪山の大物主神さま
+      bib1_author: 寺川 真知夫/原作
+      bib1_publisher: 東方出版
+      bib1_pubdate: '2010.1'
+  - id: 0fb89a2a-1e8c-4914-937c-33b681a2847c
+    cluster_id: '4862491456'
+    data:
+      bib1_title: 三輪山の大物主神さま
+      bib1_author: 寺川 真知夫/原作
+      bib1_publisher: 大阪:東方出版
+      bib1_pubdate: '2010.01'
+  '4093106460':
+  - id: 0e8d6da0-6be1-4eb6-8c0c-347e9f7e90a5
+    cluster_id: '4093106460'
+    data:
+      bib1_title: たるみはメイクでなくせます!
+      bib1_author: 山本 浩未/著
+      bib1_publisher: 小学館
+      bib1_pubdate: '2020.3'
+  - id: 16824a6d-0074-4c83-83c8-1a2f465e2299
+    cluster_id: '4093106460'
+    data:
+      bib1_title: たるみはメイクでなくせます!
+      bib1_author: 山本 浩未/著
+      bib1_publisher: 小学館
+      bib1_pubdate: '2020.3'
+  '4901823531':
+  - id: c5c111c2-2ee6-4b82-914a-7c0f4360706a
+    cluster_id: '4901823531'
+    data:
+      bib1_title: 日本の宇宙産業 vol.2
+      bib1_author: 宇宙航空研究開発機構産業連携セ
+      bib1_publisher: 日経BPコンサルティング
+      bib1_pubdate: '2010.11'
+  - id: 96b6bf61-0da4-4c97-b6b5-33365ac2e3f1
+    cluster_id: '4901823531'
+    data:
+      bib1_title: 日本の宇宙産業
+      bib1_author: 宇宙航空研究開発機構産業連携センター/編集
+      bib1_publisher: 日経BPコンサルティング
+      bib1_pubdate: '2010.11'
+  - id: 91531da7-306b-4bbc-812b-4db18db2840a
+    cluster_id: '4901823531'
+    data:
+      bib1_title: 日本の宇宙産業 vol.2 宇宙をつかうくらしが変わる
+      bib1_author: 宇宙航空研究開発機構産業連携センター/編集
+      bib1_publisher: 〔東京〕:日経BPコンサルティング
+      bib1_pubdate: '2010.11'
+  '4568431093':
+  - id: 9173bb77-1377-4125-b4aa-8981c25d875a
+    cluster_id: '4568431093'
+    data:
+      bib1_title: 虹のくじら
+      bib1_author: 大宮 エリー/絵・文
+      bib1_publisher: 美術出版社
+      bib1_pubdate: '2019.2'
+  - id: 3efd52d6-03c6-4d97-b014-8fd207af6644
+    cluster_id: '4568431093'
+    data:
+      bib1_title: 虹のくじら
+      bib1_author: 大宮 エリー/絵・文
+      bib1_publisher: 美術出版社
+      bib1_pubdate: '2019.2'
+  414080663X:
+  - id: 63c1e389-b962-4f8a-82ca-30f1a1001c7e
+    cluster_id: 414080663X
+    data:
+      bib1_title: だまされないために、わたしは経済を学んだ 村上龍We
+      bib1_author: 村上 龍/著
+      bib1_publisher: 日本放送出版協会
+      bib1_pubdate: '2002.1'
+  - id: d6d73410-f84d-437c-97df-b7fc7c28f304
+    cluster_id: 414080663X
+    data:
+      bib1_title: だまされないために、わたしは経済を学んだ Weekly Report
+      bib1_author: 村上 龍
+      bib1_publisher: 日本放送出版協会
+      bib1_pubdate: '2002'
+  - id: c8bf66e5-2db9-42cc-a4ea-4119f0b0cd08
+    cluster_id: 414080663X
+    data:
+      bib1_title: だまされないために、わたしは経済を学んだ
+      bib1_author: 村上/竜∥著
+      bib1_publisher: 日本放送出版協会
+      bib1_pubdate: '2002.1'
+  - id: 550b2740-f4cb-4b4a-8f36-a9372e3661ba
+    cluster_id: 414080663X
+    data:
+      bib1_title: だまされないために、わたしは経済を学んだ 村上竜Weekly Report
+      bib1_author: 村上 竜/著
+      bib1_publisher: 東京:日本放送出版協会
+      bib1_pubdate: '2002.01'
+  '4006023111':
+  - id: f37953de-d496-43e5-9839-15177eaf739c
+    cluster_id: '4006023111'
+    data:
+      bib1_title: 大審問官スターリン
+      bib1_author: 亀山 郁夫/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2019.9'
+  - id: 318373cf-b660-416b-bcd4-596c490ba780
+    cluster_id: '4006023111'
+    data:
+      bib1_title: 大審問官スターリン [岩波現代文]
+      bib1_author: 亀山郁夫/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2019.9'
+  - id: b701e078-3957-40e2-adfc-b850078cd86e
+    cluster_id: '4006023111'
+    data:
+      bib1_title: 大審問官スターリン
+      bib1_author: 亀山 郁夫/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2019.9'
+  400500492X:
+  - id: b9d2b2f4-2a7e-4a47-bf3a-8b0bf26469a9
+    cluster_id: 400500492X
+    data:
+      bib1_title: ファンタジーが生まれるとき  『魔女の宅急便』とわたし
+      bib1_author: 角野 栄子/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2004.12'
+  - id: 587f30b9-e31e-4ffb-a976-490766bc6d1b
+    cluster_id: 400500492X
+    data:
+      bib1_title: ファンタジーが生まれるとき-「魔女の宅急便」とわたし
+      bib1_author: 角野 栄子/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2004'
+  '4022208163':
+  - id: b8f21b21-0cc3-4803-b485-575dcd1d49b7
+    cluster_id: '4022208163'
+    data:
+      bib1_title: 朝日ジュニア学習年鑑 2015
+      bib1_author: ''
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.03'
+  - id: a5b42ed6-db49-4d39-b718-887bafabdf8b
+    cluster_id: '4022208163'
+    data:
+      bib1_title: 朝日ジュニア学習年鑑 2015
+      bib1_author: ''
+      bib1_publisher: 朝日新聞出版
+      bib1_pubdate: '201503'
+  - id: 83fbe0b8-fbcd-48a6-8081-316a82f45ee5
+    cluster_id: '4022208163'
+    data:
+      bib1_title: 朝日ジュニア学習年鑑 2015
+      bib1_author: ''
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.03'
+  - id: 2f7daf65-cec5-480c-a394-e58bd513a4b3
+    cluster_id: '4022208163'
+    data:
+      bib1_title: 朝日ジュニア学習年鑑 2015
+      bib1_author: ''
+      bib1_publisher: 東京:朝日新聞出版
+      bib1_pubdate: '2015.03'
+  '4866730854':
+  - id: bf25aa35-bf45-45bf-9160-68586796d32b
+    cluster_id: '4866730854'
+    data:
+      bib1_title: 世界でいちばん素敵な西洋美術の教室
+      bib1_author: 永井 龍之介/監修
+      bib1_publisher: 三才ブックス
+      bib1_pubdate: '2018.10'
+  - id: cdbf9d81-70e6-4742-8673-0ccc0b87dd16
+    cluster_id: '4866730854'
+    data:
+      bib1_title: 世界でいちばん素敵な西洋美術の教室  The World’s Most Wonderful Classroom of Western
+        Art
+      bib1_author: 永井 龍之介/監修
+      bib1_publisher: 東京:三才ブックス
+      bib1_pubdate: '2018.10'
+  - id: 06735834-4d51-4668-9601-41415d51eb2f
+    cluster_id: '4866730854'
+    data:
+      bib1_title: 世界でいちばん素敵な西洋美術の教室
+      bib1_author: 永井 龍之介/監修
+      bib1_publisher: 三才ブックス
+      bib1_pubdate: '2018.10'
+  - id: caf6e21e-c8e9-4a3a-a606-cf900e0172bf
+    cluster_id: '4866730854'
+    data:
+      bib1_title: 世界でいちばん素敵な 西洋美術の教室
+      bib1_author: 永井 龍之介
+      bib1_publisher: 三才ブックス
+      bib1_pubdate: '2018'
+  '4413211359':
+  - id: 13b61515-a457-42cb-aca9-004f8f98ee98
+    cluster_id: '4413211359'
+    data:
+      bib1_title: 医者も驚いた!ざんねんな人体のしくみ
+      bib1_author: 工藤 孝文/著
+      bib1_publisher: 青春出版社
+      bib1_pubdate: '2019.5'
+  - id: a1ecd46d-564c-4be5-8d13-11bb2c514a70
+    cluster_id: '4413211359'
+    data:
+      bib1_title: 医者も驚いた!ざんねんな人体のしくみ
+      bib1_author: 工藤 孝文/著
+      bib1_publisher: 青春出版社
+      bib1_pubdate: '2019.5'
+  406217099X:
+  - id: 237e82c0-1af9-47e0-bb9b-3d92dba1cb89
+    cluster_id: 406217099X
+    data:
+      bib1_title: 米村でんじろうのイッキによめる!おもしろ科学 小学1年生
+      bib1_author: 米村 でんじろう
+      bib1_publisher: 講談社
+      bib1_pubdate: '201108'
+  - id: 2b73d6b9-ad1e-48c4-8dc3-7685e2001baa
+    cluster_id: 406217099X
+    data:
+      bib1_title: 米村でんじろうのイッキによめる!おもしろ科学 小学1年生
+      bib1_author: 米村 でんじろう/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2011.08'
+  - id: 0f31c544-3128-47ed-966d-1a5f61857456
+    cluster_id: 406217099X
+    data:
+      bib1_title: 米村でんじろうのイッキによめる!おもしろ科学 小学1年生
+      bib1_author: 米村 でんじろう/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2011.08'
+  - id: 51e2f136-473b-4fd4-857b-916c239cd1bf
+    cluster_id: 406217099X
+    data:
+      bib1_title: 米村でんじろうのイッキによめる!おもしろ科学 小学1年生
+      bib1_author: 米村 でんじろう/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2011.08'
+  '4062853086':
+  - id: 29248304-859c-4424-b29c-de305a9faccf
+    cluster_id: '4062853086'
+    data:
+      bib1_title: トキメキ・図書館 PART2 「図書館登校」の女の子?
+      bib1_author: 服部 千春/著
+      bib1_publisher: 講談社
+      bib1_pubdate: '2012'
+  - id: 1a8cbb28-7413-4c5b-bd0b-c4f1b04edf57
+    cluster_id: '4062853086'
+    data:
+      bib1_title: トキメキ〓図書館 PART2 講談社青い鳥文庫 243-14
+      bib1_author: 服部 千春/作
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2012.09'
+  - id: d0b03aa6-70c8-4d34-b6e6-7434fa372dbd
+    cluster_id: '4062853086'
+    data:
+      bib1_title: トキメキ❤図書館 PART2 講談社青い鳥文庫 243-14
+      bib1_author: 服部 千春/作
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2012.09'
+  - id: 03d70002-f1bd-4a14-b11c-96ef1e9151a5
+    cluster_id: '4062853086'
+    data:
+      bib1_title: トキメキ♡図書館 PART2 講談社青い鳥文庫 243-14
+      bib1_author: 服部 千春/作
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2012.09'
+  - id: a579eb59-a0c7-4466-b63c-866ff732d204
+    cluster_id: '4062853086'
+    data:
+      bib1_title: トキメキ〓図書館 PART2 講談社青い鳥文庫 243-14
+      bib1_author: 服部 千春/作
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '2012.09'
+  '4086016389':
+  - id: ac34b10d-90f9-4688-9fd5-9845ab45cefc
+    cluster_id: '4086016389'
+    data:
+      bib1_title: ひみつの陰陽師 3
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: ef542eeb-1dab-4918-acad-3314a6952e11
+    cluster_id: '4086016389'
+    data:
+      bib1_title: ひみつの陰陽師 3 みっつ、三日夜の餅をあなたと コバルト文庫 あ23-3
+      bib1_author: 藍川 竜樹/著
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2012.05'
+  '4000610406':
+  - id: 7a670a9d-8ef9-454f-9348-ba3f5c33af69
+    cluster_id: '4000610406'
+    data:
+      bib1_title: 日本海ものがたり 世界地図からの旅
+      bib1_author: 中野 美代子/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2015.04'
+  - id: 39775b2a-0769-47a0-b928-541d78ca28e6
+    cluster_id: '4000610406'
+    data:
+      bib1_title: 日本海ものがたり-世界地図からの旅
+      bib1_author: 中野 美代子/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2015.04'
+  - id: b5333b90-0aa7-40d3-a632-b31645eb8bc9
+    cluster_id: '4000610406'
+    data:
+      bib1_title: 日本海ものがたり 世界地図からの旅
+      bib1_author: 中野 美代子/著
+      bib1_publisher: 東京:岩波書店
+      bib1_pubdate: '2015.04'
+  - id: 9d9c1979-2026-410b-8245-0f1dfae45abc
+    cluster_id: '4000610406'
+    data:
+      bib1_title: 日本海ものがたり
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: fecbef2f-60d1-4a3b-8aee-36b9a292bc2c
+    cluster_id: '4000610406'
+    data:
+      bib1_title: 日本海ものがたり 世界地図か
+      bib1_author: 中野 美代子/著
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2015.4'
+  '4635140059':
+  - id: d49af517-620f-41cb-a731-129a934e8ba2
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶 岩と雪の7章
+      bib1_author: 山野井 泰史/著
+      bib1_publisher: 東京:山と渓谷社
+      bib1_pubdate: '2004.04'
+  - id: 65b8a25d-e977-4909-bfb9-842857ac060c
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶 岩と雪の7章
+      bib1_author: 山野井 泰史
+      bib1_publisher: 山と溪谷社
+      bib1_pubdate: '2004'
+  - id: 027d6985-289c-40f2-9e09-eb654fb77808
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶
+      bib1_author: 山野井 泰史/著
+      bib1_publisher: 山と渓谷社
+      bib1_pubdate: '2004.4'
+  - id: aab6c5ab-9354-4662-b343-dfbac6a4fc6d
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶 岩と雪の7章
+      bib1_author: 山野井/泰史∥著
+      bib1_publisher: 山と渓谷社
+      bib1_pubdate: '2004.4'
+  - id: e4f32992-1eca-401d-a2c7-4a5de04342b5
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶 岩と雪の7
+      bib1_author: 山野井 泰史/著
+      bib1_publisher: 山と渓谷社
+      bib1_pubdate: '2004.4'
+  - id: 3b60efec-030b-41a2-84a1-47ca715afde3
+    cluster_id: '4635140059'
+    data:
+      bib1_title: 垂直の記憶 岩と雪の7章
+      bib1_author: 山野井 泰史/著
+      bib1_publisher: 東京:山と渓谷社
+      bib1_pubdate: '2004.04'
+  '4591077128':
+  - id: 6807484f-17ab-45a2-9530-f63b578faa49
+    cluster_id: '4591077128'
+    data:
+      bib1_title: おこりんぼクランキーのしっぱい きかんしゃトーマスとなかまたち
+      bib1_author: ウィルバート・オードリー/原作
+      bib1_publisher: 東京:ポプラ社
+      bib1_pubdate: '2003'
+  - id: dbe8e4c8-5080-4a5a-8d18-f02b060bc4ef
+    cluster_id: '4591077128'
+    data:
+      bib1_title: おこりんぼクランキーのしっぱい きかんしゃトーマスとなかまたち
+      bib1_author: ウィルバート・オードリー/原作
+      bib1_publisher: 東京:ポプラ社
+      bib1_pubdate: '2003'
+  '4000110462':
+  - id: 544a8ef9-88aa-4bb5-ad84-9514780ebe23
+    cluster_id: '4000110462'
+    data:
+      bib1_title: 岩波講座現代化学への入門 16
+      bib1_author: 岡崎 廉治/[ほか]編集委員
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2000.12'
+  - id: e4cb4f75-203f-4148-8724-27314feb1faa
+    cluster_id: '4000110462'
+    data:
+      bib1_title: 岩波講座現代化学への入門
+      bib1_author: 岡崎 廉治/[ほか]編集委員
+      bib1_publisher: 岩波書店
+      bib1_pubdate: '2000.12'
+  '4043611048':
+  - id: 447acca2-f7ef-4106-a6c2-959b65fd8988
+    cluster_id: '4043611048'
+    data:
+      bib1_title: あやし 角川文庫
+      bib1_author: 宮部 みゆき/〔著〕
+      bib1_publisher: 東京:角川書店
+      bib1_pubdate: '2003.04'
+  - id: 64d1836f-727f-4088-a911-8b4e31aa951e
+    cluster_id: '4043611048'
+    data:
+      bib1_title: あやし-角川文庫 み 28-4 怪BOOKS
+      bib1_author: 宮部 みゆき/著
+      bib1_publisher: 角川書店
+      bib1_pubdate: '2003'
+  '4893963589':
+  - id: f8ae9f27-7faf-43fa-aca3-de75e8e64582
+    cluster_id: '4893963589'
+    data:
+      bib1_title: 'カルシウムたっぷりのおかず '
+      bib1_author: 有元 葉子/料理指導
+      bib1_publisher: 東京:パッチワーク通信社
+      bib1_pubdate: '1998.01'
+  - id: a9cf7e05-0512-4489-9fa8-7e626d7e837e
+    cluster_id: '4893963589'
+    data:
+      bib1_title: カルシウムたっぷりのおかず 不足しがちな栄養素をおいしく食べるアイデア
+      bib1_author: 有元/葉子∥料理指導
+      bib1_publisher: パッチワーク通信社
+      bib1_pubdate: '1998.1'
+  '4758437858':
+  - id: cd349070-76d9-4eda-9678-47ad4c484a27
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り ハルキ文庫 さ8-43
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 東京:角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 816a8f33-4f8c-4cdc-955c-ede0b6570172
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 7306de73-d114-4bd7-926c-fbe0c78dce4a
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り-鎌倉河岸捕物控 23の巻
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 35c8a51d-811e-4baf-91dd-4d8916293134
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り 鎌倉河岸捕物控 23の巻
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 東京:角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 7034353b-7f23-4809-a95a-d42528659caa
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り (鎌倉河岸捕物控 23 ハルキ文庫 き 8-43 時代小説文庫)
+      bib1_author: 佐伯 泰英
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013'
+  - id: f9e3cb08-3fd8-4090-8b09-4e529f8337e8
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り (鎌倉河岸捕物控 23 ハルキ文庫 き 8-43 時代小説文庫)
+      bib1_author: 佐伯 泰英
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013'
+  - id: 72075a4c-98b3-4d57-95d8-4cdc1a2a8cb2
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り ハルキ文庫 さ8-43
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 東京:角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 4c58752a-4d0e-4bb2-82af-163b89967c07
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り
+      bib1_author: 佐伯/泰英∥著
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 0618d948-9050-4e1c-b2b1-6818b2b17c61
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り ハルキ文庫 さ8-43
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 東京:角川春樹事務所
+      bib1_pubdate: '2013.11'
+  - id: 7ec8219a-9156-427d-a8d7-01bfe551f9fb
+    cluster_id: '4758437858'
+    data:
+      bib1_title: うぶすな参り 鎌倉河岸捕物控 23の巻
+      bib1_author: 佐伯 泰英/著
+      bib1_publisher: 角川春樹事務所
+      bib1_pubdate: '2013.11'
+  '4906679099':
+  - id: 0aad7994-b98c-4412-b1e0-13576df49299
+    cluster_id: '4906679099'
+    data:
+      bib1_title: 京都古地図めぐり 古地図でながめる京都の歴史
+      bib1_author: 伊東 宗裕/著
+      bib1_publisher: 京都:京都創文社
+      bib1_pubdate: '2011.10'
+  - id: 27e3b8e7-c336-4dcb-bcc9-c1d64adcc1aa
+    cluster_id: '4906679099'
+    data:
+      bib1_title: 京都古地図めぐり
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: 8cbe8804-b2a9-44a1-8758-57ce6aa2f2c7
+    cluster_id: '4906679099'
+    data:
+      bib1_title: 京都古地図めぐり 古地図でな
+      bib1_author: 伊東 宗裕/著
+      bib1_publisher: 京都創文社
+      bib1_pubdate: '2011.10'
+  '4484003112':
+  - id: 7e76e869-e88f-4a5f-bbe0-f22791c248ee
+    cluster_id: '4484003112'
+    data:
+      bib1_title: ヒトに最も近い類人猿ボノボ
+      bib1_author: フランス・ドゥ・ヴァール/著
+      bib1_publisher: TBSブリタニカ
+      bib1_pubdate: '2000.8'
+  - id: 34401179-3385-4262-a603-f6800b446df9
+    cluster_id: '4484003112'
+    data:
+      bib1_title: ヒトに最も近い類人猿ボノボ
+      bib1_author: フランス ドウブア-ル/著
+      bib1_publisher: 東京:TBSブリタニカ
+      bib1_pubdate: '2000.08'
+  '4626014054':
+  - id: a436c375-182b-4422-b92a-ed103763231c
+    cluster_id: '4626014054'
+    data:
+      bib1_title: 系図纂要 第9冊 下
+      bib1_author: 岩沢愿彦/監修
+      bib1_publisher: 名著出版
+      bib1_pubdate: '1991.6'
+  - id: db1380c1-7cfd-4e08-8f89-21c3994f61fc
+    cluster_id: '4626014054'
+    data:
+      bib1_title: 系図纂要 第9冊下
+      bib1_author: 岩沢 愿彦/監修
+      bib1_publisher: 名著出版
+      bib1_pubdate: '1991.6'
+  '4529046982':
+  - id: 13b333ee-c8bb-4371-922a-79d4f61ceb86
+    cluster_id: '4529046982'
+    data:
+      bib1_title: かごとかご雑貨 3 エコクラフトで、和風を楽しむ
+      bib1_author: ''
+      bib1_publisher: 日本ヴォーグ社
+      bib1_pubdate: '200905'
+  - id: 9d430a4a-be64-43a1-83f8-49724db31c7b
+    cluster_id: '4529046982'
+    data:
+      bib1_title: かごとかご雑貨 3 エコクラフトで、和風を楽しむ
+      bib1_author: ''
+      bib1_publisher: 東京:日本ヴォーグ社
+      bib1_pubdate: '2009.05'
+  - id: b70912de-e30b-4c65-b3f6-9096da505b8b
+    cluster_id: '4529046982'
+    data:
+      bib1_title: かごとかご雑貨 3
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  - id: a2df3f2b-aa5e-4d82-bcb5-c25d291b5620
+    cluster_id: '4529046982'
+    data:
+      bib1_title: エコクラフトで、和風を楽しむ かごとかご雑貨 3
+      bib1_author: ''
+      bib1_publisher: 日本ヴォーグ社
+      bib1_pubdate: '2009'
+  '4990066618':
+  - id: 62c49d42-cf9a-4119-b51c-6288897411f0
+    cluster_id: '4990066618'
+    data:
+      bib1_title: 歯は臓器だった -歯は命とつながっていた-
+      bib1_author: 村津 和正
+      bib1_publisher: KOS九州口腔健康化学センター
+      bib1_pubdate: '2001'
+  - id: 75b2129f-e3c6-46f4-81a5-64eb07b3ff00
+    cluster_id: '4990066618'
+    data:
+      bib1_title: 歯は臓器だった 第2版 歯は命とつながっていた
+      bib1_author: 村津 和正/著
+      bib1_publisher: 福岡:九州口腔健康科学センター
+      bib1_pubdate: '2005'
+  - id: d52b64e0-e09b-4f6d-9ee0-8c12e3718365
+    cluster_id: '4990066618'
+    data:
+      bib1_title: 歯は臓器だった 歯は命とつながっていた
+      bib1_author: 村津 和正/著
+      bib1_publisher: 福岡:KOS九州口腔健康科学センター
+      bib1_pubdate: '2001.03'
+  '4834081540':
+  - id: 47a9a062-407d-4bb0-87d9-a0e375dc8b01
+    cluster_id: '4834081540'
+    data:
+      bib1_title: 菜の子ちゃんと龍の子 福音館創作童話シリーズ
+      bib1_author: 富安 陽子/作
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2015.03'
+  - id: 01615343-8fe5-44e9-9343-ed4954344484
+    cluster_id: '4834081540'
+    data:
+      bib1_title: 菜の子ちゃんと龍の子 福音館創作童話シリーズ
+      bib1_author: 富安 陽子/作
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2015.03'
+  - id: 916b0dab-f962-4265-9020-13da938b9e25
+    cluster_id: '4834081540'
+    data:
+      bib1_title: 菜の子ちゃんと龍の子 福音館創作童話シリーズ
+      bib1_author: 富安 陽子/作
+      bib1_publisher: 東京:福音館書店
+      bib1_pubdate: '2015.03'
+  '4093865264':
+  - id: d35e6ec4-7a75-411b-b978-8a9e8f019f17
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ 海神
+      bib1_author: 藤岡 陽子/著
+      bib1_publisher: 東京:小学館
+      bib1_pubdate: '2018.11'
+  - id: 18aea9ec-78d3-48f4-84a6-feed89b76338
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: 藤岡 陽子/著
+      bib1_publisher: 東京:小学館
+      bib1_pubdate: '2018.11'
+  - id: 205fb980-c3a4-4f3e-a102-4435efe7a57c
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: 藤岡/陽子∥著
+      bib1_publisher: 小学館
+      bib1_pubdate: '2018.11'
+  - id: 37b12293-11a7-4e77-8903-c42eac919558
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: 藤岡 陽子
+      bib1_publisher: 小学館
+      bib1_pubdate: '201811'
+  - id: abaadced-c5cb-4c76-b7f9-90436e9f524a
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ 海神
+      bib1_author: 藤岡 陽子/著
+      bib1_publisher: 小学館
+      bib1_pubdate: '2018.11'
+  - id: 8558a544-dc7a-4e60-a595-640c644df686
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: 藤岡 陽子/著
+      bib1_publisher: 東京:小学館
+      bib1_pubdate: '2018.11'
+  - id: 15cff0ba-6bec-4294-9218-2eac79817ce8
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: 藤岡陽子/著
+      bib1_publisher: 小学館
+      bib1_pubdate: '2018.11'
+  - id: a480be5e-a331-41a7-becc-984d8d30cfa2
+    cluster_id: '4093865264'
+    data:
+      bib1_title: 海とジイ
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4784515097':
+  - id: a6bfc9eb-af37-4031-9a33-bb74adb55e27
+    cluster_id: '4784515097'
+    data:
+      bib1_title: みちのく銃後の残響 無告の戦禍
+      bib1_author: 野添 憲治/著
+      bib1_publisher: 社会評論社
+      bib1_pubdate: '2012.6'
+  - id: 863ddcfe-4799-4821-8fce-33e729031241
+    cluster_id: '4784515097'
+    data:
+      bib1_title: みちのく銃後の残響
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4163726608':
+  - id: cc53d181-e763-4074-8f34-978a167997e3
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 東京:文藝春秋
+      bib1_pubdate: '2010.04'
+  - id: 10c50bb9-ebff-4940-b573-d5bd80547fd9
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 東京:文藝春秋
+      bib1_pubdate: '2010.04'
+  - id: c73f9584-b39e-43fc-9c54-c300693da1fd
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010'
+  - id: b2b34142-bd33-452e-adb1-0245412c6e39
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 東京:文藝春秋
+      bib1_pubdate: '2010.04'
+  - id: 5b9ff690-3cfa-4ee7-84a0-61da6aeb18ee
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010'
+  - id: bc3beb4a-81e2-4c1b-b3e3-9589605d1c91
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '2010'
+  - id: b89ce85d-5db9-4055-8a71-4f03f94c9acc
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子
+      bib1_publisher: 文藝春秋
+      bib1_pubdate: '201004'
+  - id: 84b956cf-fcd4-41ec-a48e-22a2a845a049
+    cluster_id: '4163726608'
+    data:
+      bib1_title: いいんだか悪いんだか
+      bib1_author: 林 真理子/著
+      bib1_publisher: 東京:文藝春秋
+      bib1_pubdate: '2010.04'
+  '4062097710':
+  - id: be270970-3b2d-4b9f-9a63-569eedf86c36
+    cluster_id: '4062097710'
+    data:
+      bib1_title: 御町見役うずら伝右衛門 上
+      bib1_author: 東郷 隆/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '1999.09'
+  - id: 8997da56-a499-41ee-b5ee-b2372dde6208
+    cluster_id: '4062097710'
+    data:
+      bib1_title: 御町見役うずら伝右衛門 上
+      bib1_author: 東郷/隆∥著
+      bib1_publisher: 講談社
+      bib1_pubdate: '1999.9'
+  - id: 8159eab6-f3e7-4c30-b88c-5fd724f8effc
+    cluster_id: '4062097710'
+    data:
+      bib1_title: 御町見役うずら伝右衛門 上
+      bib1_author: 東郷 隆/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '1999.09'
+  - id: 55ae8389-2cc3-421a-a38a-ef5e7f70cb3c
+    cluster_id: '4062097710'
+    data:
+      bib1_title: 御町見役うずら伝右衛門 上
+      bib1_author: 東郷 隆/著
+      bib1_publisher: 東京:講談社
+      bib1_pubdate: '1999.09'
+  '4062934302':
+  - id: 496d0a2d-8600-4295-ad6d-e00ed25f6c46
+    cluster_id: '4062934302'
+    data:
+      bib1_title: 猫柳十一弦の失敗
+      bib1_author: 北山 猛邦/[著]
+      bib1_publisher: 講談社
+      bib1_pubdate: '2016.7'
+  - id: 662590ea-20fd-4087-ab98-01155522157c
+    cluster_id: '4062934302'
+    data:
+      bib1_title: 猫柳十一弦の失敗
+      bib1_author: 北山 猛邦/[著]
+      bib1_publisher: 講談社
+      bib1_pubdate: '2016.7'
+  '4083214007':
+  - id: ae6e0578-41ff-40e2-b035-8bd51c74b39c
+    cluster_id: '4083214007'
+    data:
+      bib1_title: ラストサバイバル 〔2〕 生き残りゲーム
+      bib1_author: 大久保 開/作
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2017.10'
+  - id: 11ce7e94-4708-4e89-9551-11047c6aa410
+    cluster_id: '4083214007'
+    data:
+      bib1_title: ラストサバイバル 〔2〕 生き残りゲーム
+      bib1_author: 大久保 開/作
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2017.10'
+  - id: 735032c1-d15b-4c44-af26-4b50dcd6ecf5
+    cluster_id: '4083214007'
+    data:
+      bib1_title: ラストサバイバル 〔2〕 生き残りゲーム
+      bib1_author: 大久保 開/作
+      bib1_publisher: 東京:集英社
+      bib1_pubdate: '2017.10'
+  - id: 686bb4a5-4c23-4186-848a-48e95c271282
+    cluster_id: '4083214007'
+    data:
+      bib1_title: ラストサバイバル [2]
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4336056250':
+  - id: fc1b1a03-4b12-4a79-b554-953d04b4640e
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー/作
+      bib1_publisher: 東京:国書刊行会
+      bib1_pubdate: '2012.12'
+  - id: e8baf5fd-a8ed-449d-b38c-58db11a66d0b
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー/作
+      bib1_publisher: 東京:国書刊行会
+      bib1_pubdate: '2012.12'
+  - id: c4aa38ef-4fb1-47c9-93e1-feefb6a977d2
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦  図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー/作
+      bib1_publisher: 東京:国書刊行会
+      bib1_pubdate: '2012.12'
+  - id: 75e227b0-86f3-45ea-b176-d5e94c9c4065
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー
+      bib1_publisher: 国書刊行会
+      bib1_pubdate: '201212'
+  - id: 665c442c-30a0-4e2e-a76d-9ab34fda2751
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー/著
+      bib1_publisher: 国書刊行会
+      bib1_pubdate: '2012'
+  - id: 2143846b-3c1e-4cbe-96fd-95a7ac74a159
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー/作
+      bib1_publisher: 東京:国書刊行会
+      bib1_pubdate: '2012.12'
+  - id: e2bf6ac1-9a79-4991-b5f7-e6cc4825a418
+    cluster_id: '4336056250'
+    data:
+      bib1_title: 3万冊の本を救ったアリーヤさんの大作戦 図書館員の本当のお話
+      bib1_author: マーク・アラン・スタマティー∥作
+      bib1_publisher: 国書刊行会
+      bib1_pubdate: '2012.12'
+  '4798701580':
+  - id: c706735d-28d0-41ec-8a44-ad3856791115
+    cluster_id: '4798701580'
+    data:
+      bib1_title: ルポ国家権力
+      bib1_author: 青木 理/著
+      bib1_publisher: 東京:トランスビュー
+      bib1_pubdate: '2015.03'
+  - id: 42262210-b33c-42aa-8cb0-e7ce2e32dea3
+    cluster_id: '4798701580'
+    data:
+      bib1_title: ルポ国家権力
+      bib1_author: ''
+      bib1_publisher: ''
+      bib1_pubdate: ''
+  '4763806904':
+  - id: 0654bffc-c184-4751-84d9-a3eaaba94c2d
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ
+      bib1_author: 京都市教育委員会京都市学校歴史博物館/編
+      bib1_publisher: 京都新聞出版センター
+      bib1_pubdate: '2016.10'
+  - id: f1062d50-be63-484e-935b-d7151d4522af
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ 近代京都の
+      bib1_author: 京都市教育委員会京都市学校歴史
+      bib1_publisher: 京都新聞出版センター
+      bib1_pubdate: '2016.10'
+  - id: 7cd98380-67d7-4c11-95fe-0d455c429017
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ-近代京都の学校史・美術史
+      bib1_author: 京都市教育委員会京都市学校歴史博物館/編
+      bib1_publisher: 京都:京都新聞出版センター
+      bib1_pubdate: '2016.10'
+  - id: 6ffececb-5e96-4e5f-9e74-42ac24ea71d9
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ  近代京都の学校史・美術史
+      bib1_author: 京都市教育委員会京都市学校歴史博物館/編
+      bib1_publisher: 京都:京都新聞出版センター
+      bib1_pubdate: '2016.10'
+  - id: e92ef7c6-c79a-4c18-8350-75f3b7776619
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ
+      bib1_author: 京都市教育委員会京都市学校歴史博物館/編
+      bib1_publisher: 京都新聞出版センター
+      bib1_pubdate: '2016.10'
+  - id: da89c28c-a0af-447c-8cf0-8c02e069a16f
+    cluster_id: '4763806904'
+    data:
+      bib1_title: 学びやタイムスリップ 近代京都の学校史・美術史
+      bib1_author: 京都市教育委員会京都市学校歴史博物館
+      bib1_publisher: 京都新聞出版センター
+      bib1_pubdate: '201610'
+  463423260X:
+  - id: fc1f686c-60dd-4da3-95bd-a71f75a186eb
+    cluster_id: 463423260X
+    data:
+      bib1_title: 京都府の歴史 県史シリーズ 26
+      bib1_author: 赤松 俊秀/編著
+      bib1_publisher: 東京:山川出版社
+      bib1_pubdate: '1988'
+  - id: 785ebec9-dc0b-45fb-a961-dceeab9406ea
+    cluster_id: 463423260X
+    data:
+      bib1_title: 京都府の歴史 県史シリーズ 26
+      bib1_author: 赤松 俊秀/編著
+      bib1_publisher: 東京:山川出版社
+      bib1_pubdate: '1988'
+  - id: 3c5b2c33-3e4a-4d89-b047-bc0de66ac84b
+    cluster_id: 463423260X
+    data:
+      bib1_title: 京都府の歴史
+      bib1_author: 赤松 俊秀/編著
+      bib1_publisher: 山川出版社
+      bib1_pubdate: '1988'
+  - id: 5d62eebf-82a7-4ea1-9f33-b8a48a0b5ea8
+    cluster_id: 463423260X
+    data:
+      bib1_title: 京都府の歴史 (県史シリーズ 26)
+      bib1_author: 赤松 俊秀
+      bib1_publisher: 山川出版社
+      bib1_pubdate: '1969'
+  - id: 9a1e85d0-327a-4e36-bc1f-9973f7a87765
+    cluster_id: 463423260X
+    data:
+      bib1_title: 京都府の歴史
+      bib1_author: 赤松 俊秀/編著
+      bib1_publisher: 山川出版社
+      bib1_pubdate: '1988'
+  '4494019356':
+  - id: f6ee8b83-9be4-4355-95f6-efee95f15d82
+    cluster_id: '4494019356'
+    data:
+      bib1_title: サッコがいく 童心社・新創作シリーズ
+      bib1_author: 泉 啓子/作
+      bib1_publisher: 東京:童心社
+      bib1_pubdate: '1994.08'
+  - id: 60640344-fab5-4324-a6b7-be509142653a
+    cluster_id: '4494019356'
+    data:
+      bib1_title: サッコがいく [ 童心社 ・新]
+      bib1_author: 泉啓子/作
+      bib1_publisher: ''
+      bib1_pubdate: '1994.8'
+  - id: 6588e49c-62c1-4cab-ac2e-6ac28f37e3e2
+    cluster_id: '4494019356'
+    data:
+      bib1_title: サッコがいく  童心社・新創作シリーズ
+      bib1_author: 泉 啓子/作
+      bib1_publisher: 東京:童心社
+      bib1_pubdate: '1994.08'

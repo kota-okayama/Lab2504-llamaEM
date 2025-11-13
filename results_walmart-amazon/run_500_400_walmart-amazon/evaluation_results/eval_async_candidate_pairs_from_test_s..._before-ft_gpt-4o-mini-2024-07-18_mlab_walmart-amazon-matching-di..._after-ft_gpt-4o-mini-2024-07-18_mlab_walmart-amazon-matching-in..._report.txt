@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-07 09:54:44
+
+## 評価対象
+- 書誌データ: benchmark/product_walmart_amazon/refined/topN_small_clusters/1k/subsets/test_subset_0.yml
+- K近傍ペアリスト: results_walmart-amazon/run_500_400_walmart-amazon/llm_evaluation_pairs/candidate_pairs_from_test_subset_0_k10.csv (2919 ペア)
+- 全レコード数: 459
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 842.96秒
+- ファインチューニング後モデル評価時間: 1456.71秒
+- 平均処理時間（前）: 0.289秒/ペア
+- 平均処理時間（後）: 0.499秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-diversity-0904-400:CCtQGanW)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 34                 | FN: 2                 
+  Actual: Negative  | FP: 39                 | TN: 2844              
+- 適合率: 0.4658, 再現率: 0.9444, F1: 0.6239
+- エラー数: 0
+
+### クラスタリング評価（前）
+- ARI: 0.4623
+- NMI: 0.9882
+- Homogeneity: 0.9773, Completeness: 0.9993, V-measure: 0.9882
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-inconsistency-0907-400:CCtTFBNK)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 24                 | FN: 12                
+  Actual: Negative  | FP: 424                | TN: 2459              
+- 適合率: 0.0536, 再現率: 0.6667, F1: 0.0992
+- エラー数: 0
+
+### クラスタリング評価（後）
+- ARI: 0.0009
+- NMI: 0.6432
+- Homogeneity: 0.4762, Completeness: 0.9906, V-measure: 0.6432
+
+## 全ペア推論評価
+### ファインチューニング前モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-diversity-0904-400:CCtQGanW)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 34                 | FN: 2                 
+  Actual: Negative  | FP: 77                 | TN: 104998            
+- 適合率: 0.3063, 再現率: 0.9444, F1: 0.4626
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:walmart-amazon-matching-inconsistency-0907-400:CCtTFBNK)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 27                 | FN: 9                 
+  Actual: Negative  | FP: 34441              | TN: 70634             
+- 適合率: 0.0008, 再現率: 0.7500, F1: 0.0016
+
+## 改善度
+- F1スコア改善: -0.5247
+- ARI改善: -0.4614
+- 全ペアF1改善: -0.4610

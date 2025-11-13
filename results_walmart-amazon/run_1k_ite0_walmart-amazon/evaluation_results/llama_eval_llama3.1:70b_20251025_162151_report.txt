@@ -1,0 +1,26 @@
+# Llama製品マッチング評価レポート
+日付: 2025-10-25 16:21:52
+
+## 評価対象
+- 製品データ: benchmark/product_walmart_amazon/1k/test_subset_1.yml
+- 候補ペアリスト: results_walmart-amazon/run_1k_ite0_walmart-amazon/llm_evaluation_pairs/candidate_pairs_from_test_subset_1_k10.csv (6993 ペア)
+- 使用モデル: llama3.1:70b
+- Ollama URL: http://localhost:11434
+
+## 処理時間
+- 評価時間: 23381.13秒
+- 平均処理時間: 3.344秒/ペア
+
+## ペアワイズ評価結果
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 36                 | FN: 2                 
+  Actual: Negative  | FP: 4                  | TN: 6951              
+- 適合率: 0.9000
+- 再現率: 0.9474
+- F1スコア: 0.9231
+- エラー数: 0
+
+## エラー詳細
+エラーは発生しませんでした。

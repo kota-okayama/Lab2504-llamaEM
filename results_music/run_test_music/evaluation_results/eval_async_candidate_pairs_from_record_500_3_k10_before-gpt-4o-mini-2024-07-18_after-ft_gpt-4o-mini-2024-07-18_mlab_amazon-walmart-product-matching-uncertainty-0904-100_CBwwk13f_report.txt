@@ -1,0 +1,64 @@
+# ファインチューニング性能評価レポート（非同期版）
+日付: 2025-09-04 15:20:42
+
+## 評価対象
+- 書誌データ: benchmark/music_lepizig_20241024/1k/subsets/record_500_3.yml
+- K近傍ペアリスト: results_music/run_test_music/llm_evaluation_pairs/candidate_pairs_from_record_500_3_k10.csv (1 ペア)
+- 全レコード数: 2
+
+## 処理時間
+- ファインチューニング前モデル評価時間: 1.70秒
+- ファインチューニング後モデル評価時間: 5.91秒
+- 平均処理時間（前）: 1.702秒/ペア
+- 平均処理時間（後）: 5.909秒/ペア
+
+## K近傍ペア評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 0                  | FN: 0                 
+  Actual: Negative  | FP: 0                  | TN: 1                 
+- 適合率: 0.0000, 再現率: 0.0000, F1: 0.0000
+- エラー数: 0
+
+### クラスタリング評価（前）
+- ARI: 1.0000
+- NMI: 1.0000
+- Homogeneity: 1.0000, Completeness: 1.0000, V-measure: 1.0000
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:amazon-walmart-product-matching-uncertainty-0904-100:CBwwk13f)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 0                  | FN: 0                 
+  Actual: Negative  | FP: 0                  | TN: 1                 
+- 適合率: 0.0000, 再現率: 0.0000, F1: 0.0000
+- エラー数: 0
+
+### クラスタリング評価（後）
+- ARI: 1.0000
+- NMI: 1.0000
+- Homogeneity: 1.0000, Completeness: 1.0000, V-measure: 1.0000
+
+## 全ペア推論評価
+### ファインチューニング前モデル (gpt-4o-mini-2024-07-18)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 0                  | FN: 0                 
+  Actual: Negative  | FP: 0                  | TN: 1                 
+- 適合率: 0.0000, 再現率: 0.0000, F1: 0.0000
+
+### ファインチューニング後モデル (ft:gpt-4o-mini-2024-07-18:mlab:amazon-walmart-product-matching-uncertainty-0904-100:CBwwk13f)
+- 混合行列:
+    予測ラベル     |  Predicted: Positive | Predicted: Negative
+  ----------------|----------------------|----------------------
+  Actual: Positive  | TP: 0                  | FN: 0                 
+  Actual: Negative  | FP: 0                  | TN: 1                 
+- 適合率: 0.0000, 再現率: 0.0000, F1: 0.0000
+
+## 改善度
+- F1スコア改善: +0.0000
+- ARI改善: +0.0000
+- 全ペアF1改善: +0.0000
