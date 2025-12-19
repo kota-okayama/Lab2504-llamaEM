@@ -467,6 +467,42 @@ def main(args):
 
             # 不確実性スコアでソート（小さい順）
             temp_samples.sort(key=lambda x: x['uncertainty'])
+        
+        elif args.sampling_strategy == "inconsistency_pairs":
+            print("サンプリング戦略: inconsistency_pairs (review_candidate_pairsから矛盾スコア順)")
+            if not args.review_pairs_csv:
+                print("エラー: --review_pairs_csv が指定されていません")
+                return
+            
+            try:
+                review_pairs_df = pd.read_csv(args.review_pairs_csv)
+                print(f"review_candidate_pairs.csvから {len(review_pairs_df)} 件のペアをロードしました")
+                
+                # 既に矛盾スコア順にソートされているはず
+                for _, row in review_pairs_df.iterrows():
+                    is_similar = row['is_same_cluster_gt']
+                    if isinstance(is_similar, str):
+                        is_similar = is_similar == 'True'
+                    
+                    message = create_finetuning_message(
+                        row['record_id_1'], row['record_id_2'],
+                        is_similar, args.data_type,
+                        row['llm_similarity_score']
+                    )
+                    # 矛盾スコアを保持（ソート順の確認用）
+                    if 'max_inconsistency_score' in row:
+                        message['inconsistency_score'] = row['max_inconsistency_score']
+                    temp_samples.append(message)
+                
+                print(f"review_pairsから {len(temp_samples)} 件のサンプルを抽出しました")
+            except FileNotFoundError:
+                print(f"エラー: review_pairs_csvファイルが見つかりません: {args.review_pairs_csv}")
+                return
+            except Exception as e:
+                print(f"エラー: review_pairs_csvの読み込み中にエラー: {e}")
+                import traceback
+                traceback.print_exc()
+                return
 
         # IDベースで重複除去しながらnum_samplesまで追加
         for sample in temp_samples:
@@ -729,8 +765,14 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--sampling_strategy", type=str, default="inconsistency",
-        choices=["inconsistency", "lowest_score"],
-        help="サンプリング戦略を選択 (デフォルト: inconsistency)"
+        choices=["inconsistency", "lowest_score", "inconsistency_pairs"],
+        help="サンプリング戦略を選択 (デフォルト: inconsistency, inconsistency_pairs: review_candidate_pairsから直接)"
+    )
+    parser.add_argument(
+        '--review_pairs_csv',
+        type=str,
+        default=None,
+        help='review_candidate_pairs.csvのパス（inconsistency_pairs戦略使用時に必須）'
     )
     parser.add_argument(
         '--labeled_pairs_csv',

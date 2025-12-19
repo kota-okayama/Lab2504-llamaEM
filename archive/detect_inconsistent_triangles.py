@@ -143,41 +143,66 @@ def save_results(selected_triangles, output_dir, base_filename, pair_scores, rec
             writer.writeheader()
             for data in selected_triangles:
                 nodes = data["triangle"]
-                # 辺とノードの対応を合わせる
+                # 辺とノードの対応を正しく合わせる（ソート済みノードからground truthを再計算）
                 p_uv = pair_scores[tuple(sorted((nodes[0], nodes[1])))]
                 p_vw = pair_scores[tuple(sorted((nodes[1], nodes[2])))]
                 p_wu = pair_scores[tuple(sorted((nodes[0], nodes[2])))]
+                
+                # クラスタIDも再取得
+                c1 = record_to_cluster.get(nodes[0])
+                c2 = record_to_cluster.get(nodes[1])
+                c3 = record_to_cluster.get(nodes[2])
+                
+                # Ground truthを再計算
+                true_12 = c1 == c2 if c1 and c2 else None
+                true_23 = c2 == c3 if c2 and c3 else None
+                true_31 = c3 == c1 if c3 and c1 else None
                 
                 writer.writerow({
                     "triangle_node1": nodes[0], "triangle_node2": nodes[1], "triangle_node3": nodes[2],
                     "inconsistency_score": data["inconsistency_score"],
                     "p_edge12": p_uv, "p_edge23": p_vw, "p_edge31": p_wu,
-                    "true_edge12": data["true_uv"], "true_edge23": data["true_vw"], "true_edge31": data["true_wu"],
-                    "cluster_id1": data["c_u"], "cluster_id2": data["c_v"], "cluster_id3": data["c_w"],
+                    "true_edge12": true_12, "true_edge23": true_23, "true_edge31": true_31,
+                    "cluster_id1": c1, "cluster_id2": c2, "cluster_id3": c3,
                 })
         print(f"矛盾三角形の詳細は {output_triangles_path} に保存されました。")
     except Exception as e:
         print(f"エラー: 矛盾三角形のCSVファイル書き込み中にエラー: {e}")
 
     # --- レビュー対象ペアリストの保存 ---
-    review_pairs = set()
+    # 各ペアに対して最大の矛盾スコアを保持
+    review_pairs_dict = {}
     for data in selected_triangles:
         n = data["triangle"]
-        review_pairs.add(tuple(sorted((n[0], n[1]))))
-        review_pairs.add(tuple(sorted((n[1], n[2]))))
-        review_pairs.add(tuple(sorted((n[0], n[2]))))
+        inconsistency = data["inconsistency_score"]
+        
+        # 3つのペアを抽出
+        pairs = [
+            tuple(sorted((n[0], n[1]))),
+            tuple(sorted((n[1], n[2]))),
+            tuple(sorted((n[0], n[2])))
+        ]
+        
+        for pair in pairs:
+            # 既存のペアがあれば、最大の矛盾スコアを保持
+            if pair not in review_pairs_dict or review_pairs_dict[pair] < inconsistency:
+                review_pairs_dict[pair] = inconsistency
 
     output_review_path = os.path.join(output_dir, f"{base_filename}_review_candidate_pairs.csv")
     try:
         with open(output_review_path, "w", newline="", encoding="utf-8") as outfile:
             writer = csv.writer(outfile)
-            writer.writerow(["record_id_1", "record_id_2", "llm_similarity_score", "cluster_id_1", "cluster_id_2", "is_same_cluster_gt"])
-            for id1, id2 in sorted(list(review_pairs)):
+            writer.writerow(["record_id_1", "record_id_2", "llm_similarity_score", "cluster_id_1", "cluster_id_2", "is_same_cluster_gt", "max_inconsistency_score"])
+            
+            # 矛盾スコアの高い順にソート
+            sorted_pairs = sorted(review_pairs_dict.items(), key=lambda x: x[1], reverse=True)
+            
+            for (id1, id2), inconsistency in sorted_pairs:
                 score = pair_scores.get(tuple(sorted((id1, id2))), "N/A")
                 c1, c2 = record_to_cluster.get(id1, "N/A"), record_to_cluster.get(id2, "N/A")
                 same_cluster = c1 == c2 if c1 != "N/A" and c2 != "N/A" else None
-                writer.writerow([id1, id2, score, c1, c2, same_cluster])
-        print(f"レビュー対象ペアリストは {output_review_path} に保存されました。({len(review_pairs)}ペア)")
+                writer.writerow([id1, id2, score, c1, c2, same_cluster, inconsistency])
+        print(f"レビュー対象ペアリストは {output_review_path} に保存されました。({len(review_pairs_dict)}ペア、矛盾スコア順)")
     except Exception as e:
         print(f"エラー: レビュー対象ペアのCSVファイル書き込み中にエラー: {e}")
 
@@ -187,7 +212,7 @@ def main():
     parser.add_argument("--ground-truth-yaml", required=True, help="正解クラスタ情報が記載されたYAMLファイル")
     parser.add_argument("--score-column", required=True, help="類似度スコアとして使用する列名 (例: score_after)")
     parser.add_argument("--output-dir", default=".", help="出力ファイルを保存するディレクトリ")
-    parser.add_argument("--num-triangles", type=int, default=100, help="出力する矛盾三角形の最大数")
+    parser.add_argument("--num-triangles", type=int, default=1000, help="出力する矛盾三角形の最大数")
 
     args = parser.parse_args()
 
